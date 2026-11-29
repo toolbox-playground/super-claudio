@@ -53,6 +53,10 @@ UGC-native output style consistently outperforms polished brand ads on TikTok.
 
 **2026 updates:** 1,500+ AI avatars (up from previous library), 75+ languages, 140+ voices with voice cloning; analytics integration — the AI learns from real ad performance data and auto-adjusts future scripts and visuals. G2 Summer 2026 Leader with 1,500+ reviews at 4.8/5. Pricing: Free ($0, 10 credits), Starter ($39/mo), Pro ($99/mo, includes competitor tracker + ad launcher + custom avatars).
 
+**Creatify Agent + AI Media Buyer (2026):** Creatify Agent (launched May 18, 2026) is a conversational, checkpointed workflow from brand research through final render. AI Media Buyer (announced June 18, 2026) connects to your ad/analytics accounts to audit, build, launch, and optimize campaigns directly.
+
+**Creatify Boreal (launched Sept 15, 2026):** Creatify's own in-house text-to-video/image-to-video model, built on Lightricks' open LTX-2.5 base — $0.01/second (≈$0.05 for a 5s clip; Creatify claims 10–47× cheaper per clip than competing models, a vendor benchmark worth verifying independently). Up to 20s clips, up to 2K resolution, synchronized speech/music/SFX in one pass. A separate, later **Boreal-H3** model shipped Sept 30, 2026. Both are available via Creatify directly and fal.ai — a cheap alternative to Kling/Higgsfield for the animate-image step in the workflow above.
+
 ## aicreator.co — Automated Ad Video (Defunct as Ad Tool)
 
 > **Do not recommend (May 2026):** aicreator.co no longer operates as a product video ad generator — the domain now presents as an AI tutorials and learning blog with no ad creation features. Use Creatify, Predis.ai, AdStellar, or Lapis instead.
@@ -153,9 +157,9 @@ ElevenLabs Ads Engine (launched June 22, 2026) localizes existing ad creatives a
 **Best for:** Brands with proven creative that want to expand to new markets at minimal production cost; multilingual campaigns without re-filming or re-voicing.
 **Not ideal for:** Generating new creatives from scratch (use Creatify, Arcads, or AdStellar for that); ad platforms beyond Google and Meta (Ads Engine is Google + Meta only at launch).
 
-## HeyGen — AI Avatar Video, 175+ Languages (Avatar V, April 2026)
+## HeyGen — AI Avatar Video, 175+ Languages (Avatar 6, Nov 2026)
 
-HeyGen is the leading AI avatar video platform for brand content and UGC-style talking-head ads — ranked #1 for avatar realism in blind scroll tests on TikTok (2026). Avatar V (launched April 8, 2026) is the most photorealistic AI avatar released to date.
+HeyGen is the leading AI avatar video platform for brand content and UGC-style talking-head ads — ranked #1 for avatar realism in blind scroll tests on TikTok (2026). **Avatar 6** (technical report Nov 17, 2026; model IDs `heygen-avatar-6`, `heygen-avatar-6-turbo`) supersedes Avatar V (April 2026) as the current flagship, with improved audio-driven realism. Note: one comparison found HeyGen's personal-avatar generation (~3 min) slower than Runway's GWM-1 Avatars (~1 min) in that specific test.
 
 1. Go to heygen.com
 2. Select a stock avatar (500+ options, filter by age, gender, ethnicity) or create a custom avatar
@@ -358,6 +362,8 @@ TikTok launched its Agentic Hub on June 30, 2026: a marketplace of first- and th
 **Launch partners:** HubSpot (CRM sync), Wix (storefront integration), Constant Contact (audience import), Mobvista (DSP connections)
 
 **Access:** business.tiktok.com → Agentic Hub (generally available to all TikTok for Business accounts)
+
+**TikTok Ad Network (Oct 2026):** The Agentic Hub concept has expanded into a broader TikTok Ad Network — placements now extend across roughly 400,000 third-party apps, not just TikTok's own surfaces. Smart+ also expanded to **search ads**, automating keyword and creative generation for search campaigns. (Moderate confidence — reported via trade press, not an official TikTok newsroom post as of this scan.)
 
 ## Google Ads Asset Studio — Veo, Gemini & Nano Banana Inside Google Ads
 
