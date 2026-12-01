@@ -66,9 +66,18 @@ with open("output.mp3", "wb") as f:
 
 `eleven_monolingual_v1`, `eleven_multilingual_v1`, and `scribe_v1` were removed on July 9, 2026. Migrate to `eleven_multilingual_v2` or `eleven_v3` for TTS; `scribe_v2` or `scribe_v2_realtime` for STT.
 
-## ElevenLabs v4 — Previewed at ElevenSummit Warsaw (Not Yet Released)
+## ElevenLabs v4 / v4 Turbo — #1 Artificial Analysis Provider Voice Arena (Released Sept 28, 2026)
 
-ElevenLabs previewed its next-generation v4 voice model at ElevenSummit in Warsaw (June 2026). As of July 2026, v4 has **not been released** — no model ID, API endpoint, or release date announced. Preview samples demonstrated expressive delivery with emotion, intent, and accent — positioning it as "performance acting" rather than text-to-speech. Check elevenlabs.io/changelog for the GA announcement.
+ElevenLabs shipped Eleven v4 and the lower-latency v4 Turbo on September 28, 2026, graduating from the ElevenSummit Warsaw preview (previously listed here as unreleased). v4 now ranks **#1 on the Artificial Analysis Provider Voice Arena** (Elo 1,319), ahead of the Cartesia/Alibaba/Inworld/Speechify models that traded the top spot earlier in 2026. v4 Turbo targets real-time use at ~100ms median latency, trading some expressiveness for speed.
+
+- **URL:** elevenlabs.io/v4 | elevenlabs.io/blog/eleven-v4
+- **Released:** September 28, 2026
+- **Languages:** 90+ (up from 70 in v3)
+- **Latency:** v4 Turbo ~100ms median TTFA; v4 (standard) prioritizes expressiveness over raw speed
+- **Elo:** 1,319 on Artificial Analysis Provider Voice Arena — **#1 globally** (late Sept 2026; rankings shift often — check the live leaderboard)
+- **Pricing:** launch promo ran $22/1M characters (v4) and $11/1M (v4 Turbo) for two weeks; check elevenlabs.io/pricing for current rates
+- **Best for:** Highest-ranked ElevenLabs-ecosystem voiceovers; multilingual production needing the broadest language set; real-time agents where some expressiveness can be traded for speed (use v4 Turbo)
+- **Not ideal for:** Guaranteed cheapest high-volume use — confirm current (post-promo) pricing before committing to scale
 
 
 ## ElevenLabs Flash v2 / v2.5 — Ultra-Low-Latency Voice Agents
@@ -179,16 +188,17 @@ Hume Octave 2 is the first TTS model built on a language model backbone that tru
 - **Best for:** Dramatic narration, character voices, emotionally nuanced dialogue, marketing voiceovers where delivery matters
 - **Not ideal for:** High-volume bulk generation (Kokoro / edge-tts are cheaper at scale); on-device deployment (use NeuTTS Air)
 
-## Cartesia Sonic 3.5 — #2 Artificial Analysis TTS Arena, Real-Time Conversational TTS
+## Cartesia Sonic 3.6 — Leads Both Artificial Analysis Speech Arenas, Real-Time Conversational TTS (GA Aug 27, 2026)
 
-Cartesia Sonic 3.5 (upgraded May 2026) is purpose-built for real-time conversational AI with ~40ms time-to-first-audio — the standard pick for voice agents and chatbots. Sonic 3.5 improves on Sonic 3 with noticeably more natural voices, better stability through long calls, and more consistent pronunciation of difficult words and names. **Ranked #2 on the Artificial Analysis Speech Arena (Elo ~1,211, July 2026)** — a notable rise, combining both fast latency and top-tier quality. The upgrade applies automatically to all existing Cartesia integrations.
+Cartesia Sonic 3.6 (general availability Aug 27, 2026, superseding Sonic 3.5) is purpose-built for real-time conversational AI with ~40ms time-to-first-audio — the standard pick for voice agents and chatbots. Cartesia reports it leads **both** Artificial Analysis Speech Arena leaderboards (controlled-voice and provider-voice) at launch, with listeners preferring it over 3.5 in up to 93% of head-to-head tests (Cartesia's own benchmark — ElevenLabs v4 has since reclaimed the #1 provider-voice Elo spot, so check the live leaderboard). Backwards compatible with Sonic 3.5; a Sept 17, 2026 update brought it to self-hosted/on-prem deployments as well.
 
 - URL: cartesia.ai
 - Free tier available
 - Latency: ~40ms TTFA (best-in-class for streaming)
-- Languages: 42
-- Elo: ~1,211 — **#2 globally (Artificial Analysis Speech Arena, July 2026)**
-- Best for: voice agents, live chatbots, real-time assistants — now competitive on quality benchmarks as well as latency
+- Languages: 44 (added Odia and Urdu vs. 3.5)
+- Self-hosted: available since Sept 17, 2026 (enterprise)
+- Watermarking: inaudible AI-generated watermark auto-enabled on all output, no latency/quality impact
+- Best for: voice agents, live chatbots, real-time assistants — competitive on quality benchmarks as well as latency; self-hosted deployments
 - Not ideal for: long-form content where ElevenLabs, Fish Audio, or Chatterbox are better
 
 ## OpenAI GPT-Realtime-2 — Voice Reasoning Model, GPT-5-Class Intelligence (May 2026)
@@ -264,17 +274,17 @@ Alibaba's Qwen-Audio-3.0-TTS-Plus (distinct from the open-source Qwen3-TTS liste
 - **Best for:** Applications prioritizing top benchmark quality; developers already in the Alibaba Cloud / DashScope ecosystem
 - **Not ideal for:** Ultra-low-latency agents (use Cartesia Sonic 3.5 at ~40ms TTFA); high-throughput batch generation (use SIMBA 3.2 or Kokoro); offline/on-device deployment (use NeuTTS Air)
 
-## Speechify SIMBA 3.2 — #2 Artificial Analysis TTS Arena at $10/1M Characters (Mid-July 2026)
+## Speechify SIMBA 3.5 — 48 Languages, Low-Cost Top-Tier TTS (Released Oct 21, 2026)
 
-Speechify SIMBA 3.2 (July 2026) reached **#1 on the Artificial Analysis TTS Arena** before being narrowly surpassed by Qwen-Audio-3.0-TTS-Plus in mid-July 2026 (now **#2, Elo 1,234**; overlapping confidence intervals — effectively co-equal on quality) — at $10/1M characters ($6/1M at the Scale tier), the lowest price among current global top-5 models. SIMBA 3.0 (May 2026) entered at #7 (Elo 1,159); 3.2 improved emotional control, locale coverage, and streaming latency, rising to #1 by mid-July 2026.
+Speechify SIMBA 3.5 (Oct 21, 2026) replaces SIMBA 3.2, expanding language coverage from SIMBA 3.0's original 6 languages to **48** under one model ID — same voice and request works across English, Japanese, Georgian, Brazilian/European Portuguese, and more. Speechify reports listeners preferred 3.5 over 3.2 in 63% of blind English comparisons (self-reported, not independently verified). SIMBA 3.2 had reached the global top 2 on the Artificial Analysis TTS Arena in mid-2026 before ElevenLabs v4 and Cartesia Sonic 3.6 overtook it — check the live leaderboard for current standing.
 
 - **URL:** speechify.com
-- **Free tier:** No API free tier; Speechify consumer app has a limited free plan
-- **Pricing:** $10/1M characters; $6/1M at Scale tier — cheapest model in the global top 10 by Elo
+- **Free tier:** No API free tier; Speechify consumer app has a limited free plan; SIMBA 3.5 is available on all SpeechifyAI plans including free
+- **Pricing:** list $20/$16/$12 per 1M characters (Starter/Pro/Scale); billed at SIMBA 3.2 rates ($10/$8/$6) through Nov 21, 2026 launch promo — confirm current rate on speechify.com before relying on it
 - **Latency:** <250ms TTFA (streaming-native)
-- **Features:** Fine-grained emotional control at the prosody level (rhythmic and tonal patterns), SSML prosody support, zero-shot voice cloning from short reference clips, 30+ locales, mixed-language input handled automatically
-- **Best for:** Cost-sensitive high-volume production TTS needing #1 quality; enterprises benchmarking ElevenLabs alternatives at 10× lower price
-- **Not ideal for:** Ultra-low-latency (<100ms) conversational agents (use Cartesia Sonic 3.5)
+- **Features:** 48 languages/locales under one model ID (`simba-3.5`), fine-grained emotional control, SSML prosody support, zero-shot voice cloning from short reference clips, mixed-language input handled automatically
+- **Best for:** Cost-sensitive high-volume production TTS needing broad language coverage; enterprises benchmarking ElevenLabs alternatives at a lower price
+- **Not ideal for:** Ultra-low-latency (<100ms) conversational agents (use Cartesia Sonic 3.6)
 
 ## StepAudio 2.5 TTS (StepFun) — Contextual Performance TTS (NEW May 2026)
 
