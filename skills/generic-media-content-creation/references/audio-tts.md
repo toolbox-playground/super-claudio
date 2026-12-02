@@ -66,9 +66,14 @@ with open("output.mp3", "wb") as f:
 
 `eleven_monolingual_v1`, `eleven_multilingual_v1`, and `scribe_v1` were removed on July 9, 2026. Migrate to `eleven_multilingual_v2` or `eleven_v3` for TTS; `scribe_v2` or `scribe_v2_realtime` for STT.
 
-## ElevenLabs v4 — Previewed at ElevenSummit Warsaw (Not Yet Released)
+## ElevenLabs v4 / v4 Turbo — Released September 28, 2026
 
-ElevenLabs previewed its next-generation v4 voice model at ElevenSummit in Warsaw (June 2026). As of July 2026, v4 has **not been released** — no model ID, API endpoint, or release date announced. Preview samples demonstrated expressive delivery with emotion, intent, and accent — positioning it as "performance acting" rather than text-to-speech. Check elevenlabs.io/changelog for the GA announcement.
+ElevenLabs shipped Eleven v4 and the low-latency Eleven v4 Turbo on September 28, 2026 (previewed at ElevenSummit Warsaw in June 2026). v4 targets maximum expressiveness — "performance acting" delivery with emotion, intent, and accent; v4 Turbo targets voice agents with ~150ms time-to-first-audio.
+
+- **Languages:** 90+
+- **Pricing:** ~$80/1M characters (v4); ~$40/1M characters (v4 Turbo) — launch promo pricing expired mid-Oct 2026
+- **Vendor claim:** reported #1 on the Artificial Analysis Provider Voice Arena for September 2026 (self-reported by ElevenLabs — verify on the live leaderboard before citing)
+- **URL:** elevenlabs.io/blog/eleven-v4
 
 
 ## ElevenLabs Flash v2 / v2.5 — Ultra-Low-Latency Voice Agents
