@@ -25,6 +25,14 @@
    - Write caption with 3-5 relevant hashtags
    - Post during peak hours (7-9pm local time typically)
 
+### TikTok Shop AI Commerce Tools (Oct–Nov 2026)
+
+- **AI shopping assistant + in-app checkout** (announced Oct 5, 2026, Advertising Week New York): users can ask product questions and buy without leaving TikTok; shopping surfaces now extend into the general For You feed, not just the Shop tab.
+- **Seller AI / Seller Assistant**: always-on AI helper in Seller Center; an "AI Homepage" reads your shop on login and surfaces priority actions.
+- **GMV Max dashboard**: shows real ROI per creative/creator by factoring in affiliate commissions, referral fees, and coupons — useful ahead of high-volume periods like Black Friday.
+- **List with AI**: turns a single product photo + short description into a complete TikTok Shop listing.
+- TikTok's ad tools are also available as a connector inside AI platforms (Claude, Kimi, Manus, Perplexity, Replit) for agentic campaign management.
+
 ## Instagram Shop
 
 - Product tags in feed posts, Reels, and Stories
