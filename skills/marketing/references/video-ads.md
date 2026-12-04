@@ -235,6 +235,20 @@ Synter (syntermedia.ai) emerged in 2026 as the first MCP-native ad platform: Cla
 
 **Best for:** Agencies and performance marketers running campaigns across 3+ platforms simultaneously who want to eliminate the copy-paste-upload loop. Not a substitute for creative-specific tools (Creatify, Arcads) for pure video UGC production.
 
+## Omneky — Autonomous Creative + Campaign Buying, Now with ChatGPT Ads (MCP Server, Jul 2026)
+
+Omneky goes beyond creative generation: it also launches, buys, and optimizes ad campaigns directly across Meta, Google, LinkedIn, TikTok, and Reddit, tying performance data back to specific creative attributes. In July 2026 it opened a public API and MCP server (mcp.omneky.com) so AI agents — Claude, ChatGPT, Cursor, Codex — can generate and manage ad creative programmatically; in August 2026 it added self-serve ChatGPT Ads support, following OpenAI's Ads Manager opening to all advertisers.
+
+1. Go to omneky.com
+2. Connect your ad accounts (Meta, Google, LinkedIn, TikTok, Reddit) or your ChatGPT Ads account
+3. Omneky generates creative variants, launches campaigns, and auto-optimizes based on which creative attributes actually drive performance
+4. Agent/developer route: connect Claude, ChatGPT, Cursor, or Codex to the Omneky MCP server (mcp.omneky.com/mcp, account-based auth) or REST API (omneky.com/api-docs) to generate and manage ad creative without the Omneky UI
+
+**Free tier:** No permanent free plan; 7-day trial (card required)
+**Pricing:** Self-serve from ~$29/month; custom Enterprise plans for agencies/high volume
+**Best for:** Brands and agencies that want creative generation, campaign buying, and optimization unified in one autonomous system; developers wiring ad-creative generation into an agent pipeline via MCP; early movers into ChatGPT Ads.
+**Not ideal for:** Teams that just want a single UGC video fast (use Arcads or Creatify); pure TikTok-native workflows (use TikTok Symphony).
+
 
 ## Shhots AI — Budget-Friendly UGC Ads for Ecommerce ($19/mo)
 
