@@ -25,11 +25,12 @@ Kling's image-to-video mode is also excellent for animating photos.
 - Higher quality than many tools
 - Supports longer clips from a single image
 
-## Runway "Act One" / Gen-3
+## Runway "Act-Two" / Gen-4.5
 
 - URL: runwayml.com
 - Professional-grade animation from images
 - More control over motion style and duration
+- Act-Two (motion capture with head/face/body/hand tracking) supersedes Act-One; Gen-4.5 is the current flagship image-to-video model, superseding Gen-4
 
 ## When to Use Which
 
