@@ -61,14 +61,24 @@ with open("output.mp3", "wb") as f:
 **Free tier:** 10,000 characters/month
 **Best for:** High-quality voiceovers for ads or professional content
 **Voice cloning:** Paid feature; clone any voice from a sample
+**Note:** Eleven v4 (below) is now ElevenLabs' flagship model; v3 remains available and is still the cheaper of the two.
 
 ## ElevenLabs — Deprecated Models (July 9, 2026)
 
 `eleven_monolingual_v1`, `eleven_multilingual_v1`, and `scribe_v1` were removed on July 9, 2026. Migrate to `eleven_multilingual_v2` or `eleven_v3` for TTS; `scribe_v2` or `scribe_v2_realtime` for STT.
 
-## ElevenLabs v4 — Previewed at ElevenSummit Warsaw (Not Yet Released)
+## ElevenLabs v4 — Released (Sept 28, 2026), Most Emotive Model, 90+ Languages
 
-ElevenLabs previewed its next-generation v4 voice model at ElevenSummit in Warsaw (June 2026). As of July 2026, v4 has **not been released** — no model ID, API endpoint, or release date announced. Preview samples demonstrated expressive delivery with emotion, intent, and accent — positioning it as "performance acting" rather than text-to-speech. Check elevenlabs.io/changelog for the GA announcement.
+ElevenLabs shipped Eleven v4 and a low-latency Eleven v4 Turbo on September 28, 2026 — the model previewed at ElevenSummit Warsaw back in June. ElevenLabs reported it topped the Artificial Analysis Provider Voice Arena leaderboard at launch (company-reported; independent confirmation varies by snapshot). Professional Voice Clones — unsupported in v3 — are back in v4, and Instant Voice Clones are more accurate.
+
+- **Model IDs:** `eleven_v4` (flagship) · `eleven_v4_turbo` (real-time, ~150ms to first audio)
+- **Released:** September 28, 2026
+- **URL:** elevenlabs.io/v4 (same API as v3)
+- **Languages:** 90+ (up from 70+ on v3)
+- **Pricing:** $0.08/1,000 characters (v4); $0.04/1,000 characters (v4 Turbo) — standard list price; a launch discount ($0.022 / $0.011) ran through October 12, 2026 and has since expired
+- **Voice cloning:** Instant Voice Clones improved; Professional Voice Clones restored (not available on v3)
+- **Best for:** Premium emotive voiceovers and low-latency voice agents on ElevenLabs' current top tier
+- **Note:** `eleven_v3` remains callable via explicit model ID for existing v3-tuned workflows — not yet deprecated
 
 
 ## ElevenLabs Flash v2 / v2.5 — Ultra-Low-Latency Voice Agents
@@ -127,20 +137,18 @@ Alibaba's Fun-Realtime-TTS briefly held #1 on the Artificial Analysis Speech Are
 - **Best for:** Production TTS needing top-3 quality with streaming; developers in the Alibaba Cloud ecosystem; multilingual content with regional accent fidelity
 - **Not ideal for:** Zero-cost self-hosted deployment (use Kokoro or Chatterbox); on-device mobile (use NeuTTS Air)
 
-## Gemini 3.1 Flash TTS — Free, 70+ Languages, Style-Controllable (NEW Apr 2026)
+## Gemini 3.8 Flash TTS & Flash-Lite TTS — Free, 130 Languages, 2,000+ Voices (NEW Sept 2026)
 
-Google's Gemini 3.1 Flash TTS (launched April 15, 2026) delivers natural, expressive speech with inline audio tags for style and pacing control — and is currently free in AI Studio during preview. Ranked **~#3 on the Artificial Analysis TTS Arena** (Elo ~1,217; held #1 through May 2026, briefly at #2 in June 2026 when Alibaba's Fun-Realtime-TTS surpassed it, then Inworld TTS-1.5 Max claimed #1 in July 2026 at Elo 1,238).
+Google shipped Gemini 3.8 Flash TTS and Flash-Lite TTS on September 23, 2026, superseding the 3.1/3.5 Flash TTS generation. Flash is the new flagship creative tier; Flash-Lite is the cheaper, faster option explicitly built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads.
 
-- **URL:** aistudio.google.com | Vertex AI | cloud.google.com/text-to-speech
-- **Free tier:** Yes — free in Google AI Studio (preview; rate limited); also accessible in Google Vids
-- **Paid API:** $1.00/1M input tokens (text); $20.00/1M output tokens (audio); batch API: 50% off
-- **Also available:** Gemini 3.5 Flash TTS (June 2026) — same API, $6/1M output tokens (70% cheaper than 3.1; feature parity being confirmed)
-- **Languages:** 70+ (broadest multilingual coverage among top-ranked models)
-- **Multi-speaker:** Up to 2 speakers per generation, each with independent voice and style
-- **Audio tags:** Inline delivery control — `<laugh>`, `<whisper>`, `<excited>`, pacing adjustments — via natural markup in the prompt
+- **URL:** aistudio.google.com | ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-tts | Vertex AI
+- **Free tier:** Yes — free in Google AI Studio (preview; rate limited)
+- **Pricing (preview rate, through Dec 31, 2026):** Flash — $0.50/1M input tokens (text), $9.00/1M output tokens (audio); Flash-Lite — $0.50/1M input, $6.00/1M output. Rates roughly double from Jan 1, 2027 ($1.00 input; $18.00 / $12.00 output).
+- **Languages:** 130 (Flash) / 101 with auto-detection (Flash-Lite)
+- **Voices:** 2,000+ via the Extended Voice Library, plus custom voice design and voice replication (both models)
+- **Output format:** WAV with RIFF header (earlier 3.1/3.5 models returned raw PCM)
 - **Watermarking:** SynthID — imperceptible watermark embedded in all output audio
-- **Elo:** ~1,217 on Artificial Analysis TTS Arena — **~#3 globally** (July 2026; held #1 through May 2026; Inworld TTS-1.5 Max now leads at 1,238)
-- **Best for:** Multilingual voiceovers, free developer experimentation, style-directed narration, Google Cloud / Vertex AI workflows
+- **Best for:** Multilingual voiceovers and free developer experimentation (Flash); high-volume production pipelines where cost matters most (Flash-Lite)
 - **Not ideal for:** Ultra-low-latency real-time voice agents (use Cartesia Sonic 3.5); self-hosted / offline deployment
 
 ## Fish Audio S2 Pro — Best Multilingual + Emotion Control
@@ -477,7 +485,7 @@ Speechmatics launched its own neural TTS in 2026 alongside its industry-leading 
 | Need | Tool |
 |------|------|
 | Quick article summary, personal use | edge-tts (Azure, free) |
-| Professional ad voiceover | ElevenLabs v3 or Inworld TTS-1.5 |
+| Professional ad voiceover | ElevenLabs v4 (flagship, 90+ langs) or ElevenLabs v3 (cheaper) or Inworld TTS-1.5 |
 | Low-latency voice agent (ElevenLabs ecosystem) | ElevenLabs Flash v2.5 (~75ms, 32 languages) or Flash v2 (English only, ~75ms) |
 | Emotional / dramatic narration, acting instructions | Hume Octave 2 (hume.ai, <200ms, 11 languages) |
 | Portuguese/Spanish natural voice | edge-tts Francisca / ElevenLabs multilingual |
@@ -499,7 +507,7 @@ Speechmatics launched its own neural TTS in 2026 alongside its industry-leading 
 | Ultra-fast batch TTS, drop-in OpenAI TTS replacement | Kokoro TTS (Apache 2.0, 82M params, 96× real-time, fixed voices) |
 | Human-like conversational naturalness (pauses, ums, breaths) | Sesame CSM-1B (Apache 2.0, English only, CUDA required) |
 | Long-form multi-speaker narration (audiobooks, podcasts) | VibeVoice-TTS-1.5B (MIT, up to 90 min / 4 speakers, research use) |
-| Multilingual style-controllable TTS, free for developers | Gemini 3.1 Flash TTS (70+ languages, audio tags, free in AI Studio); Gemini 3.5 Flash TTS ($6/1M output — cheapest option) |
+| Multilingual style-controllable TTS, free for developers | Gemini 3.8 Flash TTS (130 languages, 2,000+ voices, free in AI Studio); Gemini 3.8 Flash-Lite TTS (101 languages, cheapest/high-throughput option) |
 | Top quality at minimum cost | Speechify SIMBA 3.2 (**#2 globally** mid-July 2026, Elo 1,234, $10/1M chars; $6/1M at Scale tier) — best price/quality; Qwen-Audio-3.0-TTS-Plus is new #1 (Alibaba DashScope) but has slower throughput (16 chars/sec) |
 | Conversational AI with tone/context awareness across turns | Inworld Realtime TTS-2 (closed-loop, adapts to prior audio, 100+ langs, May 2026) |
 | Grok/xAI ecosystem, 20+ languages, format flexibility | xAI Grok TTS ($4.20/1M chars, Elo ~1,194 ~#6 globally July 2026, voice cloning) |
