@@ -51,7 +51,7 @@ Paste a product URL and get a complete 15-30 second TikTok/Instagram ad in minut
 
 UGC-native output style consistently outperforms polished brand ads on TikTok.
 
-**2026 updates:** 1,500+ AI avatars (up from previous library), 75+ languages, 140+ voices with voice cloning; analytics integration — the AI learns from real ad performance data and auto-adjusts future scripts and visuals. G2 Summer 2026 Leader with 1,500+ reviews at 4.8/5. Pricing: Free ($0, 10 credits), Starter ($39/mo), Pro ($99/mo, includes competitor tracker + ad launcher + custom avatars).
+**2026 updates:** 1,500+ AI avatars (up from previous library), 75+ languages, 140+ voices with voice cloning; analytics integration — the AI learns from real ad performance data and auto-adjusts future scripts and visuals. G2 Summer 2026 Leader with 1,500+ reviews at 4.8/5. Pricing: Free ($0, 10 credits), Starter ($39/mo), Pro ($99/mo, includes competitor tracker + ad launcher + custom avatars). **Later 2026:** added an AI Media Buyer / Creatify Agent that connects to ad accounts to analyze performance and auto-adjust spend, and (reported Nov 2026) a "Creatify Max" AI teammate for paid-ads workflows — check creatify.ai/product_updates for the current feature set before relying on specifics.
 
 ## aicreator.co — Automated Ad Video (Defunct as Ad Tool)
 
@@ -180,6 +180,8 @@ Arcads generates talking-head UGC-style video ads using 1,000+ diverse AI actors
 5. Download and deploy directly to Meta/TikTok Ads Manager
 
 **Pricing:** Starts at $110/month (Starter — 10 videos); $220/month (Creator — 20 videos); no free trial (voice preview available before purchase). Best for brands running systematic UGC ad testing across many audience segments.
+
+**2026 additions:** a public API (April 2026) for programmatically creating products, scripts, and videos, plus a hosted MCP server (June 2026) that works from Claude Desktop and other MCP clients — ads can be generated from a conversation instead of the web UI. Reviewers report the actor library has grown well past the original 300+ toward 1,000+, consistent with the figure above; verify current pricing directly on arcads.ai, as third-party trackers reported the public pricing page returning errors as of September 2026.
 
 ## Pose Video Studio — Identity-Consistent UGC from Your Own Face
 
@@ -358,6 +360,12 @@ TikTok launched its Agentic Hub on June 30, 2026: a marketplace of first- and th
 **Launch partners:** HubSpot (CRM sync), Wix (storefront integration), Constant Contact (audience import), Mobvista (DSP connections)
 
 **Access:** business.tiktok.com → Agentic Hub (generally available to all TikTok for Business accounts)
+
+**Oct 6, 2026 update:** TikTok reported advertiser adoption of agent-driven campaign activation/management via the TikTok Ads MCP Server grew over 200% since launch, and extended Smart+ automated optimization to Search ad campaigns (previously In-Feed/Shop only).
+
+## TikTok Shop — AI Shopping Assistant & Checkout (Oct 2026)
+
+TikTok rolled out an in-app AI shopping assistant plus one-click checkout (reported Oct 5, 2026), alongside merchant-side AI tools: "List with AI" (generates a full product listing — title, description, category — from a product photo and short description) and automatic still-image-to-AI-video conversion for product listings. Relevant to ecommerce/TikTok Shop sellers producing listing content at volume; see `ecommerce.md`.
 
 ## Google Ads Asset Studio — Veo, Gemini & Nano Banana Inside Google Ads
 
