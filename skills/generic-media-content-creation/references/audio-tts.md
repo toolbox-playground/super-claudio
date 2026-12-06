@@ -66,9 +66,17 @@ with open("output.mp3", "wb") as f:
 
 `eleven_monolingual_v1`, `eleven_multilingual_v1`, and `scribe_v1` were removed on July 9, 2026. Migrate to `eleven_multilingual_v2` or `eleven_v3` for TTS; `scribe_v2` or `scribe_v2_realtime` for STT.
 
-## ElevenLabs v4 — Previewed at ElevenSummit Warsaw (Not Yet Released)
+## ElevenLabs v4 / v4 Turbo — Released Sept 28, 2026, New Flagship (supersedes v3 & Flash v2.5)
 
-ElevenLabs previewed its next-generation v4 voice model at ElevenSummit in Warsaw (June 2026). As of July 2026, v4 has **not been released** — no model ID, API endpoint, or release date announced. Preview samples demonstrated expressive delivery with emotion, intent, and accent — positioning it as "performance acting" rather than text-to-speech. Check elevenlabs.io/changelog for the GA announcement.
+ElevenLabs shipped Eleven v4 and the low-latency **v4 Turbo** on September 28, 2026 — the model previewed at ElevenSummit Warsaw in June 2026. v4 replaces Eleven v3 as the flagship quality model below; v4 Turbo replaces Flash v2/v2.5 as the recommended low-latency pick.
+
+- **URL:** elevenlabs.io — available via ElevenAgents, ElevenCreative, and ElevenAPI
+- **Languages:** 90+ (up from 70 in v3)
+- **Latency (Turbo):** ~100–150ms median time-to-first-speech in third-party tests
+- **Expressiveness:** Inline tags for emotion, pacing, and sound effects; analyzes tone/pacing from the script context
+- **Benchmarks:** ElevenLabs reports #1 on the Artificial Analysis Provider Voice Arena (Sept 2026) and ~75% blind-listener preference vs. prior models — company-reported, not yet independently cross-checked
+- **Best for:** v4 — premium voiceovers and narration; v4 Turbo — real-time voice agents/chatbots in the ElevenLabs ecosystem
+- Eleven v3 and Flash v2/v2.5 (below) are the prior generation — still functional but superseded; new integrations should default to v4/v4 Turbo
 
 
 ## ElevenLabs Flash v2 / v2.5 — Ultra-Low-Latency Voice Agents
@@ -83,6 +91,7 @@ ElevenLabs Flash is the speed-optimized sibling of Eleven v3, purpose-built for 
 - **Pricing:** same per-character pricing as the rest of the ElevenLabs API (see elevenlabs.io/pricing)
 - **Best for:** Voice agents, chatbots, real-time assistants where latency trumps emotional range
 - **Not ideal for:** Long-form narration or expressive delivery — use Eleven v3 for those
+- **Superseded (Sept 2026):** ElevenLabs now recommends **v4 Turbo** (see above) over Flash v2.5 for new low-latency integrations
 
 ## Inworld Realtime TTS-2 — Closed-Loop Conversational TTS (NEW May 2026)
 
