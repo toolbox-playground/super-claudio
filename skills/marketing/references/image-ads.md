@@ -20,6 +20,10 @@
 5. Resize for all platforms in one click (Canva Magic Resize)
 6. Export as PNG/JPG
 
+### Adobe Express — 2026 AI Updates
+
+Adobe Express added an Imaging Subagent to its AI Assistant (Jan 2026): create and edit ad images from natural-language prompts, plus a March 2026 update that turns ordinary product photos into studio-lit product shots automatically. At Adobe MAX 2026, Adobe Express became available directly inside Claude, ChatGPT, Microsoft Copilot, and Gemini via the Adobe creativity connector — you can now generate/edit Express designs from within those chat apps instead of opening Adobe Express itself. A November 2026 release added a fully conversational AI Assistant (beta) for prompt-to-polished-design generation.
+
 ### Prompt for AI-generated ad image (Flux/GPT Image 2)
 
 ```
