@@ -51,7 +51,7 @@ Paste a product URL and get a complete 15-30 second TikTok/Instagram ad in minut
 
 UGC-native output style consistently outperforms polished brand ads on TikTok.
 
-**2026 updates:** 1,500+ AI avatars (up from previous library), 75+ languages, 140+ voices with voice cloning; analytics integration — the AI learns from real ad performance data and auto-adjusts future scripts and visuals. G2 Summer 2026 Leader with 1,500+ reviews at 4.8/5. Pricing: Free ($0, 10 credits), Starter ($39/mo), Pro ($99/mo, includes competitor tracker + ad launcher + custom avatars).
+**2026 updates:** 1,500+ AI avatars (up from previous library), 75+ languages, 140+ voices with voice cloning; analytics integration — the AI learns from real ad performance data and auto-adjusts future scripts and visuals. G2 Summer 2026 Leader with 1,500+ reviews at 4.8/5. **Pricing (restructured, confirmed Nov 2026):** Free ($0, 10 credits/mo, watermarked); old Starter/Pro tiers replaced by Standard ($15/mo, or $10/mo billed annually — 55 credits) and Pro ($55/mo, or $38/mo billed annually — 280 credits, includes competitor tracker + ad launcher + custom avatars); higher-volume Max and Business tiers also available. Credits expire after 2 months.
 
 ## aicreator.co — Automated Ad Video (Defunct as Ad Tool)
 

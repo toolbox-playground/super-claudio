@@ -25,6 +25,14 @@
    - Write caption with 3-5 relevant hashtags
    - Post during peak hours (7-9pm local time typically)
 
+### Paid Distribution: TikTok GMV Max
+
+Since mid-2025, **GMV Max** (ads.tiktok.com) is the default — and now only — campaign type for TikTok Shop paid ads. It automatically blends your organic videos, paid ads, and affiliate/creator content into one campaign and shifts spend toward whatever is converting best, with no creative minimum required to start.
+
+- **2026 additions (Creative Excellence):** auto-generates product videos and shoppable carousel ads directly from your product catalog — a useful fallback when you don't have time for the manual workflow above.
+- Access is tied to one ad account per TikTok Shop (your primary account in Seller Center).
+- Availability varies by market — check Seller Center/Ads Manager for your region.
+
 ## Instagram Shop
 
 - Product tags in feed posts, Reels, and Stories
