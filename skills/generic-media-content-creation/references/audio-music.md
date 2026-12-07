@@ -9,14 +9,14 @@
 Generate complete songs (vocals + instruments) from a text prompt.
 
 - URL: suno.com
-- **Latest model:** v5.5 (March 2026) — Voices (clone your singing voice), Custom Models (tune on your catalog), My Taste (personalized generation); v5.5 requires Pro/Premier; free tier capped at v4.5 and below
-- **Suno Studio (in-browser DAW):** Multi-track view, stem separation (see below), 6-band EQ, Warp Markers (adjust timing post-generation), Remove FX (strip reverb/effects), alternates, and expanded time signature support. Studio 1.2 (February 2026) added warp markers, remove FX, and alternates. Available to Pro/Premier subscribers.
-- **Stem Separation (June 11, 2026 update):** Three modes — **Advanced Split** (NEW, Premier only): choose from ~100 instruments to regenerate each stem from scratch — no separation artifacts; also exports MIDI; 10 credits/extracted track. **Split from Mix** (Updated): pull any instrument or voice out of the mix, get 2 stems; 10 credits/extraction. **Auto Split**: classic mode, splits into 12 stem categories; 50 credits.
-- Free tier: 50 credits/day (~10 songs); non-commercial use only
-- **Important (2026):** Free-tier users can no longer download audio files — tracks can only be streamed/shared within the platform. Download requires a paid plan ($10/month Pro, $30/month Premier).
-- **Model retirement (pending 2026):** Following a November 2025 settlement with Warner Music Group, Suno committed to retiring all current models (trained on unlicensed audio) once new licensed-catalog models launch. As of June 2026 the transition has not yet occurred — current models remain active — but when it does, all generations made with the old models will eventually become inaccessible. UMG and Sony Music litigation remains active — a fair-use summary judgment hearing in the U.S. case is scheduled for July 2026 (no verdict as of July 11, 2026); a separate German case (GEMA v. Suno) is due July 31, 2026. Users who want to preserve old generations should download them now on a paid plan.
+- **Latest models (v6, launched Sept 9, 2026):** `v6` and `v6-wild` (Pro/Premier+) and free **`v6-mini`** — the model retirement that was pending in mid-2026 has now happened: all prior models (v5.5 and earlier, trained on unlicensed audio) were retired and replaced by v6, built from the ground up on licensed Warner Music Group + BMG catalogs, with Believe/TuneCore catalog music being added. Suno says v6 is faster, higher quality, and better at following detailed prompts.
+- **Suno Studio (in-browser DAW):** Multi-track view, stem separation (see below), 6-band EQ, Warp Markers (adjust timing post-generation), Remove FX (strip reverb/effects), alternates, and expanded time signature support. Available to Pro/Premier subscribers.
+- **Stem Separation:** Three modes — **Advanced Split** (Premier only): choose from ~100 instruments to regenerate each stem from scratch, also exports MIDI; 10 credits/extracted track. **Split from Mix**: pull any instrument or voice out of the mix, get 2 stems; 10 credits/extraction. **Auto Split**: classic mode, splits into 12 stem categories; 50 credits.
+- Free tier: `v6-mini` only, 50 credits/day (~10 songs); non-commercial use only
+- **Important (as of Nov 2026):** Free-tier download policy has tightened further and sources disagree on the exact current limit (some report a handful of lifetime trial downloads, others report zero) — check suno.com/pricing before assuming free downloads are available. Paid plans (Pro ~$8–10/mo, Premier ~$24–30/mo, pricing varies by billing cycle) include monthly download caps (reported ~20/mo Pro, ~60/mo Premier) and commercial rights.
+- **Litigation:** Warner Music Group settled and partnered with Suno (Nov 2025 settlement → Sept 2026 licensed models). UMG and Sony Music litigation was still ongoing as of mid-2026; check for updates if commercial/legal certainty matters for your use case.
 - Input: genre, mood, lyrics (optional), style description
-- Output: full song (streaming on free; downloadable MP3 on paid)
+- Output: full song (streaming on free; downloadable MP3 on paid, subject to download caps above)
 
 Example prompt: "upbeat Brazilian funk, energetic, no lyrics, good for TikTok ads"
 
@@ -66,14 +66,14 @@ MiniMax Music 2.5 (released January 29, 2026) adds paragraph-level precision con
 - Best for: generation where song structure matters (commercial jingles, video scoring with section-to-cut sync, multi-verse songs with distinct parts)
 - Not ideal for: stem export or MIDI (use Mureka v8); on-demand free generation (use Suno free tier)
 
-## Google Flow Music (formerly Producer.ai / Riffusion) — Google-Owned, Free, Lyria 3 Powered
+## Google Flow Music (formerly Producer.ai / Riffusion) — Google-Owned, Free, Lyria 3.5 Powered
 
 Riffusion rebranded to Producer.ai in July 2025. Google acquired Producer.ai in February 2026 and moved the team into Google Labs and Google DeepMind. On April 20, 2026, Google rebranded the tool again to **Google Flow Music**, integrating it into the broader Google Flow ecosystem alongside the video and image tools. Available free at flowmusic.app.
 
 - URL: flowmusic.app (old URL producer.ai redirects here)
 - Free tier: daily credit top-up; globally available (250+ countries), no waitlist
 - Input: text prompt; also supports image-to-music and audio-to-music inputs; new Replace and Extend features for remixing specific sections of a track
-- Stack: Lyria 3 (audio) + Veo (music video) + Nano Banana (album art) — all Google AI models
+- **Stack (updated):** **Lyria 3.5** (July 29, 2026 — more realistic/emotionally nuanced vocals, richer melodies, better lyric prompt-adherence, tempo/duration control; also rolled out to the Gemini app and API on Sept 4, 2026, model ID `lyria-3.5`) + Veo (music video) + Nano Banana (album art) — all Google AI models
 - Best for: free music generation with optional music video output; users in the Google/Gemini ecosystem
 
 
