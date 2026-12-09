@@ -116,6 +116,8 @@ Pencil generates video and image ads and scores every creative against patterns 
 4. Generate variants — each gets a performance prediction score (ROAS quartile, CTR likelihood)
 5. Export top-predicted creatives directly to your ad manager
 
+**Scribble (Aug 2026, Pro plan, open beta):** a "boss agent" creative assistant that routes creative-production tasks to specialist agents/skills in your workspace rather than doing everything itself.
+
 **Free tier:** 6 ads free (guided creation; no credit card required)
 **Pricing:** ~$99/month (Basic); ~$499/month (Pro — agency seats, unlimited)
 **Platforms:** Facebook, Instagram, TikTok, YouTube, Amazon, Pinterest, Snapchat
@@ -300,7 +302,7 @@ TikTok's own AI toolset inside Creative Center and Ads Manager, now powered by D
 - **Digital Avatars** — AI presenters for UGC-style ads without filming
 - **Voiceover Avatars** — licensed actors voice scripts in 30+ languages
 - **Product Avatars** — AI presenter showcases product on-screen during the ad
-- **Video Generation** — powered by Dreamina Seedance 2.0 (better product consistency, more natural motion, less manual correction post-gen)
+- **Video Generation** — powered by Seedance 2.5 as of Aug 3, 2026 (upgraded from Seedance 2.0): max clip length doubled from 15s to 30s; multi-modal reference upload limit raised from 9 to 50 images; better product consistency, more natural motion, less manual correction post-gen
 - **Reference to Video** — upload specific images/products and pin them to exact moments in the generated video
 - **Multilingual Dubbing** — auto-dub existing videos for new markets
 - **Auto Selection** — centralizes creator content, product assets, and Symphony-generated creative in one pool; automatically assigns each asset to the placement where it's predicted to perform best; comparable to Meta Advantage+ and Google Performance Max
@@ -323,7 +325,7 @@ Access: business.tiktok.com → Creative Center → Symphony AI (now generally a
 Symphony Agent is TikTok's end-to-end agentic workflow for building full campaigns from a single text prompt. Unlike the Symphony creative tools (which generate individual assets), Symphony Agent orchestrates the full creative pipeline: reads performance signals, writes briefs, matches creators, and coordinates across three TikTok surfaces simultaneously.
 
 **Integrated into three TikTok products:**
-1. **Symphony Creative Studio** — AI chat experience that combines brand goals, TikTok platform insights, and performance signals to generate up to 3 videos per request (~3 min for 12s clip; ~5 min for 20s clip); guided workflow: product brief → insight report → storyboard → final video; powered by Seedance 2.0
+1. **Symphony Creative Studio** — AI chat experience that combines brand goals, TikTok platform insights, and performance signals to generate up to 3 videos per request (~3 min for 12s clip; ~5 min for 20s clip); guided workflow: product brief → insight report → storyboard → final video; powered by Seedance 2.5 (upgraded Aug 3, 2026); **Nov 8, 2026 update:** Symphony Agent and the Symphony API expanded with BytePlus token access — free API credits via Seedance 2.5 reported as allowlist-only during initial rollout
 2. **Content Suite** — AI Search that scans thousands of creator videos to surface content aligned with the advertiser's brief, enabling brands to repurpose existing creator content at scale
 3. **TikTok One** — Creator brief generation, discovery, and outreach at scale; supports multi-language filtering for multi-market campaigns
 
