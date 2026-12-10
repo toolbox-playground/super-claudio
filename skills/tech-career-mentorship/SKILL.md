@@ -2,80 +2,88 @@
 name: super-claudio:tech-career-mentorship
 description: >
   Create or update a concise, evidence-based career mentorship report and PDF from a mentee's
-  résumé, LinkedIn profile, and mentoring-session notes. Use for career diagnosis, Cloud,
-  DevOps, SRE, or AI learning-gap analysis, verified course recommendations, a staged study
-  roadmap, and follow-up advice on résumé, LinkedIn, English, and soft skills. Trigger when
-  a mentor wants to prepare the first report or continue an existing mentee report after
-  another session. Do not assume a target role, seniority, skill gap, or behavioral trait
-  that the provided evidence does not support.
+  résumé, LinkedIn profile, portfolio, and mentoring-session notes or transcripts. Use for the
+  first career diagnosis of a new mentee, for each update after another mentoring session, and
+  for the final consolidated report: Cloud, DevOps, SRE, or AI learning-gap analysis, a
+  time-boxed study roadmap, verified course and lab recommendations, career and soft-skill
+  guidance, and a versioned PDF history (v01, v02, ...). Trigger on "diagnóstico de carreira",
+  "perfil do mentorado", "novo aluno de mentoria", "atualiza o pdf da mentoria", "v03 da
+  mentoria", "mentee report". Do not assume a target role, seniority, skill gap, or behavioral
+  trait that the provided evidence does not support.
 ---
 
 # Tech Career Mentorship
 
-Build a useful mentoring document from the evidence the mentor provides. The primary deliverable is one concise PDF, normally two pages and never more than three. Keep it suitable for sharing with the mentee and for the next mentor to continue.
+Turn the evidence a mentor provides into one shareable PDF that the mentee can follow and the next mentor can continue. Each mentoring session produces a new numbered version; earlier versions are never overwritten.
 
-Read `references/pdf-structure.md` before creating or updating the report.
+Read these before writing anything:
+
+- `references/pdf-structure.md`: pages, sections, page budget per stage.
+- `references/versioning.md`: folder layout, version naming, history and comparison files.
+- `references/resources.md`: where to look for courses and labs, and how to verify them.
+- `templates/exemplo-conteudo.json`: a complete fictional report in the expected format.
+
+## Local examples (optional, private)
+
+The mentor may keep real past reports in a private local folder, by default `~/Documents/Mentoria-Tech/exemplos/` (or a path the mentor names). If it exists, open the most recent PDF and its `fontes/` before drafting a new mentee's report, and match its tone, density and layout. Those files contain real mentees' personal data: read them for style only, never copy their facts into another mentee's report, and never commit, upload or quote them outside that machine.
 
 ## Inputs and stages
 
-Accept any combination of a résumé or CV (PDF, DOCX, or text), LinkedIn URL/export, session notes or transcript, a previous mentoring PDF/source, a Google Doc, and details the mentee has shared about goals and constraints. Use connected Drive access for a Google Doc when available; otherwise ask for an accessible export or pasted content. If a LinkedIn page requires sign-in or blocks access, ask for a profile export or the relevant sections as text rather than guessing. Inputs may arrive across several sessions. If one important detail is missing, proceed with the supported diagnosis and mark that detail as an open question instead of blocking the report.
+Accept any mix of: CV (PDF, DOCX, text), LinkedIn URL or export, portfolio/GitHub, session notes, meeting summaries, full transcripts, a previous report, and goals or constraints the mentee shared (study time, preferred cloud, wish to stay technical or move to management). If LinkedIn requires sign-in, ask for an export or pasted sections instead of guessing. If one detail is missing, proceed and list it as an open question.
 
-Write the report in the user's language; default to concise Brazilian Portuguese when the user writes in Portuguese.
+Write in the user's language; default to concise Brazilian Portuguese.
 
-Choose the stage from the available material:
+Pick the stage from the material:
 
-1. **Initial diagnosis:** no prior mentoring report. Summarize the current profile from the CV/LinkedIn and any supplied notes. Offer conditional preliminary development areas for Cloud, DevOps, SRE, and practical AI use only where relevant to the person's experience. If the desired direction is unknown, say so and avoid presenting an individualized roadmap as settled advice.
-2. **Mentoring update:** a prior report or new session notes are supplied. Preserve the prior report's useful facts, incorporate new evidence, revise assumptions when needed, and refine priorities and the learning roadmap. Add career and soft-skill guidance only from the mentee's statements or mentor's observations; otherwise leave prompts for the next conversation.
-3. **Final or handoff update:** if the user indicates the mentoring cycle is ending or handing off, consolidate decisions, actions, owners, and review dates, while keeping unresolved questions visible.
+1. **Initial diagnosis (v01):** no prior report. Profile from CV/LinkedIn, preliminary gaps *to validate*, open questions for the first session. No settled roadmap while the direction or study time is unknown.
+2. **Session update (v02, v03, ...):** a prior version exists and new session material arrived. Start from the latest version's content file, add the new evidence, revise assumptions, and keep everything the mentor did not ask to remove.
+3. **Final consolidation:** the cycle is ending. Consolidate decisions, owners, review dates, career plan and readings; keep unresolved items visible. This stage may use more pages (see `references/pdf-structure.md`).
 
-When the user asks to “redo” or regenerate the PDF, treat it as an update if prior report content is available. Do not silently discard previous mentor decisions.
+When the user says "redo" or "regenerate", treat it as an update if a prior version exists.
 
-## Evidence and assessment rules
+## Before drafting an update: plan first
 
-- Keep four kinds of information distinct: **documented profile** (CV/LinkedIn), **mentee-reported goal or context**, **mentor observation**, and **inference to validate**. Label each clearly in prose or table columns.
-- Quote only what is useful; summarize source material and avoid copying whole CV sections.
-- Describe seniority as a tentative scope estimate based on responsibilities, autonomy, and impact shown in the material. Never assign a definitive junior/mid/senior level based only on years of experience or a job title.
-- A skill absent from a CV is “not evidenced in the material,” not proof that the mentee lacks it. Use “gap to validate” until the mentor or mentee confirms it.
-- Do not infer personality, motivation, communication ability, English proficiency, or workplace behavior from writing style or a résumé. Use questions for the mentor when those observations have not been provided.
-- Do not promise job offers, recruiter attention, salary outcomes, or a fixed timeline to employment.
+For every update, first tell the mentor in a few lines what the new material changes: what will be added, what will be condensed, what (if anything) would be removed and why, and the resulting page count. Proceed once they agree, unless they already asked you to go ahead. Mentors care about not losing items they liked; nothing leaves the report silently.
 
-## Technical diagnosis and roadmap
+## Evidence rules
 
-Relate the profile to the mentee's stated target. TBX Tech commonly mentors Cloud Computing, DevOps, SRE, and practical AI use, but do not force all four tracks into every report.
+- Keep four kinds of information distinct and labeled: **documented** (CV/LinkedIn/portfolio), **reported by the mentee** (with session number, e.g. "relato 3"), **mentor observation**, and **inference to validate**.
+- Seniority is a tentative estimate from responsibilities, autonomy, complexity and impact, never a verdict from years or job title. Say it is a mentoring hypothesis, to be checked against the company's own criteria.
+- A skill missing from the CV is "not evidenced in the material", not a lack of knowledge.
+- Do not infer personality, motivation, English level, or behavior from writing style. Use only what the sessions showed; otherwise leave a question.
+- Reported progress is "relatado", not "concluído", until there is an artifact (repo, runbook, dashboard, certificate).
+- Never promise jobs, promotions, salaries or fixed timelines.
+- Quote little; summarize. Do not reproduce the CV.
 
-For preliminary gaps, consider relevant foundations and role-specific topics such as Linux and operating systems, networking, scripting (often Python), Git and collaboration, CI/CD, containers, cloud fundamentals, Infrastructure as Code, observability and reliability, security, and responsible practical use of AI tools or agent workflows. Select only topics that are relevant and not already evidenced; avoid a generic checklist presented as a diagnosis.
+## Technical roadmap
 
-For an individualized roadmap, order a small number of actions by dependency and impact. Give a rough time horizon only when the mentor/mentee has supplied available study time or when the estimate is explicitly labeled as a planning assumption. Prefer weekly effort ranges and milestones over promises such as “master this in three months.” Include hands-on practice and a way to demonstrate progress (lab, project, runbook, portfolio item, or interview explanation) where appropriate.
+- Tie every theme to the stated target (commonly Cloud, DevOps, SRE, platform, practical AI). Skip themes that do not serve it.
+- **Size the plan to the real study time.** Ask for it if unknown. Example: 1 h/day ≈ 5 h/week ≈ 260 h/year, which fits a 12-month plan, not 6. Show each block with weeks and hours (e.g. "6 sem. / 30 h"), and say the plan is reviewed after 30 days and may run longer.
+- **Order by dependency and by what the mentee already uses at work.** A typical base sequence for an operations profile: Linux/networking/troubleshooting → Git and containers → Kubernetes → observability/SRE → Python/Bash → CI/CD → Cloud → system design/reliability → Terraform/IaC, with AI as a study copilot from day one. Move a theme up when the mentee uses it daily; say that practicing it earlier counts toward its block.
+- Each block ends with a **verifiable deliverable** (runbook, lab repo with README, dashboard + alert, pipeline that fails then passes, diagram, postmortem).
+- Suggest a weekly split of the hours (e.g. 2 h content + 2 h labs + 1 h review/career/English) so career work does not add hours.
+- AI is a technical skill, not a soft skill: learn with it, but repeat commands without it; never paste secrets or client data into external tools.
 
-## Course and resource research
+## Courses, labs and resources
 
-Research current resources when making recommendations. Do not rely on remembered course names or hardcoded course URLs. If browsing is available, search and open the actual catalog/resource pages before recommending them. If browsing is unavailable, mark course research as pending and do not fabricate or guess URLs.
+Follow `references/resources.md`. In short: research live pages every time (no remembered URLs), put the TBX Tech catalog first when it has a matching course, add official provider paths and hands-on labs, and give 3-5 options per theme with access notes (free, free with sign-up, subscription, paid, certification paid). When the mentee sends a course they found, read its syllabus and say whether it fits the plan, which parts to prioritize, and its real duration. Every link in the PDF must be clickable and checked; write the check date.
 
-For each priority gap:
+## Career and soft skills
 
-1. Check the TBX Tech training catalog first for a directly relevant course. Include it first when it exists and its current page supports the recommendation. TBX is a preferred source for this mentoring workflow, not a reason to invent a matching course.
-2. Check official learning portals from the relevant technology provider (for example, AWS Skill Builder, Google Cloud Skills, or Microsoft Learn) and other credible free resources.
-3. Verify that each linked page loads, matches the named course or learning path, and states the current access/pricing conditions. Distinguish “free course,” “free learning material,” “free audit,” “trial,” and “paid certification/voucher.” Never describe a provider credential or certification exam as free unless the source confirms it.
-4. Recommend up to three options per priority gap, in order, with a short reason each fits. Prefer direct course pages over a platform homepage. Include the source/provider and access note beside each link. Record an “access checked” date in the source notes or PDF footer when practical.
+From the sessions, not from assumptions: CV and LinkedIn edits (bullets with technology + action + result or stated limit), 1:1 with the manager (expectations, criteria for the next level, priorities, autonomy, review date), making contributions visible, collaboration, English in real situations, interviews. For the final report, a 7-14/30/60/90-day career plan with owners and evidence works well. Dates are proposals unless the mentee and mentor agreed on them.
 
-If a catalog page is inaccessible or course availability cannot be verified, say that plainly and provide only alternatives that were checked. Keep source URLs in the PDF clickable.
+## Build the PDF
 
-## Career and soft-skill guidance
-
-Use evidence from mentoring conversations for recommendations about English, communication, collaboration, feedback, stakeholder management, one-on-ones, LinkedIn, and CV positioning. For sessions focused on career and soft skills, leave a short “mentor notes / to discuss” area with neutral prompts, such as asking how the mentee requests feedback or communicates project impact. Do not state that the mentee needs to improve a behavior unless the evidence supports it.
-
-Treat AI as a practical technical capability when the mentee's target makes it relevant: examples include using an assistant to learn, explain code, draft scripts, or develop agent/skill workflows while checking outputs and protecting sensitive data. Do not label AI proficiency as a soft skill by default.
-
-## Create or update the PDF
-
-1. Identify the output path from the user's request. If none is given, save the PDF next to the supplied mentoring material or in a clearly named output folder, using a non-sensitive filename such as `mentoria-plano-de-desenvolvimento.pdf`.
-2. If a previous PDF is supplied, inspect it and update that report's content and structure. If an editable source file is also supplied, preserve it. Do not create a competing “final” file without explaining which one is current.
-3. Use available document/PDF tools in the environment. Keep text selectable, links clickable, tables readable, typography accessible, and page breaks intentional. Use restrained neutral colors; do not add a logo or imply affiliation for generic reuse.
-4. Keep the PDF to two pages where the evidence permits and at most three pages. Remove repeated context before shrinking type. Follow the exact content guidance in `references/pdf-structure.md`.
-5. When generating a report that will be revised later, preserve a concise editable source (Markdown, DOCX, or the tool's native source) beside the PDF where practical. Use the source as the working master for later updates, not as an extra deliverable unless it helps continuity.
-6. Re-open or render the finished PDF and inspect page count, text clipping, table wrapping, clickable links, and page breaks. Fix visible layout problems before reporting completion.
-7. Tell the mentor what files were created/updated, which assumptions remain open, and whether course access was verified. Do not claim a link, course, or PDF layout was checked if it was not.
+1. Set up the mentee folder as in `references/versioning.md`.
+2. Write the content as JSON in `fontes/conteudo-vNN.json`, following `templates/exemplo-conteudo.json`. For an update, copy the previous version's JSON and edit it.
+3. Render with the bundled script (needs `pip install reportlab`):
+   `python3 <skill>/scripts/gerar_pdf.py fontes/conteudo-vNN.json versoes/<Nome>-vNN-AAAA-MM-DD.pdf`
+   Set `meta.max_pages`; the script fails when the page budget is exceeded. Cut repeated context before shrinking text.
+   If the script cannot run in your environment, produce the same structure with any PDF tool, keeping the same sections, labels and A4 layout.
+4. Check the result: render the pages to images and look at them (clipping, table wrapping, empty half pages, footer "n / total"), and confirm links are clickable.
+5. Update `HISTORICO.md` and write `Comparacao-vNN-1-vNN.md` (added / changed / condensed / removed and why / checks done). Confirm previous versions are untouched.
+6. Report to the mentor: files created, what changed, open assumptions, which links were verified today and which keep older check dates.
 
 ## Privacy
 
-Treat CVs, LinkedIn material, and meeting notes as sensitive personal data. Use them only for the requested mentoring report. Include only the mentee details needed to identify and support them; omit phone numbers, home addresses, personal email, and other contact details unless the user specifically asks to include them. Do not send or publish source material to external services. Avoid putting sensitive personal details in filenames.
+CVs, LinkedIn data, transcripts and reports are sensitive personal data. Use them only for this mentee's report. Omit phone, address, personal email and documents unless asked. Keep the mentee folder local; do not upload source material to external services; never put real mentee material in a shared or public repository (including this skill's repository).

@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "Mentoria de Carreira Tech | Marina Exemplo - Diagnóstico e roadmap",
+    "subject": "EXEMPLO FICTÍCIO - mentorada, empresa e fatos inventados para ilustrar o formato",
+    "footer": "Marina Exemplo  |  V02 - atualização após o 2º encontro  |  12 jan 2027",
+    "max_pages": 3
+  },
+  "pages": [
+    {
+      "eyebrow": "ATUALIZAÇÃO APÓS O 2º ENCONTRO | V02",
+      "title": "Seu próximo passo na carreira",
+      "subtitle": "Marina Exemplo • 12/01/2027 • Exemplo fictício: nenhum dado real de mentorado.",
+      "blocks": [
+        {"type": "table", "headers": ["Direção confirmada", "Tempo disponível"], "widths": [112, 62],
+         "rows": [["Sair do suporte N2 para uma vaga de DevOps / SRE júnior-pleno, mantendo-se na carreira técnica.",
+                   "Relato da mentorada: ~1 h/dia útil, 5 h/semana. Horizonte técnico de 12 meses, revisado após 30 dias."]]},
+        {"type": "heading", "text": "Perfil e diagnóstico acumulado"},
+        {"type": "body", "text": "<b>Currículo:</b> 3 anos em suporte de aplicações, atendimento de incidentes, consultas SQL e leitura de logs em servidores Linux. Curso técnico em redes. Docker usado em estudo pessoal."},
+        {"type": "table", "headers": ["Evidência / origem", "Leitura e próximo passo"], "widths": [86, 88],
+         "rows": [
+           ["Técnica • CV + encontro 1: Linux (logs, serviços), SQL, abertura de chamados para o time de infraestrutura.",
+            "Boa base operacional. Validar em cenários práticos: diagnóstico de disco, DNS e portas sem ajuda. Kubernetes não evidenciado no material: gap a validar."],
+           ["Automação • encontro 2: script Bash que reinicia um serviço e envia aviso por e-mail.",
+            "Iniciativa concreta. Próximo passo: versionar no Git, documentar e medir quantas intervenções manuais evita. Ganho ainda não medido."],
+           ["Inglês • autodeclarado no encontro 2: lê documentação, evita conversação.",
+            "Não avaliado pelos mentores. Treinar explicação curta de um incidente em inglês; sem estimar nível."]
+         ]},
+        {"type": "small", "text": "<b>Senioridade:</b> as responsabilidades relatadas sugerem atuação de júnior com alguns sinais de autonomia. É uma hipótese da mentoria, a validar com exemplos de impacto e com os critérios da empresa; não equivale a título formal."},
+        {"type": "heading", "text": "O que muda com este encontro"},
+        {"type": "table", "headers": ["Prioridade", "Ação concreta"], "widths": [39, 135],
+         "rows": [
+           ["1. Fundamentos sob pressão", "Resolver 2 cenários de troubleshooting Linux por semana e escrever um runbook curto de cada."],
+           ["2. Visibilidade", "Levar o script de reinício para o Git com README e apresentar ao líder na próxima 1:1."],
+           ["3. Direção de mercado", "Ler 5 vagas de DevOps júnior e anotar os 3 requisitos que mais se repetem (para validar o roadmap)."]
+         ]},
+        {"type": "callout", "text": "<b>Como ler este documento:</b> página 2 = roadmap técnico; página 3 = recursos e compromissos. Itens marcados \"a validar\" ainda não foram confirmados pela mentorada ou pelos mentores."}
+      ]
+    },
+    {
+      "eyebrow": "PLANO TÉCNICO | 52 SEMANAS / 260 H",
+      "title": "Roadmap de 12 meses",
+      "subtitle": "Blocos ordenados por dependência e pelo que a mentorada já usa no trabalho. Semanas são relativas ao início do plano; antecipar prática conta no bloco correspondente.",
+      "blocks": [
+        {"type": "table", "headers": ["Sem.", "Duração", "Tema", "Foco e evidência de aprendizagem"], "widths": [13, 25, 35, 101], "padding": 3.3,
+         "rows": [
+           ["1-6", "6 sem. / 30 h", "Linux, redes e troubleshooting", "Processos, serviços, disco/logs, DNS, TCP, HTTP/TLS. <b>Entrega:</b> 2 runbooks com sintoma, hipótese, comando e resultado."],
+           ["7-10", "4 sem. / 20 h", "Git + Docker", "Repositório com README; imagem, Dockerfile, redes, volumes e Compose. <b>Entrega:</b> app simples em container, versionada."],
+           ["11-18", "8 sem. / 40 h", "Kubernetes", "Pods, Deployment, Service, probes, requests/limits, eventos; kubectl e K9s. <b>Entrega:</b> app no cluster local + runbook de falha."],
+           ["19-24", "6 sem. / 30 h", "Observabilidade / SRE", "Prometheus, Grafana, alertas, SLI/SLO. <b>Entrega:</b> painel + alerta + SLO de laboratório explicados."],
+           ["25-32", "8 sem. / 40 h", "Python + CI/CD", "Scripts pequenos com testes; pipeline com lint, testes e build. <b>Entrega:</b> pipeline que falha e passa após correção."],
+           ["33-42", "10 sem. / 50 h", "Cloud", "Uma nuvem principal: rede, IAM, VM, custos. <b>Entrega:</b> ambiente documentado e removido ao final."],
+           ["43-52", "10 sem. / 50 h", "Terraform + projeto final", "HCL, state, plan/apply/destroy. <b>Entrega:</b> provisionar o lab e apresentar o projeto completo."]
+         ]},
+        {"type": "small", "text": "<b>Rotina de 5 h:</b> 2 h de conteúdo + 2 h de labs + 1 h de revisão, carreira e inglês. Reavaliar prazos após 30 dias; o plano pode passar de 12 meses sem problema. Nenhum bloco tem conclusão comprovada."},
+        {"type": "heading", "text": "IA como copiloto de estudo"},
+        {"type": "small", "text": "Usar IA para explicar comandos e revisar scripts, mas repetir cada comando sem ajuda depois. Nunca colar segredos, dados de clientes ou logs internos em ferramentas externas."}
+      ]
+    },
+    {
+      "eyebrow": "RECURSOS E COMPROMISSOS",
+      "title": "Cursos, laboratórios e próximos passos",
+      "subtitle": "Escolher um recurso principal e um laboratório por etapa; os demais são alternativas. No exemplo, os links são ilustrativos: reconfirmar acesso e preço a cada versão.",
+      "blocks": [
+        {"type": "table", "headers": ["Tema", "Recursos clicáveis", "Acesso / como usar"], "widths": [28, 82, 64], "link_columns": [1], "padding": 3.3,
+         "rows": [
+           ["Linux / redes", "[OverTheWire Bandit](https://overthewire.org/wargames/bandit/) • [SadServers](https://sadservers.com/scenarios)", "Gratuitos (SadServers tem plano pago). Fazer cenários antes de vídeos longos."],
+           ["Kubernetes", "[Docs: debug de aplicações](https://kubernetes.io/docs/tasks/debug/debug-application/) • [K9s](https://k9scli.io/topics/commands/) • [KodeKloud free labs](https://kodekloud.com/free-labs)", "Documentação aberta; labs gratuitos limitados. Exemplo: verificar condições na data da versão."],
+           ["Observabilidade", "[Grafana Fundamentals](https://grafana.com/tutorials/grafana-fundamentals/) • [SRE Workbook: Monitoring](https://sre.google/workbook/monitoring/)", "Gratuitos, em inglês. Ler trechos, não livros inteiros."],
+           ["Cloud", "[Google Cloud Skills Boost / Skills](https://www.skills.google/) • [Microsoft Learn](https://learn.microsoft.com/training/)", "Gratuitos para material; certificação é paga. Créditos de lab variam."]
+         ]},
+        {"type": "heading", "text": "Carreira e soft skills"},
+        {"type": "table", "headers": ["Tema", "Evidência / nota do mentor", "Ação sugerida"], "widths": [30, 70, 74],
+         "rows": [
+           ["CV e LinkedIn", "Revisados no encontro 2: bullets descrevem tarefas, não resultados.", "Reescrever 3 bullets com tecnologia + ação + resultado (ou limite, se não medido)."],
+           ["1:1 com liderança", "Mentorada relata não ter 1:1 regular.", "Pedir uma 1:1 para alinhar expectativas, critérios de crescimento e data de revisão."],
+           ["Inglês", "Autodeclarado: lê bem, evita falar.", "Ensaiar 2 min sobre um incidente em inglês por semana."]
+         ]},
+        {"type": "heading", "text": "Compromissos e pendências"},
+        {"type": "table", "headers": ["Ação", "Responsável", "Revisão"], "widths": [120, 27, 27],
+         "rows": [
+           ["Publicar o script de reinício no GitHub com README.", "Mentorada", "Encontro 3"],
+           ["Trazer 5 vagas lidas com requisitos anotados.", "Mentorada", "Encontro 3"],
+           ["Confirmar a nuvem principal do roadmap.", "Mentor + mentorada", "A combinar"]
+         ]},
+        {"type": "tiny", "text": "<b>Fontes:</b> currículo + notas dos encontros 1 e 2 (exemplo fictício). Links consultados em DD/MM/AAAA; matrículas e preços não testados."}
+      ]
+    }
+  ]
+}
