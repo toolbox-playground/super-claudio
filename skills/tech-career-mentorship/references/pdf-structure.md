@@ -1,77 +1,57 @@
 # Mentorship PDF Structure
 
-Use this structure as a compact, shareable working report. Aim for two pages; use a third only when validated course links or session updates cannot fit legibly. Do not shrink the type or remove context needed to understand a recommendation just to force fewer pages.
+A4, selectable text, clickable links, quiet navy/teal palette, no logo. `scripts/gerar_pdf.py` produces this layout from JSON; `templates/exemplo-conteudo.json` shows every block in use.
 
-## Header
+## Page budget by stage
 
-- **Title:** Plano de desenvolvimento profissional
-- **Mentee:** name as supplied, or omit if not supplied
-- **Updated:** current date
-- **Stage:** Diagnóstico inicial / Atualização da mentoria / Fechamento
-- **Target direction:** mentee's stated goal, or “A confirmar com o mentorando”
-
-Use a quiet neutral visual style, strong text contrast, readable body type, clear section headings, and clickable source links. No logo. Avoid decorative graphics that consume space.
-
-## Page 1 — Career snapshot
-
-### Current profile
-
-One short paragraph covering the person's evidenced experience, main areas, platforms/technologies, and relevant career progression. Mention employer names only when they help explain experience. Do not reproduce a full CV.
-
-### Assessment
-
-| Area | Current evidence | Reading / question |
+| Stage | Pages | Typical content |
 |---|---|---|
-| Relevant experience | Role, project, or responsibility supported by CV/LinkedIn/notes | What this demonstrates or what needs confirmation |
-| Strengths | Concrete technologies, outcomes, or responsibilities | Why it is useful for the stated target |
-| Scope estimate | Autonomy, complexity, and impact visible in examples | Tentative estimate; explain evidence and uncertainty |
-| Career direction | Mentee-stated goal | If absent, mark “to confirm” |
+| Initial diagnosis (v01) | 2 | Profile + preliminary gaps to validate + questions for session 1 |
+| Session updates (v02 onward) | 3 | Diagnosis, roadmap, resources (career table joins page 1 or 3) |
+| Final consolidation | up to 5 | Diagnosis, roadmap, resources, 90-day career plan, readings and closing |
 
-Keep experience, inference, and open questions explicit. “No evidence in the CV” does not mean “does not know.”
+Go past the budget only when the mentor agrees. Remove repeated context and condense wording before shrinking type; keep body text at 8 pt or larger.
 
-## Page 2 — Technical development
+## Every page
 
-For an initial report, label this section **Preliminary gaps to validate**. For later reports, use **Prioritized development plan** and make clear which priorities came from the mentoring conversations.
+- Header band and running header "MENTORIA DE CARREIRA TECH".
+- Eyebrow (stage and version, e.g. "ATUALIZAÇÃO APÓS O 3º ENCONTRO | V03"), a short human title, one-line subtitle with name, date, and what the page is based on.
+- Footer: `<Nome> | VNN - <stage> | <date>` and `n / total`.
 
-| Priority / theme | Evidence or gap to validate | Next action and proof of progress | Horizon | Learning resources |
-|---|---|---|---|---|
-| One focused theme per row | What is known and what remains uncertain | A bounded lesson, lab, project, or explanation the mentee can demonstrate | Only estimate when study time is known; otherwise “to agree” | Up to three current links, TBX first when relevant, with provider and access note |
+## Page 1 — Diagnosis
 
-Keep only the themes that match the career direction. Possible themes include Linux, networking, Python/scripting, Git, CI/CD, containers, cloud, IaC, observability/SRE, security, or practical AI. Do not include every theme by default.
+1. Two-column table: **Direção confirmada** (or "A confirmar com o mentorando") | **Tempo disponível** (study time and horizon).
+2. **Perfil e diagnóstico acumulado:** one-paragraph summary of the CV, then a table **Evidência / origem | Leitura e próximo passo**. Each evidence row names its origin ("CV", "relato 2", "observação do mentor") and each reading says what is confirmed, what to validate, and what is not evidenced.
+3. **Senioridade:** one small paragraph, tentative and evidence-based.
+4. **O que muda com este encontro** (updates) or **Perguntas para o primeiro encontro** (v01): 3 prioritized actions.
+5. A callout explaining how to read the document.
 
-When the target role or available study time is not known, use one or two conditional priorities and a question for the next session instead of a detailed month-by-month roadmap. After the target is agreed, show a small number of ordered stages with dependencies and practical outcomes.
+## Page 2 — Technical roadmap
 
-## Page 3 — Career, conversation notes, and commitments (optional)
+- Table **Sem. | Duração | Tema | Foco e evidência de aprendizagem**, one row per block, weeks and hours that add up to the plan (e.g. 52 weeks / 260 h at 5 h/week). Each row ends with a deliverable.
+- Weekly routine line (how the hours split), review after 30 days, "nenhum bloco tem conclusão comprovada" until proven.
+- Short paragraphs for immediate application: one priority exercise, AI as copilot (with data-safety rules), automation/portfolio, verdicts on courses the mentee brought.
 
-Use this page only if there are meaningful career/soft-skill observations, enough session decisions to track, or a handoff to another mentor.
+For v01 with unknown direction or time, replace the full table with **Lacunas preliminares a validar**: 2-4 conditional themes and the question that would settle each.
 
-### Career and professional practice
+## Page 3 — Resources (and career, in mid-cycle versions)
 
-| Topic | Evidence / mentor note | Suggested action or question |
-|---|---|---|
-| CV and LinkedIn | Specific content discussed or “not reviewed yet” | One concrete edit or a prompt to review together |
-| English | Self-report or observed evidence, or “not assessed” | Goal related to stated career direction; no proficiency guess |
-| AI use | Example of current use or “not assessed” | Safe, verifiable practice relevant to the target |
-| Soft skills | Mentor's concrete observation or mentee-reported situation | Action or neutral question; no personality labels |
+- Table **Tema | Recursos clicáveis | Tempo | Acesso / como usar**, links separated by " • ", TBX first when applicable.
+- Footnote with check dates and what was not tested.
+- Mid-cycle: a **Carreira e soft skills** table (**Tema | Evidência / nota do mentor | Ação sugerida**) for CV/LinkedIn, 1:1, English, AI use, communication, plus **Compromissos e pendências** (**Ação | Responsável | Revisão**). Only agreements that were actually made go in as commitments; the rest are suggestions.
 
-For mentor handoff, prompts can include: “How do you currently ask for feedback?”, “What project impact would you like to communicate more clearly?”, and “Would a regular one-on-one with your manager help clarify expectations?” Include only prompts relevant to the conversation.
+## Pages 4-5 — Final consolidation only
 
-### Agreed actions
-
-| Action | Owner | Target date / check-in |
-|---|---|---|
-| Specific commitment agreed in the session | Mentee / mentor | Date or “to agree” |
-
-Do not turn a suggested action into an agreement unless the mentee and mentor actually agreed to it.
+- **Plano de carreira de 90 dias:** table **Quando (7-14 / 30 / 60 / 90 dias) | O que fazer | Evidência / responsável**.
+- **Roteiro curto para a 1:1:** expectations, priorities and autonomy, growth and review date, as questions the mentee can ask.
+- **Hábitos de comunicação e posicionamento:** communication, understanding the business, English, CV/LinkedIn/market.
+- **Leituras e cursos:** table **Janela sugerida | Recurso / acesso | Aplicação**; an optional library for later; mark titles cited without a precise reference as "a confirmar".
+- **Fechamento:** what the mentee owns, what the mentors still owe (materials promised), continuity (next check-in suggested, not scheduled unless it was).
 
 ## Wording examples
 
-- **Evidence:** “The CV describes maintaining Linux systems and automating recurring tasks with Python.”
-- **Inference:** “This suggests practical operations experience; confirm the level of independent ownership in the next session.”
-- **Unknown:** “The supplied material does not identify a target cloud provider.”
-- **Preliminary gap:** “Cloud networking is a useful area to validate for the stated SRE direction; current depth is not established by the CV.”
-- **Resource note:** “Free learning material; certification exam is paid (access checked YYYY-MM-DD).” Include this distinction only when confirmed by the linked source.
-
-## Footer
-
-Use a small footer with page number and “Mentoria — atualizado YYYY-MM-DD”. Add an evidence/source note only when needed to distinguish CV/LinkedIn facts from session observations. Do not include private contact details or a generic legal disclaimer.
+- Evidence: "Relato 2: criou um fluxo que filtra alertas de e-mail para o canal do time."
+- Inference: "Sugere iniciativa em automação; impacto ainda não medido."
+- Unknown: "O material não indica a nuvem principal; definir no próximo encontro."
+- Gap: "Kubernetes não evidenciado no CV: gap a validar, não ausência de conhecimento."
+- Resource note: "Material gratuito; certificação paga (consultado em DD/MM/AAAA)."
