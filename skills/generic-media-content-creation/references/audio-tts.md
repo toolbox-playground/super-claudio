@@ -66,9 +66,14 @@ with open("output.mp3", "wb") as f:
 
 `eleven_monolingual_v1`, `eleven_multilingual_v1`, and `scribe_v1` were removed on July 9, 2026. Migrate to `eleven_multilingual_v2` or `eleven_v3` for TTS; `scribe_v2` or `scribe_v2_realtime` for STT.
 
-## ElevenLabs v4 — Previewed at ElevenSummit Warsaw (Not Yet Released)
+## ElevenLabs v4 / v4 Turbo — Released Sept 28, 2026 (Now Flagship)
 
-ElevenLabs previewed its next-generation v4 voice model at ElevenSummit in Warsaw (June 2026). As of July 2026, v4 has **not been released** — no model ID, API endpoint, or release date announced. Preview samples demonstrated expressive delivery with emotion, intent, and accent — positioning it as "performance acting" rather than text-to-speech. Check elevenlabs.io/changelog for the GA announcement.
+ElevenLabs shipped v4 and v4 Turbo on September 28, 2026, superseding v3 as the flagship model. 90+ languages (up from ~70 on v3), with the biggest quality gains in Japanese, Brazilian Portuguese, Mandarin, and Cantonese. v4 Turbo targets real-time voice agents (~100ms median inference, ~150ms TTFA, bidirectional streaming) and is now the recommended low-latency pick over Flash v2.5.
+
+- **Free tier:** 10,000 credits/month (~10 min); no commercial license on free (same restriction as v3)
+- **Pricing:** $80/1M characters (v4), $40/1M (Turbo) standard; a launch promo at $22/$11 per 1M ended Oct 12, 2026 — confirm current rate at elevenlabs.io/pricing before quoting a price
+- **Leaderboard note:** ElevenLabs claims #1 on the Artificial Analysis Provider Voice Arena for v4 (Sept 2026) — a vendor claim; see the "TTS leaderboard" caveat near the bottom of this file, rankings are now split across multiple contested views
+- Best for: production voiceovers needing the broadest language coverage; v4 Turbo for low-latency voice agents already in the ElevenLabs ecosystem
 
 
 ## ElevenLabs Flash v2 / v2.5 — Ultra-Low-Latency Voice Agents
@@ -126,6 +131,15 @@ Alibaba's Fun-Realtime-TTS briefly held #1 on the Artificial Analysis Speech Are
 - **Streaming:** Real-time — audio is delivered as it is synthesized, no wait for full output
 - **Best for:** Production TTS needing top-3 quality with streaming; developers in the Alibaba Cloud ecosystem; multilingual content with regional accent fidelity
 - **Not ideal for:** Zero-cost self-hosted deployment (use Kokoro or Chatterbox); on-device mobile (use NeuTTS Air)
+
+## Gemini 3.8 Flash TTS / Flash-Lite — Supersedes 3.1/3.5 (Sept 22-23, 2026)
+
+Google launched Gemini 3.8 Flash TTS and Flash-Lite TTS on September 22-23, 2026, superseding the 3.1/3.5 Flash TTS entries below as the current Gemini TTS flagship. 100-130 languages (sources vary) and 2,000+ voices, with custom voice creation from a natural-language prompt. Flash-Lite targets high-volume dubbing and voice agents specifically.
+
+- **URL:** aistudio.google.com | Vertex AI
+- **Pricing:** $0.50/1M input text tokens, $9.00/1M output audio tokens — promotional rate, reportedly reverts higher on Jan 1, 2027; confirm current pricing before quoting
+- **Leaderboard note:** Google claims #1 on the Hume AI Overall Quality Index — a vendor claim, not independently confirmed
+- Best for: the same use cases as 3.1/3.5 below, now at broader language coverage; use Flash-Lite specifically for high-volume dubbing/voice-agent pipelines
 
 ## Gemini 3.1 Flash TTS — Free, 70+ Languages, Style-Controllable (NEW Apr 2026)
 
@@ -238,6 +252,13 @@ Deepgram Aura-2 targets enterprises building production voice systems where upti
 - Languages: 7 (English, Spanish + others)
 - Best for: enterprise voice agents, high-volume production systems, call center bots
 - Not ideal for: artistic/emotional content where ElevenLabs or Fish Audio excel
+
+## Deepgram Flux TTS — Conversation-Native TTS (NEW ~Aug 12, 2026)
+
+Deepgram Flux TTS is a new model distinct from Aura-2 (below): it reads full conversation context rather than per-line, so it needs no SSML or prompt engineering to get natural delivery. ~80ms TTFA under load. Deepgram's own benchmarks claim roughly half the word-error-rate of ElevenLabs v3 and a third that of Cartesia Sonic 3.5 on their internal tests — vendor-reported, treat as a claim pending independent confirmation.
+
+- **URL:** deepgram.com
+- **Best for:** real-time conversational voice agents specifically (use Aura-2 below for general enterprise production where uptime/pricing transparency matter more than conversational nuance)
 
 ## Rime TTS — 300+ Voices, Sociolinguistics-Based, Sub-100ms
 
@@ -471,6 +492,10 @@ Speechmatics launched its own neural TTS in 2026 alongside its industry-leading 
 - **Latency:** ~80–100ms TTFA (streaming)
 - **Best for:** High-volume English voice agents and production pipelines where cost matters most; single-vendor STT+TTS integration
 - **Not ideal for:** Multilingual content or theatrical emotional range (use Fish Audio or ElevenLabs for those)
+
+## Leaderboard Caveat (as of Dec 2026)
+
+The Artificial Analysis Speech Arena rankings cited throughout this file (e.g. Qwen-Audio-3.0-TTS-Plus #1, Speechify SIMBA 3.2 #2, mid-July 2026) are now ~5 months stale and the leaderboard itself has fragmented into separate "main," "provider-voice," "controlled-voice," and "open-weights" views that don't agree with each other. Third-party summaries conflict on the current #1 — candidates include ElevenLabs Eleven v4 (released Sept 28, 2026, see above) and Alibaba's successor model Qwen-Audio-3.1-TTS-Plus. **Don't treat any single Elo number below as current — check artificialanalysis.ai/text-to-speech directly for the live ranking**, and treat the rows below as historical context for relative positioning rather than a current leaderboard.
 
 ## Choosing Between Tools
 
