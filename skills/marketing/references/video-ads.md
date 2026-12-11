@@ -300,7 +300,7 @@ TikTok's own AI toolset inside Creative Center and Ads Manager, now powered by D
 - **Digital Avatars** — AI presenters for UGC-style ads without filming
 - **Voiceover Avatars** — licensed actors voice scripts in 30+ languages
 - **Product Avatars** — AI presenter showcases product on-screen during the ad
-- **Video Generation** — powered by Dreamina Seedance 2.0 (better product consistency, more natural motion, less manual correction post-gen)
+- **Video Generation** — upgraded to Dreamina Seedance 2.5 (rolled into Symphony Aug 3, 2026; better product consistency, more natural motion, less manual correction post-gen); max AI-generated video length doubled from 15s to 30s, multi-modal reference uploads raised from 9 to 50 images
 - **Reference to Video** — upload specific images/products and pin them to exact moments in the generated video
 - **Multilingual Dubbing** — auto-dub existing videos for new markets
 - **Auto Selection** — centralizes creator content, product assets, and Symphony-generated creative in one pool; automatically assigns each asset to the placement where it's predicted to perform best; comparable to Meta Advantage+ and Google Performance Max
@@ -358,6 +358,13 @@ TikTok launched its Agentic Hub on June 30, 2026: a marketplace of first- and th
 **Launch partners:** HubSpot (CRM sync), Wix (storefront integration), Constant Contact (audience import), Mobvista (DSP connections)
 
 **Access:** business.tiktok.com → Agentic Hub (generally available to all TikTok for Business accounts)
+
+## TikTok Symphony API Update — Seedance 2.5 + BytePlus Tokens (Nov 8, 2026)
+
+TikTok updated the Symphony API on November 8, 2026: Symphony Agent now generates video via Dreamina Seedance 2.5 (up from 2.0), and the API brings together Dreamina Seedance models, Symphony Agent capabilities, Trends Library, and video editing/extension in one interface advertisers can call from their own creative-management tools. Advertisers now pay for AI video generation using BytePlus usage tokens.
+
+**Access:** business.tiktok.com → Symphony API; Seedance 2.5 via free Symphony credits is allowlist-only at launch — contact a TikTok rep for access.
+**Source:** ads.tiktok.com/business (TikTok Symphony blog), corroborated by ppc.land and MediaPost coverage (Nov 2026).
 
 ## Google Ads Asset Studio — Veo, Gemini & Nano Banana Inside Google Ads
 
