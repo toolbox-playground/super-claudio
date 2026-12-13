@@ -40,31 +40,32 @@ Mureka v8 is the go-to for developers and technical producers: native API, stem 
 - Commercial rights: full ownership on paid plans (royalty-free, use in ads/videos/streaming)
 
 
-## ElevenLabs Music v2 — Genre-Switching AI Music with API Access (May 2026)
+## ElevenLabs Music v2.5 — Richer Melodies, Now Default (Sept 2026)
 
-ElevenLabs launched ElevenMusic as an iOS app on April 1, 2026, then shipped Music v2 on May 26, 2026 — a major upgrade adding mid-track genre switching, chunk-based composition plans, and full API access across ElevenMusic, ElevenCreative, and ElevenAPI.
+ElevenLabs launched ElevenMusic as an iOS app on April 1, 2026, shipped Music v2 on May 26, 2026, then Music v2.5 on September 11, 2026 — now the default model for prompted and reference generation in ElevenMusic. v2.5 improves instrument realism and adds more layering/movement to generated tracks; Music v2 remains available for users who prefer it.
 
-- URL: elevenlabs.io (ElevenMusic iOS, ElevenCreative web app, ElevenAPI)
-- **API model_id:** `music_v2` (on Generate music, Stream music, Generate music detailed, Upload music endpoints)
-- Free tier: up to 7 songs/day in ElevenMusic app (personal use only; no commercial rights on free)
-- Commercial use: Starter plan+ (Music v2 trained on licensed data — cleared for commercial use on paid plans)
+- URL: elevenlabs.io (ElevenMusic iOS, ElevenCreative web app, Studio, Flows, ElevenAPI)
+- Free tier: up to 7 songs/day in ElevenMusic app; 5 lossless downloads/day on the Free plan (personal use only; no commercial rights on free)
+- Commercial use: trained on licensed data, cleared for commercial use on paid plans; Pro plan gets 400 lossless downloads/month
 - Input: natural language text prompt; control lyrics on/off, song length, writing style, genre
 - **Genre-switching mid-track:** one generation can shift between wildly different styles (operatic intro → metal breakdown → ambient outro)
 - **Chunk-based composition:** build tracks section by section using GenerationChunk and AudioRefChunk objects — intro, verse, chorus, bridge, outro — each preserving tonal continuity across the full track
 - **Inpainting:** rebuild specific sections (e.g., only the bridge) without touching the rest of the song
-- Better multilingual lyrics and arrangement vs Music v1
+- **Restrictions:** downloads of tracks that imitate other artists or existing musicians are blocked
+- Better multilingual lyrics and arrangement vs Music v1; vocals described as sounding native in the user's language
 - Best for: developers integrating music generation via API (ElevenAPI); ad music and branded content (ElevenCreative); quick casual generation (ElevenMusic iOS app)
 
-## MiniMax Music 2.5 — Structural Control + Studio-Grade Fidelity (Jan 2026)
+## MiniMax Music 3 — Open-Weights, 5-Minute Songs, Hierarchical Generation (Aug 2026)
 
-MiniMax Music 2.5 (released January 29, 2026) adds paragraph-level precision control over song structure and fixes the "muddy mixing" artifact common in AI music through improved spectral separation between vocals and instrumentation.
+MiniMax Music 3 (weights released August 13, 2026) supersedes Music 2.5 and is MiniMax's first open-weights music model: an ~11.1B-parameter text-to-music model using a two-stage hierarchical design that separates long-range song structure from frame-level acoustic detail, plus an 8-layer RVQ tokenizer. Takes lyrics with section tags and a music-description prompt, returns a complete song up to 5 minutes as 32kHz/16-bit stereo WAV in one generation.
 
-- URL: minimax.io/audio | API: wavespeed.ai/models/minimax/music-2.5
-- Free tier: limited via minimax.io; API via WaveSpeedAI (pay-as-you-go)
-- **14+ structural tags:** `[Intro]`, `[Verse]`, `[Chorus]`, `[Bridge]`, `[Interlude]`, `[Build-up]`, `[Hook]`, `[Outro]` — placed inline in the prompt to control song layout section by section
-- **Audio fidelity:** Optimized soundstage keeps vocals and instruments in separate spectral regions — the key improvement over Music 2.0
-- Best for: generation where song structure matters (commercial jingles, video scoring with section-to-cut sync, multi-verse songs with distinct parts)
-- Not ideal for: stem export or MIDI (use Mureka v8); on-demand free generation (use Suno free tier)
+- **URL / weights:** minimax.io/audio; model card via HuggingFace (search "MiniMax-Music3")
+- **License:** MiniMax-Music3 Community License — free self-hosted commercial use; must display "MiniMax-Music3" in product UI; orgs over $20M revenue need separate authorization
+- **Cost:** Free to download and self-host (GPU compute only); hosted API pricing was still being finalized at launch — check minimax.io/audio or wavespeed.ai for current rates
+- **Structure control:** Retains Music 2.5's section-tag approach (`[Intro]`, `[Verse]`, `[Chorus]`, `[Bridge]`, `[Outro]`, etc.) within the new hierarchical architecture
+- **Caveat:** No independent benchmarks vs. Suno/Udio published yet at launch
+- Best for: self-hosted/open-weight commercial music generation with structural control; teams wanting to avoid per-generation API costs at scale
+- Not ideal for: stem export or MIDI (use Mureka v8); on-demand free generation with zero setup (use Suno free tier or Google Flow Music)
 
 ## Google Flow Music (formerly Producer.ai / Riffusion) — Google-Owned, Free, Lyria 3 Powered
 
@@ -105,7 +106,7 @@ Beatoven.ai generates mood-based background music from text descriptions, purpos
 - **Video-to-music:** Upload a video file; AI analyzes the visual content and generates a matching soundtrack automatically
 - **Emotion control:** 16 moods (happy, sad, motivational, scary, relaxing, etc.) + regional sound styles + adjustable tempo
 - Best for: YouTubers, podcasters, course creators, and game devs needing mood-appropriate instrumentals with clean commercial licensing
-- Not ideal for: full songs with vocals (use Suno or MiniMax Music 2.5); stem separation (use Mureka v8 or Stable Audio 3.0)
+- Not ideal for: full songs with vocals (use Suno or MiniMax Music 3); stem separation (use Mureka v8 or Stable Audio 3.0)
 
 ## Free Royalty-Free Music (no generation needed)
 
@@ -124,4 +125,4 @@ For background music without AI generation:
 | Unique branded sound | Speed matters |
 | Need API / stems / MIDI (Mureka) | Budget is zero |
 
-> **Note:** As of June 2026, Udio's licensed platform has launched but operates as a walled garden — audio cannot be downloaded or exported. For any use case where you need to keep or use the generated audio, use Suno (paid), ElevenLabs Music v2 (free for personal; Starter plan+ for commercial), Google Flow Music / flowmusic.app (free, Google), or a royalty-free library instead.
+> **Note:** As of June 2026, Udio's licensed platform has launched but operates as a walled garden — audio cannot be downloaded or exported. For any use case where you need to keep or use the generated audio, use Suno (paid), ElevenLabs Music v2.5 (free for personal; Starter plan+ for commercial), Google Flow Music / flowmusic.app (free, Google), or a royalty-free library instead.
