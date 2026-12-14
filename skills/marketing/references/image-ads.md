@@ -8,7 +8,7 @@
 |------|-----|------|
 | **Canva** | Banners, carousels, social posts | Yes (free tier) |
 | **Adobe Express** | Quick resizing, brand kits | Free tier |
-| **Nano Banana 2** | Product in lifestyle scene | Check site |
+| **Nano Banana 3** | Product in lifestyle scene (now supports layers, transparent PNG export, 8K upscaling, precise object edits) | Check site |
 | **Flux via fal.ai** | AI-generated product images | API credits |
 
 ### Canva Ad Creation Workflow
