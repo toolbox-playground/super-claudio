@@ -25,13 +25,13 @@ Read these before writing anything:
 
 ## Local examples (optional, private)
 
-The mentor may keep real past reports in a private local folder, by default `~/Documents/Mentoria-Tech/exemplos/` (or a path the mentor names). If it exists, open the most recent PDF and its `fontes/` before drafting a new mentee's report, and match its tone, density and layout. Those files contain real mentees' personal data: read them for style only, never copy their facts into another mentee's report, and never commit, upload or quote them outside that machine.
+Past mentees' folders (`~/Downloads/mentoria-*/` by default, see `references/versioning.md`, or a path the mentor names) are the style reference. If any exist, open the most recent PDF and its `fontes/` before drafting a new mentee's report, and match its tone, density and layout. Those files contain real mentees' personal data: read them for style only, never copy their facts into another mentee's report, and never commit, upload or quote them outside that machine.
 
 ## Inputs and stages
 
 Accept any mix of: CV (PDF, DOCX, text), LinkedIn URL or export, portfolio/GitHub, session notes, meeting summaries, full transcripts, a previous report, and goals or constraints the mentee shared (study time, preferred cloud, wish to stay technical or move to management). If LinkedIn requires sign-in, ask for an export or pasted sections instead of guessing. If one detail is missing, proceed and list it as an open question.
 
-Write in the user's language; default to concise Brazilian Portuguese.
+Write in the user's language; default to concise Brazilian Portuguese. The PDF is shared with the mentee from the first version: address them directly ("você"), frame gaps as next steps, and keep notes meant only for the mentor out of the PDF (put them in your reply or in `HISTORICO.md`).
 
 Pick the stage from the material:
 

@@ -4,11 +4,11 @@ Every mentoring session produces a new, numbered, immutable PDF. The mentor must
 
 ## Folder layout
 
-Default root: `~/Documents/Mentoria-Tech/` (use another path if the mentor names one). One folder per mentee, named with a short, non-sensitive slug:
+Default: one folder per mentee directly in `~/Downloads/`, named `mentoria-<apelido>` with the name the mentor uses for the mentee (e.g. `mentoria-germano`). Use another root if the mentor names one. Sibling `mentoria-*` folders are earlier mentees and serve as private style references.
 
 ```
-Mentoria-Tech/
-  <aluno>/
+~/Downloads/
+  mentoria-<apelido>/
     entrada/                 # CV, LinkedIn export, notes, transcripts as received
     versoes/
       <Nome>-v01-AAAA-MM-DD.pdf
@@ -19,7 +19,7 @@ Mentoria-Tech/
       links-vNN.json         # optional: URLs checked, status, date
     HISTORICO.md
     Comparacao-v01-v02.md
-  exemplos/                  # optional: private past reports used only as style reference
+  mentoria-<outro-aluno>/    # earlier mentees: private style reference only
 ```
 
 ## Rules
