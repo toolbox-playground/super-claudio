@@ -41,6 +41,10 @@ Pick the stage from the material:
 
 When the user says "redo" or "regenerate", treat it as an update if a prior version exists.
 
+## Reading the career direction
+
+SRE, Cloud Engineer, DevOps and Platform Engineer overlap heavily: one professional commonly does all of them, and it is normal to present oneself with several in one headline (e.g. "SRE & Cloud Engineer | AWS | DevOps | CI/CD | IaC"). When a CV, a LinkedIn profile and a headline name different titles from this family, read them as one direction written in different words, not as an inconsistency or an undefined target. State the direction (e.g. "SRE & Cloud Engineer em AWS, com práticas DevOps") and, at most, suggest one shared title for all materials. Treat a different seniority word in the titles (Júnior vs. Pleno) as a separate point about level, checked against evidence. Mark the direction "a confirmar" only when the materials point to genuinely different fields (e.g. cloud operations vs. data science vs. a non-technical career).
+
 ## Before drafting an update: plan first
 
 For every update, first tell the mentor in a few lines what the new material changes: what will be added, what will be condensed, what (if anything) would be removed and why, and the resulting page count. Proceed once they agree, unless they already asked you to go ahead. Mentors care about not losing items they liked; nothing leaves the report silently.

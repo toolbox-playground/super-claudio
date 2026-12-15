@@ -20,7 +20,7 @@ Go past the budget only when the mentor agrees. Remove repeated context and cond
 
 ## Page 1 — Diagnosis
 
-1. Two-column table: **Direção confirmada** (or "A confirmar com o mentorando") | **Tempo disponível** (study time and horizon).
+1. Two-column table: **Direção** (the direction read from CV/LinkedIn/sessions; overlapping titles such as SRE, Cloud and DevOps are one direction, see SKILL.md) | **Tempo disponível** (study time and horizon).
 2. **Perfil e diagnóstico acumulado:** one-paragraph summary of the CV, then a table **Evidência / origem | Leitura e próximo passo**. Each evidence row names its origin ("CV", "relato 2", "observação do mentor") and each reading says what is confirmed, what to validate, and what is not evidenced.
 3. **Senioridade:** one small paragraph, tentative and evidence-based.
 4. **O que muda com este encontro** (updates) or **Perguntas para o primeiro encontro** (v01): 3 prioritized actions.
