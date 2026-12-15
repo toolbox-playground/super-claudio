@@ -15,14 +15,15 @@ Go past the budget only when the mentor agrees. Remove repeated context and cond
 ## Every page
 
 - Header band and running header "MENTORIA DE CARREIRA TECH".
-- Eyebrow (stage and version, e.g. "ATUALIZAÇÃO APÓS O 3º ENCONTRO | V03"), a short human title, one-line subtitle with name, date, and what the page is based on.
+- Eyebrow (stage and version, e.g. "PERFIL E DIAGNÓSTICO DE CARREIRA | V01" or "ATUALIZAÇÃO APÓS O 3º ENCONTRO | V03"), a short human title, one-line subtitle with name, date, and what the page is based on.
+- Page 1 title is **Seu próximo passo na carreira** in every version, the first one included. Never frame the document as an onboarding ("ponto de partida", "preparação"): from v01 it is a career profile and diagnosis.
 - Footer: `<Nome> | VNN - <stage> | <date>` and `n / total`.
 
 ## Page 1 — Diagnosis
 
-1. Two-column table: **Direção confirmada** (or "A confirmar com o mentorando") | **Tempo disponível** (study time and horizon).
-2. **Perfil e diagnóstico acumulado:** one-paragraph summary of the CV, then a table **Evidência / origem | Leitura e próximo passo**. Each evidence row names its origin ("CV", "relato 2", "observação do mentor") and each reading says what is confirmed, what to validate, and what is not evidenced.
-3. **Senioridade:** one small paragraph, tentative and evidence-based.
+1. Two-column table: **Direção** (the direction read from CV/LinkedIn/sessions; overlapping titles such as SRE, Cloud and DevOps are one direction, see SKILL.md) | **Tempo disponível** (study time and horizon).
+2. **Perfil e diagnóstico de carreira** (v01) or **Perfil e diagnóstico acumulado** (later versions): one-paragraph summary of the CV, then **Diagnóstico técnico atual**, a table **Base comprovada / Evidência e origem | Leitura para a mentoria**. Each evidence row names its origin ("CV", "relato 2", "observação do mentor") and each reading says what is confirmed, what to validate, and what is not evidenced.
+3. **Senioridade e posicionamento:** one small paragraph, tentative and evidence-based.
 4. **O que muda com este encontro** (updates) or **Perguntas para o primeiro encontro** (v01): 3 prioritized actions.
 5. A callout explaining how to read the document.
 
@@ -39,6 +40,10 @@ For v01 with unknown direction or time, replace the full table with **Lacunas pr
 - Table **Tema | Recursos clicáveis | Tempo | Acesso / como usar**, links separated by " • ", TBX first when applicable.
 - Footnote with check dates and what was not tested.
 - Mid-cycle: a **Carreira e soft skills** table (**Tema | Evidência / nota do mentor | Ação sugerida**) for CV/LinkedIn, 1:1, English, AI use, communication, plus **Compromissos e pendências** (**Ação | Responsável | Revisão**). Only agreements that were actually made go in as commitments; the rest are suggestions.
+
+## Last section of every version — Fontes consultadas
+
+End the PDF with **Fontes consultadas**: the documents received (by type, not by file path) and every page consulted for the diagnosis as clickable links (LinkedIn profile and the detail pages read, portfolio/Medium/GitHub articles, catalogs), plus the consultation dates. Course and lab links stay in the resources table; this list is about the mentee's own material, so the mentor can check where each statement came from.
 
 ## Pages 4-5 — Final consolidation only
 
