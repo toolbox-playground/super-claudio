@@ -8,9 +8,9 @@ Sources to search when looking for Claude Code skills and plugins.
 |--------|-----|-------|
 | Claude Code Plugins (official) | code.claude.com/docs/en/discover-plugins | Official Claude Code plugin directory |
 | Claude.ai Plugins + Skills + Connectors (official) | claude.ai/customize | Unified browse surface (launched March 31, 2026) — skills, connectors, and plugins in one place with typed filters and one-click install; Team/Enterprise admins can pin skills workspace-wide |
-| **Claude Plugins Official** (Anthropic GitHub) | github.com/anthropics/claude-plugins-official | Anthropic-managed, high-quality plugin directory |
+| **Claude Plugins Official** (Anthropic GitHub) | github.com/anthropics/claude-plugins-official | Anthropic-managed, high-quality plugin directory; README now points third-party plugin submissions to `claude.ai/directory/manage` and browsing to `claude.ai/plugins` rather than this repo directly |
 | **Anthropic Skills** (Anthropic GitHub) | github.com/anthropics/skills | Official public Agent Skills repo (May 2026); includes spec, example skills, and skill-creator; all skills available to Claude.ai paid plans |
-| **Claude Plugins Community** (Anthropic GitHub) | github.com/anthropics/claude-plugins-community | Read-only mirror of Anthropic's community plugin marketplace — third-party plugins that passed automated security scanning; add manually: `claude plugin marketplace add anthropics/claude-plugins-community`; submit plugins at clau.de/plugin-directory-submission |
+| **Claude Plugins Community** (Anthropic GitHub) — **DEPRECATED** | github.com/anthropics/claude-plugins-community | Repo's own README now states it is deprecated and will be archived/deleted; plugins installed from it may stop loading. Use **claude.ai/plugins** instead (the current official browse surface for both official and third-party plugins) |
 
 ## Community Marketplaces
 
