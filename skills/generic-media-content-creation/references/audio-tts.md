@@ -127,9 +127,18 @@ Alibaba's Fun-Realtime-TTS briefly held #1 on the Artificial Analysis Speech Are
 - **Best for:** Production TTS needing top-3 quality with streaming; developers in the Alibaba Cloud ecosystem; multilingual content with regional accent fidelity
 - **Not ideal for:** Zero-cost self-hosted deployment (use Kokoro or Chatterbox); on-device mobile (use NeuTTS Air)
 
-## Gemini 3.1 Flash TTS — Free, 70+ Languages, Style-Controllable (NEW Apr 2026)
+## Gemini 3.8 Flash TTS — Free, 130 Languages, New Flagship (Dec 2026)
 
-Google's Gemini 3.1 Flash TTS (launched April 15, 2026) delivers natural, expressive speech with inline audio tags for style and pacing control — and is currently free in AI Studio during preview. Ranked **~#3 on the Artificial Analysis TTS Arena** (Elo ~1,217; held #1 through May 2026, briefly at #2 in June 2026 when Alibaba's Fun-Realtime-TTS surpassed it, then Inworld TTS-1.5 Max claimed #1 in July 2026 at Elo 1,238).
+Google's Gemini 3.8 Flash TTS supersedes the 3.1/3.5 Flash TTS line below as the recommended default (model ID `gemini-3.8-flash-tts`, plus a Flash-Lite variant). Google claims #1 on Hume AI's Overall Quality Index (Flash-Lite #2) and #1 on Hume AI's Voice Design Benchmark (71.4 vs. ElevenLabs Voice Design v3 at 45.4 on accent modeling) — **note these are Google's own self-reported benchmarks on a different leaderboard (Hume AI), not the Artificial Analysis Speech Arena** cited elsewhere in this file; don't conflate the two. Supports 130 languages. GA via the Gemini API and Google AI Studio; exact release date beyond "July 2026 doc update" unconfirmed.
+
+- **URL:** ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-tts
+- **Languages:** 130 (up from 70+ in Gemini 3.1 Flash TTS)
+- **Best for:** Multilingual voiceovers needing the broadest language coverage of any Google TTS model; voice-design-heavy use cases (accent modeling)
+- **Not ideal for:** Cases needing an Artificial Analysis Speech Arena ranking — none published for 3.8 as of this scan; use the 3.1/3.5 entry below for that comparison point
+
+## Gemini 3.1 Flash TTS — Free, 70+ Languages, Style-Controllable (superseded by Gemini 3.8 above)
+
+Google's Gemini 3.1 Flash TTS (launched April 15, 2026) delivers natural, expressive speech with inline audio tags for style and pacing control — and is currently free in AI Studio during preview. Ranked **~#3 on the Artificial Analysis TTS Arena** (Elo ~1,217; held #1 through May 2026, briefly at #2 in June 2026 when Alibaba's Fun-Realtime-TTS surpassed it, then Inworld TTS-1.5 Max claimed #1 in July 2026 at Elo 1,238). No reliable, independently-verified Elo update found for this arena past July 2026 as of this scan — these figures are left as the last-confirmed snapshot rather than replaced with unverifiable newer numbers.
 
 - **URL:** aistudio.google.com | Vertex AI | cloud.google.com/text-to-speech
 - **Free tier:** Yes — free in Google AI Studio (preview; rate limited); also accessible in Google Vids
@@ -499,7 +508,7 @@ Speechmatics launched its own neural TTS in 2026 alongside its industry-leading 
 | Ultra-fast batch TTS, drop-in OpenAI TTS replacement | Kokoro TTS (Apache 2.0, 82M params, 96× real-time, fixed voices) |
 | Human-like conversational naturalness (pauses, ums, breaths) | Sesame CSM-1B (Apache 2.0, English only, CUDA required) |
 | Long-form multi-speaker narration (audiobooks, podcasts) | VibeVoice-TTS-1.5B (MIT, up to 90 min / 4 speakers, research use) |
-| Multilingual style-controllable TTS, free for developers | Gemini 3.1 Flash TTS (70+ languages, audio tags, free in AI Studio); Gemini 3.5 Flash TTS ($6/1M output — cheapest option) |
+| Multilingual style-controllable TTS, free for developers | Gemini 3.8 Flash TTS (130 languages, new default, Dec 2026); Gemini 3.1 Flash TTS (70+ languages, audio tags, free in AI Studio); Gemini 3.5 Flash TTS ($6/1M output — cheapest option) |
 | Top quality at minimum cost | Speechify SIMBA 3.2 (**#2 globally** mid-July 2026, Elo 1,234, $10/1M chars; $6/1M at Scale tier) — best price/quality; Qwen-Audio-3.0-TTS-Plus is new #1 (Alibaba DashScope) but has slower throughput (16 chars/sec) |
 | Conversational AI with tone/context awareness across turns | Inworld Realtime TTS-2 (closed-loop, adapts to prior audio, 100+ langs, May 2026) |
 | Grok/xAI ecosystem, 20+ languages, format flexibility | xAI Grok TTS ($4.20/1M chars, Elo ~1,194 ~#6 globally July 2026, voice cloning) |
