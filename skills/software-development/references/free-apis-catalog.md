@@ -59,6 +59,12 @@ A curated list of notable free APIs by domain. All require no payment for basic 
 |-----|------|-----|------|
 | Open Library | Books, authors, covers — millions of titles from the Internet Archive | openlibrary.org/api | None |
 
+## Academic & Research
+
+| API | What | URL | Auth |
+|-----|------|-----|------|
+| OpenAlex | Scholarly works, authors, institutions, concepts — 250M+ works, successor to Microsoft Academic Graph; full-text search, citation graphs; as of early 2026 requires a free API key, with $1 of free usage/day (previously fully keyless) | openalex.org/api | Free key |
+
 ## Food & Nutrition
 
 | API | What | URL | Auth |
