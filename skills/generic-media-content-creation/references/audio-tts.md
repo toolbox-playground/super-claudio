@@ -66,9 +66,16 @@ with open("output.mp3", "wb") as f:
 
 `eleven_monolingual_v1`, `eleven_multilingual_v1`, and `scribe_v1` were removed on July 9, 2026. Migrate to `eleven_multilingual_v2` or `eleven_v3` for TTS; `scribe_v2` or `scribe_v2_realtime` for STT.
 
-## ElevenLabs v4 — Previewed at ElevenSummit Warsaw (Not Yet Released)
+## ElevenLabs v4 / v4 Turbo — Released Sep 28, 2026
 
-ElevenLabs previewed its next-generation v4 voice model at ElevenSummit in Warsaw (June 2026). As of July 2026, v4 has **not been released** — no model ID, API endpoint, or release date announced. Preview samples demonstrated expressive delivery with emotion, intent, and accent — positioning it as "performance acting" rather than text-to-speech. Check elevenlabs.io/changelog for the GA announcement.
+ElevenLabs shipped Eleven v4 (previewed at ElevenSummit Warsaw, June 2026) on September 28, 2026, alongside a low-latency **v4 Turbo** variant for voice agents. v4 expands language coverage to 90+ (up from 70+ on v3) and is built on a new architecture ElevenLabs describes as its most emotive yet. In November 2026, ElevenLabs raised the v4 request limit to 100,000 characters and shipped Scribe v3 (speech-to-text).
+
+- **Model IDs:** `eleven_v4` (expressive, full quality) · `eleven_v4_turbo` (low-latency)
+- **Languages:** 90+
+- **Latency:** v4 Turbo ≈100ms median time-to-first-speech (provider-reported; excludes network/app latency — real-world figures run ~150ms+); standard v4 latency not separately published
+- **Character limit:** 100,000 chars/request (raised from the original cap in Nov 2026)
+- **Pricing:** same per-character pricing structure as v3 — check elevenlabs.io/pricing/api for current rates
+- **Best for:** v4 for highest-expressiveness narration/ads; v4 Turbo for real-time voice agents replacing Flash v2.5 where more expressiveness is needed
 
 
 ## ElevenLabs Flash v2 / v2.5 — Ultra-Low-Latency Voice Agents
@@ -143,13 +150,25 @@ Google's Gemini 3.1 Flash TTS (launched April 15, 2026) delivers natural, expres
 - **Best for:** Multilingual voiceovers, free developer experimentation, style-directed narration, Google Cloud / Vertex AI workflows
 - **Not ideal for:** Ultra-low-latency real-time voice agents (use Cartesia Sonic 3.5); self-hosted / offline deployment
 
-## Fish Audio S2 Pro — Best Multilingual + Emotion Control
+## Fish Audio S3 Pro — Released Dec 2, 2026, Voice-Agent Focused
 
-Fish Audio S2 Pro ranks #1 on TTS-Arena2 with 80+ languages and 50+ inline emotion controls. Trained on 10M+ hours of audio.
+Fish Audio S3 Pro supersedes S2 Pro as the flagship model, tuned specifically for voice-agent pronunciation accuracy. API-only (no open weights, unlike S2 Pro).
+
+- **URL:** fish.audio | **API model:** `s3-pro` (paid), `s3-pro-free` (fair-use free tier, no TTFA/DPA/ZDR guarantees)
+- **Languages:** 68 across 4 quality tiers (11 native, 15 fluent, 14 conversational, 28 extended/short-phrase)
+- **Features:** multi-speaker dialogue in a single request, instant voice cloning from a short clip, context-aware text normalization (numbers, dates, codes)
+- **Latency:** ~80–102ms median to first audio (provider-reported, "low" latency mode)
+- **Pricing:** $15.00 per million UTF-8 bytes (same rate as S2.1 Pro)
+- **Best for:** voice agents needing accurate pronunciation, multi-speaker dialogue generation
+- **Not ideal for:** self-hosted/open-weight deployment (use the older S2 Pro weights, or Chatterbox/Kokoro)
+
+## Fish Audio S2 Pro — Open-Weight Predecessor, Multilingual + Emotion Control
+
+Fish Audio S2 Pro ranks highly on TTS-Arena2 with 80+ languages and 50+ inline emotion controls. Trained on 10M+ hours of audio. Still the pick when you need open weights — S3 Pro (above) is API-only.
 
 - URL: fish.audio
 - Free tier: 200 minutes/month
-- Best for: multilingual content, emotionally nuanced narration, voice cloning
+- Best for: multilingual content, emotionally nuanced narration, voice cloning, self-hosted/open-weight deployment
 - License: research/non-commercial free; commercial use requires separate license
 - Open-source model on HuggingFace: `fishaudio/s2-pro`
 
