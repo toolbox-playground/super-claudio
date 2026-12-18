@@ -51,7 +51,9 @@ Paste a product URL and get a complete 15-30 second TikTok/Instagram ad in minut
 
 UGC-native output style consistently outperforms polished brand ads on TikTok.
 
-**2026 updates:** 1,500+ AI avatars (up from previous library), 75+ languages, 140+ voices with voice cloning; analytics integration — the AI learns from real ad performance data and auto-adjusts future scripts and visuals. G2 Summer 2026 Leader with 1,500+ reviews at 4.8/5. Pricing: Free ($0, 10 credits), Starter ($39/mo), Pro ($99/mo, includes competitor tracker + ad launcher + custom avatars).
+**2026 updates:** 1,500+ AI avatars (up from previous library), 75+ languages, 140+ voices with voice cloning; analytics integration — the AI learns from real ad performance data and auto-adjusts future scripts and visuals. G2 Summer 2026 Leader with 1,500+ reviews at 4.8/5. Pricing: Free ($0, 10 credits), Starter ($39/mo, 100 credits), Pro ($99/mo, 300 credits, includes competitor tracker + ad launcher + custom avatars).
+
+**Creatify Agent (launched May 2026):** A separate AI creative agent trained on performance data from 15M+ ads, built specifically to generate ads optimized to convert rather than just look polished. Cost isn't published upfront — it depends on prompt complexity and how many generation attempts a run takes. Access via creatify.ai alongside the standard product.
 
 ## aicreator.co — Automated Ad Video (Defunct as Ad Tool)
 
