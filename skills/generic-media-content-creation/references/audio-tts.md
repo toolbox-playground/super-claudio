@@ -143,15 +143,16 @@ Google's Gemini 3.1 Flash TTS (launched April 15, 2026) delivers natural, expres
 - **Best for:** Multilingual voiceovers, free developer experimentation, style-directed narration, Google Cloud / Vertex AI workflows
 - **Not ideal for:** Ultra-low-latency real-time voice agents (use Cartesia Sonic 3.5); self-hosted / offline deployment
 
-## Fish Audio S2 Pro — Best Multilingual + Emotion Control
+## Fish Audio S3 Pro — Flagship TTS, 68 Languages (Dec 2026)
 
-Fish Audio S2 Pro ranks #1 on TTS-Arena2 with 80+ languages and 50+ inline emotion controls. Trained on 10M+ hours of audio.
+Fish Audio released S3 Pro on December 2, 2026, replacing S2.1 Pro as the flagship, voice-agent-focused model (API-only — not open-weight). Reports 95.8% on the Artificial Analysis English pronunciation test (vendor-reported) and ~80ms TTFA in low-latency mode.
 
-- URL: fish.audio
-- Free tier: 200 minutes/month
-- Best for: multilingual content, emotionally nuanced narration, voice cloning
-- License: research/non-commercial free; commercial use requires separate license
-- Open-source model on HuggingFace: `fishaudio/s2-pro`
+- **URL:** fish.audio | **Model ID:** `s3-pro` (free variant `s3-pro-free`, no enterprise guarantees)
+- **Pricing:** $15.00 per million UTF-8 bytes (same as S2.1 Pro)
+- **Languages:** 68 total, 40 handled fluently
+- **Latency:** ~80ms TTFA (low-latency mode); ~102ms default
+- Best for: multilingual content, emotionally nuanced narration, voice cloning, voice agents
+- **Not open-weight:** for self-hosted/open-weight Fish Audio, use the earlier `fishaudio/s2-pro` on HuggingFace (research/non-commercial free; commercial use requires separate license)
 
 ## Hume AI TADA — Open-Source, Long-Context, Zero Content Hallucinations
 
@@ -481,7 +482,7 @@ Speechmatics launched its own neural TTS in 2026 alongside its industry-leading 
 | Low-latency voice agent (ElevenLabs ecosystem) | ElevenLabs Flash v2.5 (~75ms, 32 languages) or Flash v2 (English only, ~75ms) |
 | Emotional / dramatic narration, acting instructions | Hume Octave 2 (hume.ai, <200ms, 11 languages) |
 | Portuguese/Spanish natural voice | edge-tts Francisca / ElevenLabs multilingual |
-| 80+ languages, emotion control | Fish Audio S2 Pro |
+| 68 languages, emotion control, voice agents | Fish Audio S3 Pro |
 | Best blind-test naturalness (cloud) | Qwen-Audio-3.0-TTS-Plus (Elo 1,236, **#1** mid-July 2026), Speechify SIMBA 3.2 (Elo 1,234, **#2** mid-July 2026), Gemini 3.1 Flash TTS (Elo ~1,214, **~#3**), Cartesia Sonic 3.5 (Elo ~1,207, **~#4**) |
 | Voice cloning, no cost, offline | Chatterbox (open-source) |
 | Long-form narration (up to 12 min), zero hallucinations, self-hosted | Hume AI TADA (Apache 2.0, open-source) |
