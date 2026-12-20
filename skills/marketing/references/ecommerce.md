@@ -13,7 +13,7 @@
 
 1. **Create product-in-action video:**
    - If you have the product: film a 30-second demo
-   - AI approach: Nano Banana 2 product scene → Figma Weave animation → ffmpeg voiceover
+   - AI approach: Nano Banana Pro product scene → Figma Weave animation → ffmpeg voiceover
 
 2. **Edit in CapCut:**
    - Auto-captions → font: bold, high contrast

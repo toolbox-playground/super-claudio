@@ -12,7 +12,7 @@
 
 1. **Get or create a product image**
    - Real product photo: best quality
-   - AI-generated scene: use Nano Banana 2 or Flux (see image-generation skill)
+   - AI-generated scene: use Nano Banana Pro or Flux (see image-generation skill)
 
 2. **Animate the image**
    - Go to klingai.com → Image to Video
@@ -300,7 +300,7 @@ TikTok's own AI toolset inside Creative Center and Ads Manager, now powered by D
 - **Digital Avatars** — AI presenters for UGC-style ads without filming
 - **Voiceover Avatars** — licensed actors voice scripts in 30+ languages
 - **Product Avatars** — AI presenter showcases product on-screen during the ad
-- **Video Generation** — powered by Dreamina Seedance 2.0 (better product consistency, more natural motion, less manual correction post-gen)
+- **Video Generation** — powered by Dreamina Seedance 2.0 (better product consistency, more natural motion, less manual correction post-gen); **upgraded to Seedance 2.5** (rolled out from Aug 3, 2026 to select paid advertisers, broader rollout since): max AI-generated video length doubled from 15s to 30s, multi-modal reference uploads raised from 9 to 50, sharper/more realistic output. Reachable via Symphony Creative Studio, Symphony Automations in Ads Manager, and the Symphony API. A Nov 8, 2026 update added Seedance 2.5 to Symphony Agent too; free-credit API access is allowlist-only (contact a TikTok rep).
 - **Reference to Video** — upload specific images/products and pin them to exact moments in the generated video
 - **Multilingual Dubbing** — auto-dub existing videos for new markets
 - **Auto Selection** — centralizes creator content, product assets, and Symphony-generated creative in one pool; automatically assigns each asset to the placement where it's predicted to perform best; comparable to Meta Advantage+ and Google Performance Max

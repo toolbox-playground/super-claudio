@@ -8,7 +8,7 @@
 |------|-----|------|
 | **Canva** | Banners, carousels, social posts | Yes (free tier) |
 | **Adobe Express** | Quick resizing, brand kits | Free tier |
-| **Nano Banana 2** | Product in lifestyle scene | Check site |
+| **Nano Banana Pro** (Gemini 3 Pro Image) | Product in lifestyle scene | Check site |
 | **Flux via fal.ai** | AI-generated product images | API credits |
 
 ### Canva Ad Creation Workflow
