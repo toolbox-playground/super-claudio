@@ -28,6 +28,7 @@ A curated list of notable free APIs by domain. All require no payment for basic 
 | DexScreener | Real-time and historical DEX trading pair data across Solana, ETH, BSC, and 50+ chains; WebSocket push; no key required; covers on-chain prices, volume, and liquidity that CoinGecko doesn't | docs.dexscreener.com/api/reference | None |
 | **Frankfurter** | Exchange rates sourced from 84 central banks; 201 currencies; historical data back to 1948; JSON + CSV responses; no auth, no monthly/daily caps; self-hostable (Docker) | frankfurter.dev | None |
 | **fawazahmed0/exchange-api** | Free community-maintained currency exchange rates; 200+ currencies; no rate limits; CDN-hosted on Cloudflare Pages and jsDelivr; updated daily | github.com/fawazahmed0/exchange-api | None |
+| **SEC EDGAR** | Full-text search across 20+ years of SEC filings (`efts.sec.gov/LATEST/search-index`, capped at 10,000 results/query), company filing metadata (`data.sec.gov/submissions/CIK{10-digit}.json`), and structured financial data via XBRL Company Facts (`data.sec.gov/api/xbrl/companyfacts/CIK{10-digit}.json`) | data.sec.gov, efts.sec.gov | None (requires a declared User-Agent header per SEC fair-access policy) |
 
 ## News & Media
 
