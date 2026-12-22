@@ -18,6 +18,8 @@ not narrated.
 - [ ] Every technical term is defined on first appearance, technically first.
 - [ ] Real tools/services are present (AWS/Google Cloud/Azure, Kubernetes, GitHub…), introduced
       by the problem they solve ("as ferramentas que resolvem isso…"). No "Os nomes reais:".
+- [ ] News hook uses the absolute date ("No dia 19 de novembro de 2026"), never "hoje",
+      "nesta quinta-feira" or "esta semana"; an event that already happened is in the past.
 - [ ] Every number has a primary source in `script.md`, opened today, with the exact quote.
 - [ ] CTA "Compartilha com aquele colega que…" has a healthy joke tied to the topic.
 - [ ] No reference to another short. No ambiguous pronoun.
@@ -34,5 +36,27 @@ not narrated.
 - [ ] Everything the narration names appears on screen at that word (mock, object, people).
 - [ ] Servers are drawn racks; graphs have a title and a time axis.
 - [ ] Terminal output is real and dated; demo containers were torn down.
-- [ ] No drawing static for more than ~15 s.
+- [ ] No drawing static for more than ~15 s, and no second where nothing moves.
+- [ ] Every block has a real image (photo, screenshot, diagram) or a character doing the action;
+      a row of text cards is not a scene.
+- [ ] A short about a real product in the news shows its official image, credited.
 - [ ] Final MP4 has audio, duration ≤ 2:00 (vertical), and a phone copy exists.
+
+## Long version (mode 2), on top of the lists above
+
+- [ ] Opens with the short's opening sentence and signature image, then the punch
+      ("…esse vídeo foi feito pra você") and the numbered trailer.
+- [ ] Punch and trailer images are of the technical subject, never of the analogy.
+- [ ] Same voice as the short; ~4,000–4,300 characters; nothing sped up.
+- [ ] `check-anchors.py` passes, and the contact sheet shows no scene covering the whole
+      video (a common anchor word without `nth`).
+- [ ] Horizontal 1920×1080, stage on the right; phone copy at 1280 px crf 30 (~8–9 MB).
+
+## Before uploading (mode 3)
+
+- [ ] File comes from the approved final folder.
+- [ ] Description opens with the platform; ≤ 15 hashtags; tags ≤ 500 characters; source
+      links return 200; long: chapters from 0:00, ≥ 3, ≥ 10 s apart.
+- [ ] Long: realistic cover, title spelled out, free-licence images, under 2 MB.
+- [ ] Short: no link to the long version.
+- [ ] `--dry-run` reviewed; calendar (date → file → title) approved by the creator.
