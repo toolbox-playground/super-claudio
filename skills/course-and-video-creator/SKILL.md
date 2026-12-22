@@ -28,7 +28,9 @@ description: >
   Do NOT trigger for: material a human will record themselves (use
   create-script-and-slides-for-videos), slide decks or webpages (use productivity),
   DevOps Mentoria PPTX conversion (use carreira-tech-slides), animated storytelling
-  shorts with an analogy cartoon and memes (use shorts-video-creator), editing existing
+  shorts with an analogy cartoon and memes, their 4–5 min YouTube long versions, or
+  uploading and scheduling on YouTube (use shorts-video-creator — this skill stays sober:
+  no cartoon, analogy-first hook or memes), editing existing
   footage, or cinematic/realistic AI video generation.
 ---
 

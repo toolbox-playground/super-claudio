@@ -14,7 +14,9 @@ description: >
   "Nano Banana 2", "animate a static image".
   Also triggers for: marketing creatives, social media visuals, product photos, content creator tools.
   Do NOT trigger for a complete course or standalone educational video with cloned-voice
-  narration and synchronized visuals (use course-and-video-creator), or for a script and
+  narration and synchronized visuals (use course-and-video-creator), for animated
+  analogy shorts/Reels, their long YouTube versions or YouTube upload and scheduling (use
+  shorts-video-creator), or for a script and
   slides for a person recording themselves (use create-script-and-slides-for-videos).
 ---
 

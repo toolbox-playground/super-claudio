@@ -1,0 +1,13 @@
+/* YouTube cover base (1280x720), the channel pattern the creator approved: dark real photo, Anton caps, keyword in yellow, neon badge, brand bar. See references/youtube-publishing.md. */
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@800;900&display=block');
+html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#020814}
+*{box-sizing:border-box}
+.abs{position:absolute}
+.h{font-family:Anton,Impact,sans-serif;text-transform:uppercase;line-height:.92;color:#fff;letter-spacing:.5px;
+   text-shadow:0 6px 0 #000,0 0 30px rgba(0,0,0,.8),4px 4px 0 #000,-2px -2px 0 #000,2px -2px 0 #000,-2px 2px 0 #000}
+.y{color:#FFD60A}
+.badge{font-family:Inter,sans-serif;font-weight:900;font-size:30px;color:#7DF9FF;padding:8px 22px;border:4px solid #22D3EE;border-radius:14px;
+   background:rgba(2,20,40,.85);box-shadow:0 0 22px #22D3EE,inset 0 0 14px rgba(34,211,238,.4);text-transform:uppercase}
+.tbx{left:26px;bottom:20px;font-family:Inter,sans-serif;font-weight:900;font-size:30px;color:#fff;text-shadow:0 3px 8px #000}
+.tbx i{display:block;height:5px;margin-top:3px;background:linear-gradient(90deg,#035CA2 0 33%,#16A34A 33% 66%,#FFD60A 66%);border-radius:3px;font-style:normal}
+.vig{inset:0;background:radial-gradient(ellipse at center,transparent 50%,rgba(0,0,0,.65))}

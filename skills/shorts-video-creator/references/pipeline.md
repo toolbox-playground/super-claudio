@@ -67,8 +67,8 @@ ffmpeg -i video.mp4 -i aula.mp3 -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -
 ffmpeg -i short-NN-slug.mp4 -c:v libx264 -crf 24 -preset medium -c:a copy -movflags +faststart short-NN-slug-celular.mp4
 ```
 
-Run the full render in the background (it takes minutes). Horizontal: `--size 1920x1080`
-and a stage laid out for landscape.
+Run the full render in the background (it takes minutes). The horizontal long version:
+`HORIZONTAL=1` on `build.py` and `--size 1920x1080` — see `long-video.md`.
 
 ## Reordering a finished short without new audio
 
