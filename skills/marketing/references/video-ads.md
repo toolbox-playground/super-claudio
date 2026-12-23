@@ -295,13 +295,13 @@ MakeUGC generates talking-head UGC-style ads where AI actors appear to physicall
 
 ## TikTok Symphony & Ad Formats — TikTok World 2026 (May 13, 2026)
 
-TikTok's own AI toolset inside Creative Center and Ads Manager, now powered by Dreamina Seedance 2.0:
+TikTok's own AI toolset inside Creative Center and Ads Manager, now powered by Dreamina Seedance 2.5 (upgraded from 2.0 on August 3, 2026):
 - **Script Generator** — briefs → ad scripts aligned with trending hooks
 - **Digital Avatars** — AI presenters for UGC-style ads without filming
 - **Voiceover Avatars** — licensed actors voice scripts in 30+ languages
 - **Product Avatars** — AI presenter showcases product on-screen during the ad
-- **Video Generation** — powered by Dreamina Seedance 2.0 (better product consistency, more natural motion, less manual correction post-gen)
-- **Reference to Video** — upload specific images/products and pin them to exact moments in the generated video
+- **Video Generation** — powered by Dreamina Seedance 2.5 (better product consistency, more natural motion, less manual correction post-gen)
+- **Reference to Video** — upload specific images/products and pin them to exact moments in the generated video; Seedance 2.5 raised the multimodal reference limit from 9 to 50 (images, video, and audio)
 - **Multilingual Dubbing** — auto-dub existing videos for new markets
 - **Auto Selection** — centralizes creator content, product assets, and Symphony-generated creative in one pool; automatically assigns each asset to the placement where it's predicted to perform best; comparable to Meta Advantage+ and Google Performance Max
 - **Smart+** — AI campaign management: auto-selects creatives, adjusts bids, and optimizes delivery automatically in Ads Manager
@@ -318,12 +318,23 @@ TikTok's own AI toolset inside Creative Center and Ads Manager, now powered by D
 
 Access: business.tiktok.com → Creative Center → Symphony AI (now generally available for all TikTok for Business accounts)
 
+### Seedance 2.5 Upgrade — 30-Second AI Videos (Aug 3, 2026)
+
+TikTok upgraded Symphony's underlying video model from Dreamina Seedance 2.0 to 2.5 across Symphony Creative Studio, Symphony Automations, and the Symphony API:
+- **Max video length doubled:** 15 seconds → 30 seconds per generation
+- **Multimodal reference uploads:** raised from 9 to up to 50 (images, video, and audio references)
+- Rolling out to paid advertisers; no separate price announced for the upgrade itself
+
+### Symphony Agent + BytePlus Tokens (Nov 8–9, 2026)
+
+TikTok updated Symphony Agent to run on Seedance 2.5 and opened a second way to pay for generation: advertisers outside the US (where both TikTok Ads Manager and BytePlus, ByteDance's enterprise tech arm, operate) can now buy BytePlus tokens to power Dreamina Seedance video generation inside Symphony, in addition to standard Symphony credits (existing credits remain usable — you choose which balance Symphony draws from if you hold both). No token pricing has been published; check your TikTok Ads Manager account for regional availability.
+
 ## TikTok Symphony Agent — Agentic Campaign Creation (Cannes Lions, June 22, 2026)
 
 Symphony Agent is TikTok's end-to-end agentic workflow for building full campaigns from a single text prompt. Unlike the Symphony creative tools (which generate individual assets), Symphony Agent orchestrates the full creative pipeline: reads performance signals, writes briefs, matches creators, and coordinates across three TikTok surfaces simultaneously.
 
 **Integrated into three TikTok products:**
-1. **Symphony Creative Studio** — AI chat experience that combines brand goals, TikTok platform insights, and performance signals to generate up to 3 videos per request (~3 min for 12s clip; ~5 min for 20s clip); guided workflow: product brief → insight report → storyboard → final video; powered by Seedance 2.0
+1. **Symphony Creative Studio** — AI chat experience that combines brand goals, TikTok platform insights, and performance signals to generate up to 3 videos per request (~3 min for 12s clip; ~5 min for 20s clip); guided workflow: product brief → insight report → storyboard → final video; powered by Seedance 2.5 (upgraded Aug 2026, now supports up to 30s per generation)
 2. **Content Suite** — AI Search that scans thousands of creator videos to surface content aligned with the advertiser's brief, enabling brands to repurpose existing creator content at scale
 3. **TikTok One** — Creator brief generation, discovery, and outreach at scale; supports multi-language filtering for multi-market campaigns
 
@@ -403,7 +414,7 @@ LinkedIn released five AI creative tools inside Campaign Manager on July 1, 2026
 
 ## Higgsfield — Cinema Studio Platform
 
-Higgsfield (higgsfield.ai) is a multi-model video platform for professional ad creation — **not** the same as Hailuo (hailuoai.video, which is MiniMax's product). Higgsfield wraps Seedance 2.0, Kling 3.0, Veo 3.1, Wan 2.7, and others in one workspace, with Cinema Studio 3.5 adding 70+ cinematic camera presets and Soul ID for cross-shot character consistency.
+Higgsfield (higgsfield.ai) is a multi-model video platform for professional ad creation — **not** the same as Hailuo (hailuoai.video, which is MiniMax's product). Higgsfield wraps Seedance, Kling, Veo, Wan, and other leading video models in one workspace, picked per shot. **Cinema Studio 4.0** (current default as of fall 2026, up from 3.5) adds a **Director's Panel** — a single control surface for genre, camera, lens, lighting, montage pacing, and an era selector (grain/color grading to match a chosen decade) — plus up to 50 references per generation (images, video, and Soul Cast characters for cross-shot consistency) and clips up to 30 seconds, with the ability to extend an uploaded video forward or backward.
 
 When you need the highest realism (luxury products, fashion):
 1. Prepare a high-quality product/lifestyle image
