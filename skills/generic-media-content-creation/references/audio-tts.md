@@ -59,16 +59,25 @@ with open("output.mp3", "wb") as f:
 ```
 
 **Free tier:** 10,000 characters/month
-**Best for:** High-quality voiceovers for ads or professional content
+**Best for:** Budget-conscious legacy integrations — superseded as ElevenLabs' flagship by Eleven v4 (below)
 **Voice cloning:** Paid feature; clone any voice from a sample
+**Status (Dec 2026):** No longer ElevenLabs' top-quality model — see Eleven v4 / v4 Turbo below. v3 remains available at $0.08/1,000 characters (cut 20% at the v4 launch).
 
 ## ElevenLabs — Deprecated Models (July 9, 2026)
 
 `eleven_monolingual_v1`, `eleven_multilingual_v1`, and `scribe_v1` were removed on July 9, 2026. Migrate to `eleven_multilingual_v2` or `eleven_v3` for TTS; `scribe_v2` or `scribe_v2_realtime` for STT.
 
-## ElevenLabs v4 — Previewed at ElevenSummit Warsaw (Not Yet Released)
+## ElevenLabs v4 / v4 Turbo — Current Flagship (Released September 28, 2026)
 
-ElevenLabs previewed its next-generation v4 voice model at ElevenSummit in Warsaw (June 2026). As of July 2026, v4 has **not been released** — no model ID, API endpoint, or release date announced. Preview samples demonstrated expressive delivery with emotion, intent, and accent — positioning it as "performance acting" rather than text-to-speech. Check elevenlabs.io/changelog for the GA announcement.
+ElevenLabs shipped Eleven v4 and v4 Turbo on September 28, 2026, replacing v3 as the flagship quality model. v4 expands language coverage from 70+ to 90+, reads tone and pacing directly from the script, takes inline audio tags for delivery and sound effects, supports multi-speaker dialogue, and handles longer content more reliably via request stitching. v4 Turbo is the low-latency sibling built for voice agents that still want v4's expressiveness — Flash v2.5 (below) remains the lowest-latency, lowest-cost ElevenLabs option if raw speed matters more than v4's richer delivery.
+
+- **URL:** elevenlabs.io (same account/API as v3)
+- **Languages:** 90+ (up from 70+ in v3)
+- **Latency:** v4 Turbo ~100ms server-side TTFA (per ElevenLabs' own latency docs, updated Oct 29, 2026); plain v4 is not latency-optimized and ElevenLabs does not publish a figure for it
+- **Pricing:** $0.08/1,000 characters (v4); $0.04/1,000 characters (v4 Turbo) — confirmed as of mid-December 2026; the Oct 12, 2026 launch-week discount has expired
+- **Max input:** up to 10,000 characters per request
+- **Best for:** Studio-quality voiceovers, audiobooks, dubbing needing the broadest ElevenLabs language coverage and most expressive delivery; voice agents wanting v4-level nuance at Flash-adjacent latency (v4 Turbo)
+- **Not ideal for:** Budget-sensitive bulk generation — v4 is ElevenLabs' most expensive tier; use Kokoro, edge-tts, or Speechmatics instead
 
 
 ## ElevenLabs Flash v2 / v2.5 — Ultra-Low-Latency Voice Agents
@@ -97,19 +106,16 @@ Inworld Realtime TTS-2 (launched May 5, 2026) is a fundamentally different archi
 - **Non-verbal markers:** `[laugh]`, `[sigh]`, `[breathe]`, `[cough]` — drop anywhere for natural-sounding output
 - **Conversational awareness:** Takes prior audio turns as input; automatically adapts pacing and tone to match the user's energy
 - **Integrations:** Layercode, LiveKit, NLX, Pipecat, Vapi, Voximplant
+- **Oct 2026 update:** Added auto-steer (writes a delivery instruction per request automatically) and an OpenAI-compatible `POST /v1/audio/speech` endpoint — a drop-in for apps built on OpenAI's TTS API. A lower-cost **Realtime TTS-2 Flash** variant is also now available.
 - **Best for:** Real-time conversational voice agents, customer-facing bots, interactive AI experiences where dialogue context matters
 - **Not ideal for:** Offline/on-device deployment or long-form static narration
 
-## Inworld AI TTS-1.5 Max — #2 Artificial Analysis TTS Arena (Elo 1,238, July 2026)
+## Inworld AI TTS-1.5 Max — Deprecated (Dec 2026); Use Realtime TTS-2 Instead
 
-Inworld TTS-1.5 Max held #1 on the Artificial Analysis Speech Arena in July 2026 before Speechify SIMBA 3.2 surpassed it (**#2, Elo 1,238**; Inworld models also hold #3 and #4). Wins blind tests for naturalness, emotional range, and conversational flow at sub-200ms streaming latency. TTS-2 (above) is the pick for real-time conversational use; TTS-1.5 Max is the recommended pick for non-conversational voiceover production needing top-quality results.
+**Status update:** Inworld's own release notes now mark TTS-1, TTS-1-Max, TTS-1.5-Max, and TTS-1.5-Mini as **deprecated and not recommended for new projects**. The current Inworld lineup is Realtime TTS-2 and the newer, cheaper Realtime TTS-2 Flash (both above). Existing TTS-1.5 Max integrations keep working, but build new projects on Realtime TTS-2 / TTS-2 Flash instead.
 
-- URL: inworld.ai
-- Free tier: 40 minutes/month
-- Latency: <200ms streaming
-- **Elo: 1,238 (peak, early July 2026)** — surpassed by Speechify SIMBA 3.2, then by Qwen-Audio-3.0-TTS-Plus; live leaderboard rankings shift dynamically
-- Best for: professional voiceovers, non-conversational narration needing top quality and emotional range
-- Pricing: $15–$25/million characters (standard)
+- URL: inworld.ai (docs.inworld.ai/release-notes/tts for the current lineup)
+- Best for: legacy integrations only — do not use for new projects
 
 ## Fun-Realtime-TTS (Alibaba Cloud) — Top-3 Artificial Analysis Speech Arena (June 2026)
 
@@ -127,31 +133,30 @@ Alibaba's Fun-Realtime-TTS briefly held #1 on the Artificial Analysis Speech Are
 - **Best for:** Production TTS needing top-3 quality with streaming; developers in the Alibaba Cloud ecosystem; multilingual content with regional accent fidelity
 - **Not ideal for:** Zero-cost self-hosted deployment (use Kokoro or Chatterbox); on-device mobile (use NeuTTS Air)
 
-## Gemini 3.1 Flash TTS — Free, 70+ Languages, Style-Controllable (NEW Apr 2026)
+## Gemini 3.8 Flash TTS / Flash-Lite TTS — Free-Tier, 70+ Languages, Style-Controllable (Replaces 3.1, GA Sept 22, 2026)
 
-Google's Gemini 3.1 Flash TTS (launched April 15, 2026) delivers natural, expressive speech with inline audio tags for style and pacing control — and is currently free in AI Studio during preview. Ranked **~#3 on the Artificial Analysis TTS Arena** (Elo ~1,217; held #1 through May 2026, briefly at #2 in June 2026 when Alibaba's Fun-Realtime-TTS surpassed it, then Inworld TTS-1.5 Max claimed #1 in July 2026 at Elo 1,238).
+Google shipped Gemini 3.8 Flash TTS and Gemini 3.8 Flash-Lite TTS as generally available on September 22, 2026. **Gemini 3.1 Flash TTS Preview (and the older Gemini 2.5 Flash/Pro preview TTS models) are scheduled to shut down November 17, 2026** — migrate any 3.1 integration to 3.8 now. Flash-Lite is positioned for high-throughput production and real-time voice-agent cascades; Flash is the general-purpose pick. Same inline audio-tag style control and SynthID watermarking as 3.1.
 
 - **URL:** aistudio.google.com | Vertex AI | cloud.google.com/text-to-speech
+- **Model IDs:** `gemini-3.8-flash-tts`, `gemini-3.8-flash-lite-tts` — replace `gemini-3.1-flash-tts-preview` or any Gemini 2.5 Flash/Pro preview TTS usage before Nov 17, 2026
 - **Free tier:** Yes — free in Google AI Studio (preview; rate limited); also accessible in Google Vids
-- **Paid API:** $1.00/1M input tokens (text); $20.00/1M output tokens (audio); batch API: 50% off
-- **Also available:** Gemini 3.5 Flash TTS (June 2026) — same API, $6/1M output tokens (70% cheaper than 3.1; feature parity being confirmed)
 - **Languages:** 70+ (broadest multilingual coverage among top-ranked models)
 - **Multi-speaker:** Up to 2 speakers per generation, each with independent voice and style
 - **Audio tags:** Inline delivery control — `<laugh>`, `<whisper>`, `<excited>`, pacing adjustments — via natural markup in the prompt
 - **Watermarking:** SynthID — imperceptible watermark embedded in all output audio
-- **Elo:** ~1,217 on Artificial Analysis TTS Arena — **~#3 globally** (July 2026; held #1 through May 2026; Inworld TTS-1.5 Max now leads at 1,238)
-- **Best for:** Multilingual voiceovers, free developer experimentation, style-directed narration, Google Cloud / Vertex AI workflows
-- **Not ideal for:** Ultra-low-latency real-time voice agents (use Cartesia Sonic 3.5); self-hosted / offline deployment
+- **Best for:** Multilingual voiceovers, free developer experimentation, style-directed narration, Google Cloud / Vertex AI workflows; Flash-Lite for high-throughput real-time voice agents
+- **Not ideal for:** Ultra-low-latency real-time voice agents where Cartesia Sonic 3.6 is purpose-built; self-hosted / offline deployment
 
-## Fish Audio S2 Pro — Best Multilingual + Emotion Control
+## Fish Audio S3 Pro — Best Multilingual + Emotion Control (Updated Dec 2, 2026)
 
-Fish Audio S2 Pro ranks #1 on TTS-Arena2 with 80+ languages and 50+ inline emotion controls. Trained on 10M+ hours of audio.
+Fish Audio replaced S2.1 Pro with S3 Pro on December 2, 2026 — its fastest, most pronunciation-robust model yet, aimed at voice agents that need to read numbers, dates, codes, and names accurately. Keeps the prior generation's direction tags, multi-speaker dialogue, and instant voice cloning; Fish Audio reports 95.8% on Artificial Analysis' English Pronunciation Robustness test (self-reported, ahead of ElevenLabs Eleven v4's reported 91.7%).
 
-- URL: fish.audio
-- Free tier: 200 minutes/month
-- Best for: multilingual content, emotionally nuanced narration, voice cloning
-- License: research/non-commercial free; commercial use requires separate license
-- Open-source model on HuggingFace: `fishaudio/s2-pro`
+- **URL:** fish.audio | **API model:** `s3-pro` (a `s3-pro-free` tier exists for prototyping, without enterprise latency/zero-retention guarantees)
+- **Pricing:** $15.00 per million UTF-8 bytes (same rate as the prior S2.1 Pro)
+- **Latency:** ~102ms median time-to-first-audio by default; ~80ms in low-latency mode
+- **Languages:** 68, across four quality tiers; context-aware text normalization covers 11 of them
+- **Best for:** Multilingual voice agents and content needing accurate reading of numbers/dates/codes/names; emotionally nuanced narration; voice cloning
+- **License note:** S3 Pro is proprietary (not open-weight), unlike the earlier S2 Pro — self-hosted/open-weight users should stay on the older `fishaudio/s2-pro` HuggingFace release (research/non-commercial license)
 
 ## Hume AI TADA — Open-Source, Long-Context, Zero Content Hallucinations
 
@@ -179,16 +184,15 @@ Hume Octave 2 is the first TTS model built on a language model backbone that tru
 - **Best for:** Dramatic narration, character voices, emotionally nuanced dialogue, marketing voiceovers where delivery matters
 - **Not ideal for:** High-volume bulk generation (Kokoro / edge-tts are cheaper at scale); on-device deployment (use NeuTTS Air)
 
-## Cartesia Sonic 3.5 — #2 Artificial Analysis TTS Arena, Real-Time Conversational TTS
+## Cartesia Sonic 3.6 — Real-Time Conversational TTS, 44 Languages (GA Aug 27, 2026)
 
-Cartesia Sonic 3.5 (upgraded May 2026) is purpose-built for real-time conversational AI with ~40ms time-to-first-audio — the standard pick for voice agents and chatbots. Sonic 3.5 improves on Sonic 3 with noticeably more natural voices, better stability through long calls, and more consistent pronunciation of difficult words and names. **Ranked #2 on the Artificial Analysis Speech Arena (Elo ~1,211, July 2026)** — a notable rise, combining both fast latency and top-tier quality. The upgrade applies automatically to all existing Cartesia integrations.
+Cartesia shipped Sonic 3.6 on August 27, 2026, succeeding Sonic 3.5 as the company's fastest, most natural TTS model and adding Odia and Urdu — 44 native languages total. Cartesia reported it leading both Artificial Analysis Speech Arenas at launch. New Professional Voice Clones now train automatically across all eligible models, so cloned voices carry forward through future upgrades. The `sonic-3.6` alias auto-updates to the latest stable snapshot; `sonic-preview` is a beta ID that can change without notice.
 
 - URL: cartesia.ai
 - Free tier available
-- Latency: ~40ms TTFA (best-in-class for streaming)
-- Languages: 42
-- Elo: ~1,211 — **#2 globally (Artificial Analysis Speech Arena, July 2026)**
-- Best for: voice agents, live chatbots, real-time assistants — now competitive on quality benchmarks as well as latency
+- Latency: sub-90ms TTFA (best-in-class for streaming)
+- Languages: 44 (up from 42 in Sonic 3.5)
+- Best for: voice agents, live chatbots, real-time assistants needing both speed and quality
 - Not ideal for: long-form content where ElevenLabs, Fish Audio, or Chatterbox are better
 
 ## OpenAI GPT-Realtime-2 — Voice Reasoning Model, GPT-5-Class Intelligence (May 2026)
@@ -253,20 +257,22 @@ Rime (rime.ai) grounds its TTS in sociolinguistics — training on how real peop
 - **Best for:** Developers who need natural-sounding conversational voices without the cost of ElevenLabs; enterprise voice agents needing the Coda model's sub-100ms TTFA
 - **Not ideal for:** Theatrical emotional range (use Hume Octave 2); self-hosted / open-source deployment (use Chatterbox or Kokoro)
 
-## Qwen-Audio-3.0-TTS-Plus (Alibaba) — #1 Artificial Analysis TTS Arena (Elo 1,236, Mid-July 2026)
+## Qwen-Audio-3.1-TTS-Plus (Alibaba) — #1 Artificial Analysis Provider Voice Arena (Dec 2026)
 
-Alibaba's Qwen-Audio-3.0-TTS-Plus (distinct from the open-source Qwen3-TTS listed below) is the **new #1 on the Artificial Analysis Speech Arena Leaderboard** as of mid-July 2026, narrowly surpassing Speechify SIMBA 3.2 — overlapping confidence intervals make the margin close. Delivers increased naturalness and contextually appropriate intonation; available as a proprietary cloud-hosted model via Alibaba Cloud Model Studio (DashScope). Continues Alibaba's momentum across model categories following HappyHorse and Fun-Realtime-TTS.
+Alibaba's Qwen-Audio-3.1-TTS-Plus superseded 3.0 as part of a September 2026 five-model Qwen-Audio 3.1 speech refresh (which also cut DashScope voice API prices by up to 95%). As of a December 21, 2026 snapshot it leads the Artificial Analysis Provider Voice Arena at Elo ~1,359 — ahead of ElevenLabs Eleven v4 Turbo (~1,346), Mistral Voxtral Mini TTS 3.1 (~1,344), ElevenLabs Eleven v4 (~1,341), and Fish Audio S3 Pro (~1,340); the top five are tightly bunched. Available as a proprietary cloud-hosted model via Alibaba Cloud Model Studio (DashScope); supports 16 languages and 20+ Chinese dialect regions with streaming synthesis and cross-lingual voice generation.
 
 - **URL:** alibabacloud.com (Model Studio / DashScope)
-- **Elo:** 1,236 — **#1 globally (Artificial Analysis Speech Arena, mid-July 2026)**; narrowly above SIMBA 3.2 (1,234) with overlapping confidence intervals
+- **Elo:** ~1,359 — **#1 on the Artificial Analysis Provider Voice Arena** per a December 2026 snapshot (this arena's Elo scale was recalibrated/expanded in late 2026, so it is not directly comparable to the ~1,150–1,240 figures cited elsewhere in this file for mid-2026 snapshots)
 - **Free tier:** Alibaba Cloud trial credits on new accounts; no permanent free tier
-- **Generation speed:** ~16 chars/sec — significantly slower than Sonic 3.5 (~120 chars/sec) and SIMBA 3.2 (~30 chars/sec); note for throughput-sensitive pipelines
+- **Pricing:** Cut substantially with the 3.1 refresh (up to 95% off some prior DashScope voice-model rates) — check alibabacloud.com for current per-model rates
 - **Best for:** Applications prioritizing top benchmark quality; developers already in the Alibaba Cloud / DashScope ecosystem
-- **Not ideal for:** Ultra-low-latency agents (use Cartesia Sonic 3.5 at ~40ms TTFA); high-throughput batch generation (use SIMBA 3.2 or Kokoro); offline/on-device deployment (use NeuTTS Air)
+- **Not ideal for:** Ultra-low-latency agents (use Cartesia Sonic 3.6); high-throughput batch generation (use Kokoro); offline/on-device deployment (use NeuTTS Air)
 
 ## Speechify SIMBA 3.2 — #2 Artificial Analysis TTS Arena at $10/1M Characters (Mid-July 2026)
 
-Speechify SIMBA 3.2 (July 2026) reached **#1 on the Artificial Analysis TTS Arena** before being narrowly surpassed by Qwen-Audio-3.0-TTS-Plus in mid-July 2026 (now **#2, Elo 1,234**; overlapping confidence intervals — effectively co-equal on quality) — at $10/1M characters ($6/1M at the Scale tier), the lowest price among current global top-5 models. SIMBA 3.0 (May 2026) entered at #7 (Elo 1,159); 3.2 improved emotional control, locale coverage, and streaming latency, rising to #1 by mid-July 2026.
+**Update (Dec 2026):** The leaderboard has since added several new top-tier entrants — Qwen-Audio-3.1-TTS-Plus, ElevenLabs Eleven v4/v4 Turbo, Mistral Voxtral Mini TTS 3.1, and Fish Audio S3 Pro (see entries above) — so SIMBA 3.2 is no longer top-2. It remains one of the cheapest options in its quality tier.
+
+Speechify SIMBA 3.2 (July 2026) reached **#1 on the Artificial Analysis TTS Arena** before being narrowly surpassed by Qwen-Audio-3.0-TTS-Plus in mid-July 2026 (then **#2, Elo 1,234**; overlapping confidence intervals — effectively co-equal on quality) — at $10/1M characters ($6/1M at the Scale tier), the lowest price among the mid-2026 global top-5 models. SIMBA 3.0 (May 2026) entered at #7 (Elo 1,159); 3.2 improved emotional control, locale coverage, and streaming latency, rising to #1 by mid-July 2026.
 
 - **URL:** speechify.com
 - **Free tier:** No API free tier; Speechify consumer app has a limited free plan
@@ -274,7 +280,7 @@ Speechify SIMBA 3.2 (July 2026) reached **#1 on the Artificial Analysis TTS Aren
 - **Latency:** <250ms TTFA (streaming-native)
 - **Features:** Fine-grained emotional control at the prosody level (rhythmic and tonal patterns), SSML prosody support, zero-shot voice cloning from short reference clips, 30+ locales, mixed-language input handled automatically
 - **Best for:** Cost-sensitive high-volume production TTS needing #1 quality; enterprises benchmarking ElevenLabs alternatives at 10× lower price
-- **Not ideal for:** Ultra-low-latency (<100ms) conversational agents (use Cartesia Sonic 3.5)
+- **Not ideal for:** Ultra-low-latency (<100ms) conversational agents (use Cartesia Sonic 3.6)
 
 ## StepAudio 2.5 TTS (StepFun) — Contextual Performance TTS (NEW May 2026)
 
@@ -307,7 +313,7 @@ MiniMax Speech 2.8 HD is MiniMax's current flagship TTS, replacing Speech 2.6. B
 - **Architecture:** Autoregressive Transformer + Flow-VAE decoder; models speech in learned latent space for natural cadence and emotional depth
 - **Variants:** HD (broadcast-grade fidelity) vs Turbo (2–3× faster, lower cost, same features)
 - **Best for:** Multilingual narration, marketing voiceovers, audiobooks needing emotional range and reliable voice cloning
-- **Not ideal for:** Ultra-low-latency agents (<100ms) — use Cartesia Sonic 3.5 for those
+- **Not ideal for:** Ultra-low-latency agents (<100ms) — use Cartesia Sonic 3.6 for those
 
 ## Chatterbox — Free & Open-Source, No Usage Caps
 
@@ -333,9 +339,22 @@ torchaudio.save("output.wav", wav, model.sr)
 
 **Homepage:** resemble.ai/chatterbox | **PyPI:** `pip install chatterbox-tts`
 
-## Mistral Voxtral TTS — Open-Weight, Low-Latency, 9 Languages
+## Mistral Voxtral Mini TTS 3.1 — Updated Flagship, 39 Languages, Rivals ElevenLabs at ~1/6 the Price (Dec 21, 2026)
 
-Mistral released Voxtral TTS on March 26, 2026: a 4B-parameter open-weight model rivaling ElevenLabs at a lower cost. Hybrid architecture (3.4B autoregressive decoder + 390M acoustic flow-matching + 300M neural codec).
+Mistral's December 21, 2026 Voxtral 3.1 audio family release includes Voxtral Mini TTS 3.1 (`voxtral-mini-tts-3-1`), a point upgrade to the October 2026 Voxtral 3 family at unchanged pricing. It covers 39 languages / 50+ dialects with 43 preset voices, instant and professional voice cloning, and real-time streaming. Mistral's own release materials claim #3 on the Artificial Analysis Provider Voice Arena (Elo ~1,344, essentially level with ElevenLabs Eleven v4 at ~1,341) at roughly one-sixth ElevenLabs' price — treat that Elo figure as vendor-reported, not independently confirmed here.
+
+- **URL:** mistral.ai | **Docs:** docs.mistral.ai/models/voxtral-mini-tts-3-1
+- **Availability:** Public Preview on the Mistral API and AI Studio
+- **Open-weight:** No weights announced for 3.1 — unlike the original Voxtral TTS below, which remains open-weight
+- **Pricing:** $13 per million characters
+- **Languages:** 39, 50+ dialects; 43 preset voices
+- **Voice cloning:** Instant and professional (trained) cloning
+- **Best for:** Low-cost multilingual production TTS rivaling ElevenLabs quality; teams wanting a hosted API rather than self-hosting weights
+- **Not ideal for:** Self-hosted / open-weight deployment — use the original Voxtral TTS below, Qwen3-TTS, or ZONOS2
+
+## Mistral Voxtral TTS (Original) — Open-Weight, Low-Latency, 9 Languages
+
+Mistral released the original Voxtral TTS on March 26, 2026: a 4B-parameter open-weight model rivaling ElevenLabs at a lower cost. Hybrid architecture (3.4B autoregressive decoder + 390M acoustic flow-matching + 300M neural codec). Superseded as Mistral's flagship hosted model by Voxtral Mini TTS 3.1 (above), but remains the open-weight self-hostable option — no open weights have been announced for 3.1.
 
 - **URL:** mistral.ai | **HuggingFace:** `mistralai/Voxtral-TTS`
 - **Open-weight:** Yes (weights on HuggingFace)
@@ -362,7 +381,7 @@ pip install git+https://github.com/QwenLM/Qwen3-TTS
 - **Voice cloning:** 3-second reference audio → production-ready replica
 - **Voice design:** Free-form natural language prompting ("a warm, elderly British narrator") — no preset library required
 - **Best for:** Open-source multilingual TTS needing commercial use at zero API cost; CJK + EU-language coverage; self-hosted or on-device deployment
-- **Not ideal for:** Ultra-low-latency real-time agents where Cartesia Sonic 3.5's 40ms TTFA is needed; theatrical emotional delivery (use Hume Octave 2)
+- **Not ideal for:** Ultra-low-latency real-time agents where Cartesia Sonic 3.6's sub-90ms TTFA is needed; theatrical emotional delivery (use Hume Octave 2)
 
 ## Zyphra ZONOS2 — Open-Source MoE TTS, 43 Languages, Zero-Shot Voice Cloning (June 2026)
 
@@ -380,7 +399,7 @@ Zyphra ZONOS2 (released June 12, 2026) is the first open-source Mixture-of-Exper
 - **Streaming:** Real-time
 - **Cloud:** Zyphra Cloud (AMD-hosted; free trial available); weights on HuggingFace
 - **Best for:** Open-source multilingual TTS with commercial use at zero API cost; Japanese, English, and Chinese production content requiring high-fidelity voice cloning; projects needing CD-quality output without usage caps
-- **Not ideal for:** Ultra-low-latency real-time agents where Cartesia Sonic 3.5's 40ms TTFA is needed; English-only lightweight deployment (use Kokoro or NeuTTS Air for those)
+- **Not ideal for:** Ultra-low-latency real-time agents where Cartesia Sonic 3.6's sub-90ms TTFA is needed; English-only lightweight deployment (use Kokoro or NeuTTS Air for those)
 
 ## Sesame CSM-1B — Conversational Naturalness, Apache 2.0
 
@@ -472,37 +491,50 @@ Speechmatics launched its own neural TTS in 2026 alongside its industry-leading 
 - **Best for:** High-volume English voice agents and production pipelines where cost matters most; single-vendor STT+TTS integration
 - **Not ideal for:** Multilingual content or theatrical emotional range (use Fish Audio or ElevenLabs for those)
 
+## HeyGen Voice / Voice Turbo — New Entrant, Bundled with HeyGen's Video/Avatar Stack (Oct 2026)
+
+HeyGen launched its own TTS model, HeyGen Voice, on October 9, 2026 (API access via OpenRouter from Oct 13), reducing reliance on third-party speech vendors inside its video/avatar tools. Voice Turbo (Oct 21, 2026) is a lower-cost, lower-latency mode of the same model. Useful mainly if you're already generating HeyGen avatar video and want the voice to come from the same vendor — sources disagree on exact pricing and voice count, so confirm on HeyGen's own docs before committing.
+
+- **URL:** heygen.com/text-to-speech | **Docs:** developers.heygen.com
+- **API:** `POST /v3/models/audio/tts` (blocking, returns one audio URL) or a streaming variant; also `POST /v3/voices/speech` for any HeyGen voice
+- **Pricing:** Reported figures conflict ($15–$30 per 1M characters across sources); Voice Turbo was offered at $0/1M characters through Nov 30, 2026 on a best-effort basis — verify current pricing on heygen.com before relying on it
+- **Output:** WAV; request limit reported at 5,000 characters
+- **Best for:** Teams already using HeyGen for avatar video who want a single-vendor voice+video pipeline
+- **Not ideal for:** Standalone high-volume TTS where dedicated providers (Speechmatics, Kokoro, edge-tts) are cheaper and better documented
+
 ## Choosing Between Tools
 
 | Need | Tool |
 |------|------|
 | Quick article summary, personal use | edge-tts (Azure, free) |
-| Professional ad voiceover | ElevenLabs v3 or Inworld TTS-1.5 |
-| Low-latency voice agent (ElevenLabs ecosystem) | ElevenLabs Flash v2.5 (~75ms, 32 languages) or Flash v2 (English only, ~75ms) |
+| Professional ad voiceover | ElevenLabs v4 (90+ languages) or Fish Audio S3 Pro |
+| Low-latency voice agent (ElevenLabs ecosystem) | ElevenLabs Flash v2.5 (~75ms, 32 languages, cheapest) or v4 Turbo (~100ms, 90+ languages, v4-level expressiveness) |
 | Emotional / dramatic narration, acting instructions | Hume Octave 2 (hume.ai, <200ms, 11 languages) |
 | Portuguese/Spanish natural voice | edge-tts Francisca / ElevenLabs multilingual |
-| 80+ languages, emotion control | Fish Audio S2 Pro |
-| Best blind-test naturalness (cloud) | Qwen-Audio-3.0-TTS-Plus (Elo 1,236, **#1** mid-July 2026), Speechify SIMBA 3.2 (Elo 1,234, **#2** mid-July 2026), Gemini 3.1 Flash TTS (Elo ~1,214, **~#3**), Cartesia Sonic 3.5 (Elo ~1,207, **~#4**) |
+| 80+ languages, emotion control | Fish Audio S3 Pro (68 languages; note: proprietary, not open-weight — see Fish Audio entry) |
+| Best blind-test naturalness (cloud) | Qwen-Audio-3.1-TTS-Plus (**#1**, Dec 2026 Provider Voice Arena snapshot), ElevenLabs Eleven v4 Turbo / v4, Mistral Voxtral Mini TTS 3.1, Fish Audio S3 Pro — top 5 tightly bunched |
 | Voice cloning, no cost, offline | Chatterbox (open-source) |
 | Long-form narration (up to 12 min), zero hallucinations, self-hosted | Hume AI TADA (Apache 2.0, open-source) |
 | Voice cloning, cloud, easiest | ElevenLabs (paid) |
 | Bulk generation (many files) | edge-tts or Chatterbox (no credit limits) |
-| Real-time voice agent / chatbot | Cartesia Sonic 3.5 (~40ms TTFA), Smallest.ai Lightning V3.1 (<100ms), or Inworld Realtime TTS-2 (<200ms, closed-loop, 100+ langs) |
+| Real-time voice agent / chatbot | Cartesia Sonic 3.6 (sub-90ms TTFA, 44 languages), Smallest.ai Lightning V3.1 (<100ms), or Inworld Realtime TTS-2 / TTS-2 Flash (<200ms, closed-loop, 100+ langs — TTS-1.5 Max line is deprecated) |
 | Voice agent needing GPT-5-class reasoning in audio (complex tool calls, multi-turn logic) | OpenAI GPT-Realtime-2 ($32/1M in + $64/1M out; 128K context, parallel tool calls, interruption handling — expensive; not a substitute for pure TTS) |
 | Enterprise production (uptime + pricing transparency) | Deepgram Aura-2 ($200 free credits to start) |
 | Natural-sounding conversational voices, 300+ voice options, free start | Rime TTS (rime.ai, 10K chars/month free, Coda model for sub-100ms) |
 | Ultra-cheap high-volume English TTS, single-vendor STT+TTS | Speechmatics TTS ($0.011/1K chars, ~80ms TTFA) |
-| Open-weight multilingual cloud TTS, low cost | Mistral Voxtral TTS ($0.016/1K chars) |
+| Low-cost hosted multilingual TTS rivaling ElevenLabs | Mistral Voxtral Mini TTS 3.1 ($13/1M chars, 39 languages, 43 voices, Dec 2026) |
+| Open-weight multilingual cloud TTS, self-hosted | Mistral Voxtral TTS (original, $0.016/1K chars, weights on HuggingFace) |
 | Open-source multilingual TTS, 10 languages, self-hosted or commercial | Qwen3-TTS (Apache 2.0, 97ms TTFA, voice cloning + free-form voice design, github.com/QwenLM/Qwen3-TTS) |
 | Open-source multilingual TTS, 43 languages, CD-quality, voice cloning | Zyphra ZONOS2 (Apache 2.0, first open-source MoE TTS, 8B/900M active, Zyphra Cloud free trial, github.com/Zyphra/ZONOS2) |
 | On-device, zero API cost, privacy-first | NeuTTS Air (Apache 2.0, CPU-capable) |
 | Ultra-fast batch TTS, drop-in OpenAI TTS replacement | Kokoro TTS (Apache 2.0, 82M params, 96× real-time, fixed voices) |
 | Human-like conversational naturalness (pauses, ums, breaths) | Sesame CSM-1B (Apache 2.0, English only, CUDA required) |
 | Long-form multi-speaker narration (audiobooks, podcasts) | VibeVoice-TTS-1.5B (MIT, up to 90 min / 4 speakers, research use) |
-| Multilingual style-controllable TTS, free for developers | Gemini 3.1 Flash TTS (70+ languages, audio tags, free in AI Studio); Gemini 3.5 Flash TTS ($6/1M output — cheapest option) |
-| Top quality at minimum cost | Speechify SIMBA 3.2 (**#2 globally** mid-July 2026, Elo 1,234, $10/1M chars; $6/1M at Scale tier) — best price/quality; Qwen-Audio-3.0-TTS-Plus is new #1 (Alibaba DashScope) but has slower throughput (16 chars/sec) |
-| Conversational AI with tone/context awareness across turns | Inworld Realtime TTS-2 (closed-loop, adapts to prior audio, 100+ langs, May 2026) |
-| Grok/xAI ecosystem, 20+ languages, format flexibility | xAI Grok TTS ($4.20/1M chars, Elo ~1,194 ~#6 globally July 2026, voice cloning) |
-| Contextual performance TTS, dramatic delivery without tags | StepAudio 2.5 TTS (platform.stepfun.ai, Elo ~1,187 ~#7 globally July 2026, plain-language voice direction) |
+| Multilingual style-controllable TTS, free for developers | Gemini 3.8 Flash TTS / Flash-Lite TTS (70+ languages, audio tags, free in AI Studio; replaces 3.1, which shuts down Nov 17, 2026) |
+| Top quality at minimum cost | Speechify SIMBA 3.2 ($10/1M chars; $6/1M at Scale tier) for price/quality; Mistral Voxtral Mini TTS 3.1 ($13/1M chars, near-top Provider Voice Arena Elo) also strong value; Qwen-Audio-3.1-TTS-Plus leads on quality (Alibaba DashScope) |
+| Conversational AI with tone/context awareness across turns | Inworld Realtime TTS-2 / TTS-2 Flash (closed-loop, adapts to prior audio, 100+ langs) |
+| Grok/xAI ecosystem, 20+ languages, format flexibility | xAI Grok TTS ($4.20/1M chars, voice cloning) |
+| Contextual performance TTS, dramatic delivery without tags | StepAudio 2.5 TTS (platform.stepfun.ai, plain-language voice direction) |
 | Multilingual broadcast-quality narration, 40+ languages, emotion+interjections | MiniMax Speech 2.8 HD (minimax.io/audio, Replicate, WaveSpeedAI; HD for quality, Turbo for speed) |
-| Highest-ranked cloud TTS by Elo, real-time streaming | Qwen-Audio-3.0-TTS-Plus (Alibaba DashScope, Elo 1,236, **#1** mid-July 2026); Speechify SIMBA 3.2 ($10/1M chars, Elo 1,234, **#2**); Gemini 3.1 Flash TTS (free in AI Studio, Elo ~1,214, ~#3); Cartesia Sonic 3.5 (free tier, Elo ~1,207, ~#4, ~40ms latency) |
+| Highest-ranked cloud TTS (Dec 2026 Provider Voice Arena) | Qwen-Audio-3.1-TTS-Plus (Alibaba DashScope, Elo ~1,359, **#1**); ElevenLabs Eleven v4 Turbo (~1,346) and v4 (~1,341); Mistral Voxtral Mini TTS 3.1 (~1,344); Fish Audio S3 Pro (~1,340) — top 5 tightly bunched |
+| Video+voice from one vendor (HeyGen avatar workflows) | HeyGen Voice / Voice Turbo (bundled with HeyGen video; verify current pricing) |
