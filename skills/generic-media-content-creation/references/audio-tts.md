@@ -66,9 +66,16 @@ with open("output.mp3", "wb") as f:
 
 `eleven_monolingual_v1`, `eleven_multilingual_v1`, and `scribe_v1` were removed on July 9, 2026. Migrate to `eleven_multilingual_v2` or `eleven_v3` for TTS; `scribe_v2` or `scribe_v2_realtime` for STT.
 
-## ElevenLabs v4 — Previewed at ElevenSummit Warsaw (Not Yet Released)
+## ElevenLabs v4 / v4 Turbo — Released Sep 28, 2026, Claims #1 on AA TTS Arena
 
-ElevenLabs previewed its next-generation v4 voice model at ElevenSummit in Warsaw (June 2026). As of July 2026, v4 has **not been released** — no model ID, API endpoint, or release date announced. Preview samples demonstrated expressive delivery with emotion, intent, and accent — positioning it as "performance acting" rather than text-to-speech. Check elevenlabs.io/changelog for the GA announcement.
+ElevenLabs shipped Eleven v4 and Eleven v4 Turbo on September 28, 2026 (previewed at ElevenSummit Warsaw, June 2026). v4 is positioned as "performance acting" — expressive delivery with emotion, intent, and accent — while v4 Turbo targets ElevenAgents' low-latency conversational use (~150ms time-to-first-audio, vs. ~262ms for Cartesia Sonic 3.6 in ElevenLabs' own tests).
+
+- **URL:** elevenlabs.io/v4 | API model IDs: check elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4
+- **Languages:** 90+ (up from 70+ on v3)
+- **Pricing:** $80/1M characters (v4); $40/1M characters (v4 Turbo) — a launch promo cut these to $22/$11 through Oct 12, 2026 (expired)
+- **Voice cloning:** Existing instant/professional voice clones need to be re-trained to work well with v4 — they don't carry over automatically
+- **Rankings:** ElevenLabs claims #1 on the Artificial Analysis Provider Voice TTS Arena and its Pronunciation Robustness benchmark (vendor-reported — verify independently on artificialanalysis.ai)
+- **Best for:** Teams already on ElevenLabs wanting the most expressive/accurate model yet; re-test existing voice clones before migrating production pipelines
 
 
 ## ElevenLabs Flash v2 / v2.5 — Ultra-Low-Latency Voice Agents
@@ -142,6 +149,14 @@ Google's Gemini 3.1 Flash TTS (launched April 15, 2026) delivers natural, expres
 - **Elo:** ~1,217 on Artificial Analysis TTS Arena — **~#3 globally** (July 2026; held #1 through May 2026; Inworld TTS-1.5 Max now leads at 1,238)
 - **Best for:** Multilingual voiceovers, free developer experimentation, style-directed narration, Google Cloud / Vertex AI workflows
 - **Not ideal for:** Ultra-low-latency real-time voice agents (use Cartesia Sonic 3.5); self-hosted / offline deployment
+
+## Gemini 3.8 Flash TTS / Flash-Lite TTS — Google's Newest, Benchmark-Topping (Sep 2026)
+
+Google released Gemini 3.8 Flash TTS and Gemini 3.8 Flash-Lite TTS on September 23, 2026, succeeding the 3.1/3.5 Flash TTS line already covered above. Coverage described them as topping relevant benchmarks at launch; Google's own announcement is at blog.google (not independently re-verified in this update — cross-check current standing on the Artificial Analysis Speech Arena before relying on specific Elo claims).
+
+- **URL:** cloud.google.com/text-to-speech, aistudio.google.com
+- **Variants:** Flash (full quality) and Flash-Lite (cheaper/faster, mirrors the Nano Banana "Lite" pattern)
+- **Best for:** Google Cloud / Vertex AI / AI Studio users wanting the latest Gemini voice stack; check pricing against the 3.1/3.5 Flash TTS rates above, which may be superseded
 
 ## Fish Audio S2 Pro — Best Multilingual + Emotion Control
 
