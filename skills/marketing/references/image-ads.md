@@ -8,7 +8,7 @@
 |------|-----|------|
 | **Canva** | Banners, carousels, social posts | Yes (free tier) |
 | **Adobe Express** | Quick resizing, brand kits | Free tier |
-| **Nano Banana 2** | Product in lifestyle scene | Check site |
+| **Nano Banana 3** | Product in lifestyle scene; precision edits, 8K upscale, SVG export (Dec 2026) | Check site |
 | **Flux via fal.ai** | AI-generated product images | API credits |
 
 ### Canva Ad Creation Workflow
@@ -20,7 +20,7 @@
 5. Resize for all platforms in one click (Canva Magic Resize)
 6. Export as PNG/JPG
 
-### Prompt for AI-generated ad image (Flux/GPT Image 2)
+### Prompt for AI-generated ad image (Flux/GPT Image 2.6)
 
 ```
 Professional product advertisement photo. [Product] centered on [background].
