@@ -40,7 +40,15 @@ edge-tts --list-voices
 3. Generate audio: `edge-tts --voice pt-BR-FranciscaNeural --text "..." --write-media summary.mp3`
 4. Play or share: `afplay summary.mp3` (macOS) or `mpg123 summary.mp3` (Linux)
 
-## ElevenLabs v3 — Premium Quality, Voice Cloning
+## ElevenLabs v4 / v4 Turbo — #1 Artificial Analysis Voice Arena (Elo 1,319, launched Sep 28, 2026)
+
+ElevenLabs v4 and v4 Turbo (launched Sep 28, 2026) supersede v3 as ElevenLabs' flagship: more expressive and consistent delivery, voice clones from just 10 seconds of reference audio (down from 1 minute), and support expanded to 90+ languages (up from 70). v4 Turbo targets low-latency voice agents at ~100ms median inference. **Ranked #1 on Artificial Analysis's Provider Voice Arena at launch (Elo 1,319)** — ahead of the Qwen/Speechify/Gemini/Cartesia cluster documented below (those rankings predate v4's launch).
+
+- **URL:** elevenlabs.io/v4
+- **Best for:** New projects — use v4 (quality) or v4 Turbo (latency) in place of v3 going forward
+- **Model IDs:** check elevenlabs.io/docs for the current `eleven_v4` / `eleven_v4_turbo` identifiers
+
+## ElevenLabs v3 — Premium Quality, Voice Cloning (superseded by v4 above)
 
 ElevenLabs v3 produces studio-quality speech with emotionally nuanced voices, 70+ languages (74 officially supported), and voice cloning from 1 minute of audio.
 
@@ -66,9 +74,9 @@ with open("output.mp3", "wb") as f:
 
 `eleven_monolingual_v1`, `eleven_multilingual_v1`, and `scribe_v1` were removed on July 9, 2026. Migrate to `eleven_multilingual_v2` or `eleven_v3` for TTS; `scribe_v2` or `scribe_v2_realtime` for STT.
 
-## ElevenLabs v4 — Previewed at ElevenSummit Warsaw (Not Yet Released)
+## ElevenLabs v4 — Now Released (see entry above)
 
-ElevenLabs previewed its next-generation v4 voice model at ElevenSummit in Warsaw (June 2026). As of July 2026, v4 has **not been released** — no model ID, API endpoint, or release date announced. Preview samples demonstrated expressive delivery with emotion, intent, and accent — positioning it as "performance acting" rather than text-to-speech. Check elevenlabs.io/changelog for the GA announcement.
+v4 was previewed at ElevenSummit Warsaw (June 2026) and shipped GA on Sep 28, 2026 — see the top entry in this file for current details. This section is kept only as a historical pointer.
 
 
 ## ElevenLabs Flash v2 / v2.5 — Ultra-Low-Latency Voice Agents
@@ -477,8 +485,8 @@ Speechmatics launched its own neural TTS in 2026 alongside its industry-leading 
 | Need | Tool |
 |------|------|
 | Quick article summary, personal use | edge-tts (Azure, free) |
-| Professional ad voiceover | ElevenLabs v3 or Inworld TTS-1.5 |
-| Low-latency voice agent (ElevenLabs ecosystem) | ElevenLabs Flash v2.5 (~75ms, 32 languages) or Flash v2 (English only, ~75ms) |
+| Professional ad voiceover, top overall quality (Sep 2026+) | ElevenLabs v4 (#1 Artificial Analysis Voice Arena, Elo 1,319; 90+ languages, 10s voice clones) |
+| Low-latency voice agent (ElevenLabs ecosystem) | ElevenLabs v4 Turbo (~100ms, 90+ languages) — supersedes Flash v2.5 (~75ms, 32 languages) for new projects |
 | Emotional / dramatic narration, acting instructions | Hume Octave 2 (hume.ai, <200ms, 11 languages) |
 | Portuguese/Spanish natural voice | edge-tts Francisca / ElevenLabs multilingual |
 | 80+ languages, emotion control | Fish Audio S2 Pro |
