@@ -11,11 +11,12 @@
 
 | Tool | Access | Best For | Free |
 |------|--------|----------|
-| **Midjourney v8.1** | midjourney.com | Artistic quality, concept art, portraits; v8.1 (released Apr 30 2026, became default Jun 11 2026) — 5× faster than v7, native 2K resolution, improved text rendering, HD mode now affordable as default; V8.2 in preview via `--preview` flag (aesthetic refinements, better Sref/moodboard consistency, Big Batch Draft Mode with `--sref random` for 24× faster style exploration — GA release imminent as of July 2026) | Paid (no free tier) |
+| **Nano Banana 3** (Google / Gemini) | gemini.google.com, aistudio.google.com | **New top pick (Dec 8, 2026)** — replaces Nano Banana 2 as Google's default image model; object-level edits (select any object, edit it, rest of scene stays intact), transparent backgrounds, layer-based editing + editable SVG text via API (enterprise/Cloud tier); SynthID + C2PA provenance embedded; resolution reported as 1K/2K native with 4K/8K upscaling on select products (sources vary — verify before quoting an exact cap) | Free (Gemini app, 18+; Google Search, Gemini Notebook); AI Pro/Ultra adds Docs/Slides/Drive/Pics; API via AI Studio (paid) |
+| **Midjourney v8.2** | midjourney.com | Artistic quality, concept art, portraits; **now the default model (confirmed ~late July 2026)**, no longer behind the `--preview` flag — aesthetic refinements, better Sref/moodboard consistency, Big Batch Draft Mode with `--sref random` for 24× faster style exploration; v8.1 (Apr 30 2026) remains the prior default for reference | Paid (no free tier) |
 | **Recraft V4.1** | recraft.ai | Logos, SVG vectors, brand assets, text rendering; V4.1 (Jun 2026): sharper photorealism, improved SVG vector accuracy, better text rendering and style consistency | Free tier |
-| **Nano Banana 2** (Google / Gemini) | gemini.google.com | Product images, lifestyle scenes, ad creatives — default free model (Gemini 3.1 Flash Image) | Free (Gemini app) |
+| **Nano Banana 2** (Google / Gemini) | gemini.google.com | **Previous generation** (superseded by Nano Banana 3 above, Dec 2026) — still useful for product images, lifestyle scenes, ad creatives; was the default free model (Gemini 3.1 Flash Image) | Free (Gemini app) |
 | **Nano Banana 2 Lite** (Google / Gemini) | gemini.google.com, aistudio.google.com | Fastest & cheapest Google image model; 2.7× faster than Nano Banana 2 (~4 s); 1K resolution cap; **#5 on Artificial Analysis Image Arena (Elo 1261, July 2026)** — highest-ranked free model per dollar; released June 30, 2026 | Free (Google AI Studio); API: $0.034/image (batch: $0.017) |
-| **Nano Banana Pro** (Google / Gemini 3 Pro Image) | gemini.google.com, aistudio.google.com | Complex compositions, highest Google image quality, 4K output — premium variant of Nano Banana | Paid (Google AI Pro/Ultra plans; 3 free gens/day for free users; API: $0.134/image) |
+| **Nano Banana Pro** (Google / Gemini 3 Pro Image) | gemini.google.com, aistudio.google.com | **Previous generation premium tier** — complex compositions, highest Google image quality, 4K output; largely superseded by Nano Banana 3's higher-tier output as of Dec 2026, check current Google docs for the latest tier mapping | Paid (Google AI Pro/Ultra plans; 3 free gens/day for free users; API: $0.134/image) |
 | **GPT Image 2** | ChatGPT / API | Complex instructions, text in images (99% accuracy), 4K resolution, 2× faster than predecessor; launched April 21, 2026; **#1 on Artificial Analysis Text-to-Image Arena (Elo ~1339, July 2026)** | Limited (ChatGPT Plus) |
 | **Meta Muse Image** (Meta Superintelligence Labs) | meta.ai, Meta AI app, Instagram Stories (US), WhatsApp (limited countries) | Social-native image generation — text-to-image, multi-photo blending, @mention of public Instagram accounts for likeness reference, sketch-and-instruction editing, 30+ Instagram Story effects; agentic tool use (web search + coding invoked during generation); self-refinement at inference time (test-time compute scaling before delivering the final image); Content Seal invisible watermark; launched July 7, 2026; **#2 on Arena.ai Text-to-Image Arena (Elo 1280, July 2026)** — also #2 in single-image edit and multi-image edit arenas; no developer API at launch (Meta evaluating external access) | Free (consumer; subscription for power users via Meta AI subscription plans) |
 | **MAI-Image-2.5 / Flash** (Microsoft) | microsoft.ai (MAI Playground), openrouter.ai/microsoft/mai-image-2.5, Azure AI Foundry | High-quality generation and precise localized editing; #2 image editing, #3 text-to-image on Arena (launched June 2, 2026 at Microsoft Build); +75 pts over MAI-Image-2, biggest gains in Text Rendering (+107) and Cartoon/Anime/Fantasy (+90); strong product imagery, text rendering, and prompt adherence; Flash variant for 2.7× lower cost; integrating into PowerPoint (generation) and OneDrive (photo editing) | No free tier (API: $47/1M image output tokens standard; $33/1M Flash; text input: $5/1M standard, $1.75/1M Flash) |
@@ -35,9 +36,9 @@
 | **Ideogram 4.0** | ideogram.ai, Together AI | Text in images, posters, signage; first open-weight T2I model from Ideogram (9.3B params, Jun 3 2026); #1 text rendering (0.97 X-Omni OCR — highest among open-weight models); native 2K resolution; bounding-box layout control; color-palette conditioning (up to 16 hex colors); inference code Apache 2.0; model weights: non-commercial license | Free tier (ideogram.ai); API: $0.03 Turbo / $0.06 Default / $0.10 Quality per image |
 | **Google Imagen 4** **(DEPRECATED — Imagen 4 endpoints shut down August 17, 2026; Imagen 3 already shut down June 24–30, 2026; migrate to Nano Banana / Gemini Image models)** | — | — | — |
 
-## Nano Banana 2 — Top Pick for Product & Lifestyle Images
+## Nano Banana 3 — Top Pick for Product & Lifestyle Images (Dec 2026)
 
-Google's Nano Banana 2 (Gemini 3.1 Flash Image) is available free in the Gemini app and across Google products (Search, Lens, AI Studio, Vertex AI). Particularly strong for:
+Google's Nano Banana 3, released Dec 8, 2026, replaced Nano Banana 2 as the default Gemini image model and is available free in the Gemini app (18+) and across Google products (Search, Lens, Gemini Notebook, AI Studio, Vertex AI). Key upgrade over Nano Banana 2: object-level edits — select any single object in a scene and edit it while the rest stays untouched — plus transparent backgrounds and layer-based editing. Particularly strong for:
 - Placing products in realistic lifestyle contexts ("product on a kitchen counter", "model holding product")
 - Generating ad-ready images with clean composition
 - Ecommerce and social commerce content
@@ -48,7 +49,7 @@ Google's Nano Banana 2 (Gemini 3.1 Flash Image) is available free in the Gemini 
 1. Prepare your product image (real photo)
 2. Upload + write scene description: "product placed on a marble kitchen counter, morning light, minimalist style"
 3. Generate several variants and pick the best
-4. Use result directly or pass to Weavy AI / Kling for animation (see motion.md)
+4. Use result directly or pass to Figma Weave / Kling for animation (see motion.md)
 
 ## Recraft V4.1 — Logos, Vectors & Brand Assets
 
