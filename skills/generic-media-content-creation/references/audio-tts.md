@@ -66,9 +66,9 @@ with open("output.mp3", "wb") as f:
 
 `eleven_monolingual_v1`, `eleven_multilingual_v1`, and `scribe_v1` were removed on July 9, 2026. Migrate to `eleven_multilingual_v2` or `eleven_v3` for TTS; `scribe_v2` or `scribe_v2_realtime` for STT.
 
-## ElevenLabs v4 — Previewed at ElevenSummit Warsaw (Not Yet Released)
+## ElevenLabs Eleven v4 / v4 Turbo — Shipped Sept 28, 2026
 
-ElevenLabs previewed its next-generation v4 voice model at ElevenSummit in Warsaw (June 2026). As of July 2026, v4 has **not been released** — no model ID, API endpoint, or release date announced. Preview samples demonstrated expressive delivery with emotion, intent, and accent — positioning it as "performance acting" rather than text-to-speech. Check elevenlabs.io/changelog for the GA announcement.
+ElevenLabs shipped Eleven v4 on September 28, 2026, following the preview at ElevenSummit Warsaw (June 2026). It is ElevenLabs' most emotive model yet — stacked inline expression tags, 90+ languages — positioned as "performance acting" rather than plain text-to-speech. **Eleven v4 Turbo** is the low-latency variant (~150ms TTFA) built for voice agents. Both are available now via ElevenAgents, ElevenCreative, and ElevenAPI. ElevenLabs claims #1 on the Artificial Analysis Provider Voice Arena for September 2026 (independent corroboration pending — treat the exact ranking as a vendor claim until cross-checked against a live leaderboard snapshot). Check elevenlabs.io/blog/eleven-v4 for model IDs and pricing.
 
 
 ## ElevenLabs Flash v2 / v2.5 — Ultra-Low-Latency Voice Agents
@@ -253,9 +253,13 @@ Rime (rime.ai) grounds its TTS in sociolinguistics — training on how real peop
 - **Best for:** Developers who need natural-sounding conversational voices without the cost of ElevenLabs; enterprise voice agents needing the Coda model's sub-100ms TTFA
 - **Not ideal for:** Theatrical emotional range (use Hume Octave 2); self-hosted / open-source deployment (use Chatterbox or Kokoro)
 
-## Qwen-Audio-3.0-TTS-Plus (Alibaba) — #1 Artificial Analysis TTS Arena (Elo 1,236, Mid-July 2026)
+## Qwen-Audio-3.1-TTS-Plus (Alibaba) — Supersedes 3.0, Reported #1 (as of Dec 2026)
 
-Alibaba's Qwen-Audio-3.0-TTS-Plus (distinct from the open-source Qwen3-TTS listed below) is the **new #1 on the Artificial Analysis Speech Arena Leaderboard** as of mid-July 2026, narrowly surpassing Speechify SIMBA 3.2 — overlapping confidence intervals make the margin close. Delivers increased naturalness and contextually appropriate intonation; available as a proprietary cloud-hosted model via Alibaba Cloud Model Studio (DashScope). Continues Alibaba's momentum across model categories following HappyHorse and Fun-Realtime-TTS.
+Alibaba followed Qwen-Audio-3.0-TTS-Plus with **Qwen-Audio-3.1-TTS-Plus**, reported (as of Dec 1, 2026) to lead both the Artificial Analysis Provider Voice Arena (~1,349–1,355 Elo, #1 of ~109–110) and Controlled Voice Arena (~1,210 Elo, #1 of 52) — ahead of ElevenLabs' Eleven v4 Turbo (~1,346 Elo, #2). Pricing ~$27.59/1M characters, cheaper than Eleven v4 Turbo (~$40/1M) and HeyGen Voice (~$30/1M). Caveat: slow generation at ~15 chars/sec. Exact Elo figures vary slightly by source (modelgrep.com vs. orcarouter.ai) — treat as directionally right, not exact. URL: alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-plus.
+
+## Qwen-Audio-3.0-TTS-Plus (Alibaba) — Previous Generation (superseded by 3.1 above)
+
+Alibaba's Qwen-Audio-3.0-TTS-Plus (distinct from the open-source Qwen3-TTS listed below) held #1 on the Artificial Analysis Speech Arena Leaderboard as of mid-July 2026, narrowly surpassing Speechify SIMBA 3.2. Delivers increased naturalness and contextually appropriate intonation; available as a proprietary cloud-hosted model via Alibaba Cloud Model Studio (DashScope).
 
 - **URL:** alibabacloud.com (Model Studio / DashScope)
 - **Elo:** 1,236 — **#1 globally (Artificial Analysis Speech Arena, mid-July 2026)**; narrowly above SIMBA 3.2 (1,234) with overlapping confidence intervals
@@ -482,7 +486,7 @@ Speechmatics launched its own neural TTS in 2026 alongside its industry-leading 
 | Emotional / dramatic narration, acting instructions | Hume Octave 2 (hume.ai, <200ms, 11 languages) |
 | Portuguese/Spanish natural voice | edge-tts Francisca / ElevenLabs multilingual |
 | 80+ languages, emotion control | Fish Audio S2 Pro |
-| Best blind-test naturalness (cloud) | Qwen-Audio-3.0-TTS-Plus (Elo 1,236, **#1** mid-July 2026), Speechify SIMBA 3.2 (Elo 1,234, **#2** mid-July 2026), Gemini 3.1 Flash TTS (Elo ~1,214, **~#3**), Cartesia Sonic 3.5 (Elo ~1,207, **~#4**) |
+| Best blind-test naturalness (cloud) | Qwen-Audio-3.1-TTS-Plus (reported **#1**, Dec 2026, ~1,349–1,355 Elo), ElevenLabs Eleven v4 Turbo (reported **#2**, ~1,346 Elo), Speechify SIMBA 3.2, Gemini 3.1 Flash TTS, Cartesia Sonic 3.5 — exact ordering varies by leaderboard snapshot, verify against a live source before quoting a rank |
 | Voice cloning, no cost, offline | Chatterbox (open-source) |
 | Long-form narration (up to 12 min), zero hallucinations, self-hosted | Hume AI TADA (Apache 2.0, open-source) |
 | Voice cloning, cloud, easiest | ElevenLabs (paid) |
