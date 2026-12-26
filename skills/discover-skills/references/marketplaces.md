@@ -8,9 +8,10 @@ Sources to search when looking for Claude Code skills and plugins.
 |--------|-----|-------|
 | Claude Code Plugins (official) | code.claude.com/docs/en/discover-plugins | Official Claude Code plugin directory |
 | Claude.ai Plugins + Skills + Connectors (official) | claude.ai/customize | Unified browse surface (launched March 31, 2026) — skills, connectors, and plugins in one place with typed filters and one-click install; Team/Enterprise admins can pin skills workspace-wide |
-| **Claude Plugins Official** (Anthropic GitHub) | github.com/anthropics/claude-plugins-official | Anthropic-managed, high-quality plugin directory |
+| **Claude Marketplace** (official) | claude.com/plugins | Current primary official plugin directory — 2,398 plugins (growing), filterable, "Anthropic verified" badges, 912 plugins ship skills; confirmed live via direct fetch (Dec 2026) |
+| **Claude Plugins Official** (Anthropic GitHub) | github.com/anthropics/claude-plugins-official | Anthropic-managed, high-quality plugin directory (confirmed live, Apache-2.0, ~50.6k★) |
 | **Anthropic Skills** (Anthropic GitHub) | github.com/anthropics/skills | Official public Agent Skills repo (May 2026); includes spec, example skills, and skill-creator; all skills available to Claude.ai paid plans |
-| **Claude Plugins Community** (Anthropic GitHub) | github.com/anthropics/claude-plugins-community | Read-only mirror of Anthropic's community plugin marketplace — third-party plugins that passed automated security scanning; add manually: `claude plugin marketplace add anthropics/claude-plugins-community`; submit plugins at clau.de/plugin-directory-submission |
+| ~~**Claude Plugins Community** (Anthropic GitHub)~~ **— DEPRECATED (Dec 2026)** | github.com/anthropics/claude-plugins-community | Repo's own README now states it is deprecated and will be archived then deleted; find plugins at **claude.com/plugins** or claude.ai/plugins instead. The old `claude plugin marketplace add anthropics/claude-plugins-community` install command and `@claude-community` reference are being retired. Submit a third-party plugin at **claude.ai/directory/manage** (replaces the old clau.de/plugin-directory-submission link) |
 
 ## Community Marketplaces
 
