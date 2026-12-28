@@ -73,8 +73,9 @@ Riffusion rebranded to Producer.ai in July 2025. Google acquired Producer.ai in 
 - URL: flowmusic.app (old URL producer.ai redirects here)
 - Free tier: daily credit top-up; globally available (250+ countries), no waitlist
 - Input: text prompt; also supports image-to-music and audio-to-music inputs; new Replace and Extend features for remixing specific sections of a track
-- Stack: Lyria 3 (audio) + Veo (music video) + Nano Banana (album art) — all Google AI models
-- Best for: free music generation with optional music video output; users in the Google/Gemini ecosystem
+- Stack: **Lyria 4** (audio, upgraded from Lyria 3 on Dec 15, 2026) + Veo (music video) + Nano Banana (album art) — all Google AI models
+- **Lyria 4 update (Dec 15, 2026):** Google calls it "Nano Banana for music" — builds a timestamped song plan before generating, which enables section- and stem-level edits (fix just the bridge, or just the drums) without regenerating the full track; audio-reference input (hum or play a melody, it extends it into a full arrangement); melody-preserving lyric translation; up to 5-minute compositions at 48kHz; all outputs carry a SynthID watermark; also rolling out to Google AI Studio, the Gemini API, and (for AI Ultra subscribers) the Gemini app
+- Best for: free music generation with optional music video output; users in the Google/Gemini ecosystem; stem/section-level editing without a paid DAW-style tool
 
 
 ## Stable Audio 3.0 (Stability AI) — Open-Weight, Commercially Licensed Music & SFX
