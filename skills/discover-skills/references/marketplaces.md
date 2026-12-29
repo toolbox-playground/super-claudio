@@ -7,6 +7,7 @@ Sources to search when looking for Claude Code skills and plugins.
 | Source | URL | Notes |
 |--------|-----|-------|
 | Claude Code Plugins (official) | code.claude.com/docs/en/discover-plugins | Official Claude Code plugin directory |
+| **Claude Marketplace (official)** | claude.com/marketplace | Anthropic's unified marketplace (GA announced Sept 23, 2026), broader than the Customize page below — bundles 2,000+ connectors/plugins, Claude-powered agent products (e.g. CrowdStrike, Cursor, Harvey, Snowflake), and the Claude Partner Network (consulting/SI firms) in one place; developers list items via claude.ai/directory/manage; verified live Dec 2026 |
 | Claude.ai Plugins + Skills + Connectors (official) | claude.ai/customize | Unified browse surface (launched March 31, 2026) — skills, connectors, and plugins in one place with typed filters and one-click install; Team/Enterprise admins can pin skills workspace-wide |
 | **Claude Plugins Official** (Anthropic GitHub) | github.com/anthropics/claude-plugins-official | Anthropic-managed, high-quality plugin directory |
 | **Anthropic Skills** (Anthropic GitHub) | github.com/anthropics/skills | Official public Agent Skills repo (May 2026); includes spec, example skills, and skill-creator; all skills available to Claude.ai paid plans |
@@ -43,6 +44,13 @@ Sources to search when looking for Claude Code skills and plugins.
 | **Cross AI Tools** | crossaitools.com | 21,700+ Claude Code skills, plugins, and MCP servers in one browsable directory; 300,000+ monthly visitors; daily GitHub sync; supports Claude Code, Codex, OpenCode, Cursor, and 40+ agents; search by category (frontend, backend, testing, DevOps, security) |
 | **LobeHub Skills** | lobehub.com/skills | 169K+ agent skills in SKILL.md format — compatible with Claude Code, Codex CLI, ChatGPT; includes security vetting, AI/LLM integration, and developer tooling categories |
 | **There's An AI For That** | theresanaiforthat.com | Broader AI tool discovery (not Claude-specific, but useful for research) |
+| **Skillselion** | skillselion.com | Independent ranked directory aggregating skills, MCP servers, and marketplaces across Claude Code, Codex, Cursor, etc. by install/GitHub-star count; "Skillselion MCP" lets an agent load ranked skills mid-task with no install step; vendor-claimed scale (84,000+ indexed tools) unverified |
+| **ClaudSkills** | claudskills.com | Open SKILL.md registry, crawls GitHub/Discord/web daily; claims 69k+ indexed skills (300+ curated/featured on the homepage); publishes an open dataset on HuggingFace (huggingface.co/datasets/claudskills/skills, CC BY 4.0); unaffiliated with Anthropic |
+| **SkillMD** | skillmd.com | "npm for SKILL.md files" — own CLI, MCP server, and GitHub Action; claims 25,000+ skills from 470+ publishers (unverified) |
+
+## Ecosystem Change: Skills via MCP Servers (Nov 24, 2026)
+
+Per Anthropic's changelog, Claude Code (v2.1.332+) can load Agent Skills directly from MCP servers (beta), on by default for Pro/Max/Ultra — a new skill-distribution channel alongside plugin-marketplace repos. Keep this in mind when a user's "skill" need might actually be served by an MCP server they already have connected, not a separate marketplace install.
 
 ## How to Search Each Source
 
