@@ -119,6 +119,7 @@ Pencil generates video and image ads and scores every creative against patterns 
 **Free tier:** 6 ads free (guided creation; no credit card required)
 **Pricing:** ~$99/month (Basic); ~$499/month (Pro — agency seats, unlimited)
 **Platforms:** Facebook, Instagram, TikTok, YouTube, Amazon, Pinterest, Snapchat
+**Sept 2026 update:** Launched "Scribble," an agent that reads a creative brief and runs the production work in the background.
 **Best for:** DTC brands and agencies that want statistically validated creatives before launch; teams burned by wasting budget on losers during testing.
 **Not ideal for:** Pure video UGC production at volume (use Arcads or Creatify instead); sub-$1K/month spend where predictive value is limited.
 
@@ -180,6 +181,8 @@ Arcads generates talking-head UGC-style video ads using 1,000+ diverse AI actors
 5. Download and deploy directly to Meta/TikTok Ads Manager
 
 **Pricing:** Starts at $110/month (Starter — 10 videos); $220/month (Creator — 20 videos); no free trial (voice preview available before purchase). Best for brands running systematic UGC ad testing across many audience segments.
+
+**Sept 2026 update:** Added Seedance 2.5 as a video generation model option, plus a 7-day unlimited-generation subscriber promo.
 
 ## Pose Video Studio — Identity-Consistent UGC from Your Own Face
 
@@ -295,13 +298,13 @@ MakeUGC generates talking-head UGC-style ads where AI actors appear to physicall
 
 ## TikTok Symphony & Ad Formats — TikTok World 2026 (May 13, 2026)
 
-TikTok's own AI toolset inside Creative Center and Ads Manager, now powered by Dreamina Seedance 2.0:
+TikTok's own AI toolset inside Creative Center and Ads Manager, upgraded to Dreamina Seedance 2.5 in August 2026 (from Seedance 2.0) — doubling max video length to 30s and raising reference uploads from 9 to 50:
 - **Script Generator** — briefs → ad scripts aligned with trending hooks
 - **Digital Avatars** — AI presenters for UGC-style ads without filming
 - **Voiceover Avatars** — licensed actors voice scripts in 30+ languages
 - **Product Avatars** — AI presenter showcases product on-screen during the ad
-- **Video Generation** — powered by Dreamina Seedance 2.0 (better product consistency, more natural motion, less manual correction post-gen)
-- **Reference to Video** — upload specific images/products and pin them to exact moments in the generated video
+- **Video Generation** — powered by Dreamina Seedance 2.5 (up to 30s clips, better product consistency, more natural motion, less manual correction post-gen)
+- **Reference to Video** — upload specific images/products and pin them to exact moments in the generated video; as of Nov 2026, also accepts an existing video (not just image/text) as a reference input
 - **Multilingual Dubbing** — auto-dub existing videos for new markets
 - **Auto Selection** — centralizes creator content, product assets, and Symphony-generated creative in one pool; automatically assigns each asset to the placement where it's predicted to perform best; comparable to Meta Advantage+ and Google Performance Max
 - **Smart+** — AI campaign management: auto-selects creatives, adjusts bids, and optimizes delivery automatically in Ads Manager
@@ -317,6 +320,8 @@ TikTok's own AI toolset inside Creative Center and Ads Manager, now powered by D
 - **TikTok MCP Server** — AI agents (Claude, GPT, etc.) can now launch and manage TikTok ad campaigns directly via the MCP protocol; no manual Ads Manager UI required; announced for developers at TikTok World 2026
 
 Access: business.tiktok.com → Creative Center → Symphony AI (now generally available for all TikTok for Business accounts)
+
+**Nov 2026 update:** Symphony moved toward a fully agent-driven production flow (brief → concept → script → video as the final automated step), and added a BytePlus-token payment path alongside ad-spend-linked credits.
 
 ## TikTok Symphony Agent — Agentic Campaign Creation (Cannes Lions, June 22, 2026)
 
@@ -370,6 +375,17 @@ Google Ads Asset Studio (launched March 2026) centralizes all AI creative tools 
 5. Assets go directly into your campaign library — no external tool or re-upload required
 
 Best for: Google Ads-first teams who want AI image and video without third-party subscriptions; especially powerful in Performance Max campaigns where Google's system auto-selects the best asset combinations.
+
+## Meta Advantage+ Creative — Image-to-Video Now GA (Oct 2026)
+
+Meta's Advantage+ Creative suite added a generally-available image-to-video tool on October 6, 2026 — turning existing static image ads into video ads automatically, no filming or separate animation tool required. At Advertising Week NY (Oct 2026), Meta also began surfacing Ads Creative Studio insights directly inside its Meta AI business assistant chat interface.
+
+1. Go to Meta Ads Manager → Advantage+ Creative
+2. Select an existing static image ad (or upload one)
+3. Choose "Generate video" — Meta animates the image into a video ad automatically
+4. Review and launch, or ask the Meta AI business assistant for creative performance insights in the same chat
+
+Best for: advertisers with an existing library of static image ads who want video variants without re-shooting or using a separate tool (Kling, Creatify, etc.) for simple animation.
 
 ## Amazon Ads Creative Agent — Agentic AI for Amazon Campaigns (Feb 2026)
 
