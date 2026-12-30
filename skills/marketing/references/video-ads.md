@@ -12,7 +12,7 @@
 
 1. **Get or create a product image**
    - Real product photo: best quality
-   - AI-generated scene: use Nano Banana 2 or Flux (see image-generation skill)
+   - AI-generated scene: use Nano Banana 3 or Flux (see image-generation skill)
 
 2. **Animate the image**
    - Go to klingai.com → Image to Video
