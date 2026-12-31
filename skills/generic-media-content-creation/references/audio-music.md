@@ -9,7 +9,9 @@
 Generate complete songs (vocals + instruments) from a text prompt.
 
 - URL: suno.com
-- **Latest model:** v5.5 (March 2026) — Voices (clone your singing voice), Custom Models (tune on your catalog), My Taste (personalized generation); v5.5 requires Pro/Premier; free tier capped at v4.5 and below
+- **Latest model:** v6 family (shipped Sep 9, 2026, supersedes v5.5) — variants: v6 (Pro/Premier), v6-wild, and **v6-mini** (the free-tier model); a v6.1 update later reduced vocal/instrument stem bleed and improved bracket-direction following; v5.5 features (Voices, Custom Models, My Taste) carry forward
+- **Suno Visuals** (Nov 17, 2026): new song→15-second-video feature (web first; mobile rolling out later), sold via separate video credits (reported ~$14.99/2,500 credits — unofficial, unconfirmed by Suno); underlying video model reported as a tuned MiniMax base model (per Bloomberg, secondary source)
+- **Platinum plan** (Nov 17, 2026): new top tier reported around $120/month (15,000 song credits + 20,000 visual credits, ~120 downloads per one pricing-tracker snapshot — unofficial, moderate confidence); sits above existing Pro/Premier
 - **Suno Studio (in-browser DAW):** Multi-track view, stem separation (see below), 6-band EQ, Warp Markers (adjust timing post-generation), Remove FX (strip reverb/effects), alternates, and expanded time signature support. Studio 1.2 (February 2026) added warp markers, remove FX, and alternates. Available to Pro/Premier subscribers.
 - **Stem Separation (June 11, 2026 update):** Three modes — **Advanced Split** (NEW, Premier only): choose from ~100 instruments to regenerate each stem from scratch — no separation artifacts; also exports MIDI; 10 credits/extracted track. **Split from Mix** (Updated): pull any instrument or voice out of the mix, get 2 stems; 10 credits/extraction. **Auto Split**: classic mode, splits into 12 stem categories; 50 credits.
 - Free tier: 50 credits/day (~10 songs); non-commercial use only
